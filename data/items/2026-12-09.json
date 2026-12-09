@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "5a1582e97c9cf055",
+    "kind": "model",
+    "title": "google/magenta-realtime-3",
+    "summary_en": "audio-to-audio, magenta-realtime-3, tflite, text-to-audio",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/google/magenta-realtime-3",
+        "external_id": "google/magenta-realtime-3"
+      }
+    ],
+    "actors": [
+      "google"
+    ],
+    "published_at": "2026-12-07T16:20:48Z",
+    "first_seen_at": "2026-12-09T12:06:59.299020Z",
+    "dedup_keys": [
+      "hf:google/magenta-realtime-3"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 76,
+      "hf_downloads": 1660,
+      "hf_trending_score": 74.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 65.03,
+    "score_breakdown": {
+      "hf_trending": 25.905,
+      "hf_downloads": 14.83,
+      "hf_likes": 13.031,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -2.736
+    }
+  },
+  {
+    "id": "b8a1b6cf43dc2ce5",
+    "kind": "paper",
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "summary_en": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "speech",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.12517",
+        "external_id": "2612.12517"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.12517",
+        "external_id": "2612.12517"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/adventists-ai/sophon-realtime",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Jie Jin",
+      "Ziyin Ma",
+      "Min Yin",
+      "Jinyu Chen",
+      "Haigang Song",
+      "Zhaoyi Zhang",
+      "Shude Yang",
+      "Yu Yao"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303714Z",
+    "dedup_keys": [
+      "arxiv:2612.12517",
+      "title:anchor architecture commit duplex early for full late model producer speak speaking thinking voice while",
+      "github:adventists-ai/sophon-realtime"
+    ],
+    "signals": {
+      "hf_upvotes": 49,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 757,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 3,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 54.3,
+    "score_breakdown": {
+      "hf_upvotes": 31.296,
+      "github_stars": 13.261,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "ca6f766772b5c69a",
+    "kind": "paper",
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "summary_en": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.12838",
+        "external_id": "2612.12838"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.12838",
+        "external_id": "2612.12838"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/aiming-lab/RSI-Exam",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Xinyu Ye",
+      "Kaiwen Xiong",
+      "Haoqin Tu",
+      "Siwei Han",
+      "Haonian Ji",
+      "Junlin Chen",
+      "Meng Chen",
+      "Jianwen Chen",
+      "Shi Qiu",
+      "Wenhao Zheng",
+      "Zhaoyang Wang",
+      "Huichi Zhou",
+      "Sicong Jiang",
+      "Haoting Zhang",
+      "Jiaqi Liu",
+      "Xingbo Du",
+      "Yanqing Liu",
+      "Nuo Yi",
+      "Peng Xia",
+      "Xiaoke Huang",
+      "Lei Cai",
+      "Fang Wu",
+      "Zijun Wang",
+      "Juncheng Wu",
+      "Siyu Lin",
+      "Yixuan Wang",
+      "Yiyang Zhou",
+      "Brian R. Bartoldson",
+      "Mingyu Chen",
+      "Sasha Cui",
+      "Haoyue Dai",
+      "Daize Dong",
+      "Jiawen Du",
+      "Zhenbang Du",
+      "Ansel Kaplan Erol",
+      "Shicheng Fan",
+      "Yangzhenyu Gao",
+      "Yifeng Guan",
+      "Qijun Han",
+      "Yuwei Han",
+      "Jinghai He",
+      "Thorben Jansen",
+      "Nanshan Jia",
+      "Yingxin Jia",
+      "Yanqiong Jiang",
+      "Bhavya Kailkhura",
+      "Chenxin Li",
+      "Hangqi Li",
+      "Jiahan Li",
+      "Kaican Li",
+      "Shangzhe Li",
+      "Yiyao Li",
+      "Yuchen Li",
+      "Zhi Li",
+      "Zhixu Li",
+      "Zhongzhi Li",
+      "Zongxia Li",
+      "Yuanze Lin",
+      "Yue Liu",
+      "Zhiwei Liu",
+      "Mengyao Lu",
+      "Yifan Lu",
+      "Nanqing Luo",
+      "Satya Sai Srinath Namburi GNVV",
+      "Junzhi Ning",
+      "Peizhi Niu",
+      "Mika Okamoto",
+      "Shu Pu",
+      "Tianhao Qi",
+      "Sucheng Ren",
+      "Chandan Singh",
+      "Haoran Sun",
+      "Jiankai Sun",
+      "Yehui Tang",
+      "Bo Wang",
+      "Chao Wang",
+      "Feng Wang",
+      "Jiayu Wang",
+      "Kangrui Wang",
+      "Tianfu Wang",
+      "Yuhan Wang",
+      "Dongxia Wu",
+      "Huaijin Wu",
+      "Xiyang Wu",
+      "Renqiu Xia",
+      "Zhiqiu Xia",
+      "Weihang Xiao",
+      "Hao Xiong",
+      "Xinyu Yang",
+      "Yaolong Yu",
+      "Long Yuan",
+      "Kaide Zeng",
+      "Congyu Zhang",
+      "Rongzhi Zhang",
+      "Tiezheng Zhang",
+      "Yuhui Zhang",
+      "Zhixian Zhang",
+      "Zongzheng Zhang",
+      "Bingchen Zhao",
+      "Haoyu Zhao",
+      "Yusheng Zhao",
+      "Jie Zhu",
+      "Rojin Ziaei",
+      "Meng Fang",
+      "Jingshen Wang",
+      "Zilong Zheng",
+      "Yu An",
+      "Hector Liu",
+      "Jiawei Zhou",
+      "Yuejiang Liu",
+      "Weitong Zhang",
+      "Xiao Wang",
+      "Ying Wei",
+      "Yao Lu",
+      "Tong Xie",
+      "Sheng Wang",
+      "Dongruo Zhou",
+      "Ningyu Zhang",
+      "Jiaheng Zhang",
+      "Manling Li",
+      "Linjie Li",
+      "Zhen-Yu Zhang",
+      "Calvin Xiao",
+      "Huan-ang Gao",
+      "Patrick Diamond",
+      "Jianqing Fan",
+      "Peter Glynn",
+      "Yun Li",
+      "Tengyu Ma",
+      "Yejin Choi",
+      "David Pennock",
+      "Jun Wang",
+      "Lei Xing",
+      "Alan Yuille",
+      "James Zou",
+      "Chaithanya Bandi",
+      "Vincent Sunn Chen",
+      "Steven Dillmann",
+      "Zhen Dong",
+      "Yuyin Zhou",
+      "Junchi Yan",
+      "Hongyi Wang",
+      "Linjun Zhang",
+      "Zeyu Zheng",
+      "Cihang Xie",
+      "Huaxiu Yao"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303763Z",
+    "dedup_keys": [
+      "arxiv:2612.12838",
+      "title:benchmarking exam executable improvement recursive research rsi self through",
+      "github:aiming-lab/rsi-exam"
+    ],
+    "signals": {
+      "hf_upvotes": 44,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 217,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 50.965,
+    "score_breakdown": {
+      "hf_upvotes": 30.453,
+      "github_stars": 10.769,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "b28c1d9e862a92e9",
+    "kind": "paper",
+    "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+    "summary_en": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent or a game engine, to directly recorded videos, with a target first frame and a text prompt as input to guide the appearance. This design conveys the world state to the model through the reference video and thereby decouples its interaction-induced evolution from visual rendering: the upstream code or engine maintains the game logic and world state explicitly and precisely, whereas EdenLive renders reference video into detailed visual output. This separation enables the world state to be inspected, modified, and tested directly, and interaction can extend to any quantity exposed by the upstream program. To handle references for diverse rendering scenarios, we employ a vision encoder that maps them into a shared feature space despite their differences in geometric granularity and appearance, and condition the video generation model on these features, which mitigates leakage of the reference appearance into the generated video. To enable streaming generation, we distill the generator into a few-step chunk-wise autoregressive model and deploy it in a serving system that pipelines program simulation, reference encoding, and generation with a one-chunk lookahead, so that the system presents the generated video in real time and responds to user interaction. Experiments on short- and long-horizon generation show that EdenLive achieves good reference control and visual quality, while generating 720P videos in real time at over 24 FPS on a single GPU.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11880",
+        "external_id": "2612.11880"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11880",
+        "external_id": "2612.11880"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/VAST-AI-Research/EdenLive",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zehuan Huang",
+      "Tian-Xing Xu",
+      "Chunli Peng",
+      "Cheng Zhang",
+      "Zeyi Zheng",
+      "Yifei Song",
+      "Zekai Gu",
+      "Zhipeng Yu",
+      "Peng Wang",
+      "Yan-Pei Cao"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303867Z",
+    "dedup_keys": [
+      "arxiv:2612.11880",
+      "title:any edenlive from generative real reference rendering time visual",
+      "github:vast-ai-research/edenlive"
+    ],
+    "signals": {
+      "hf_upvotes": 28,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 491,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 47.578,
+    "score_breakdown": {
+      "hf_upvotes": 26.938,
+      "github_stars": 12.397,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "7397b3f67baa80a5",
+    "kind": "model",
+    "title": "Nanbeige/Nanbeige4.3-3B",
+    "summary_en": "text-generation, transformers, nanbeige, llm, agent, conversational, custom_code",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "external_id": "Nanbeige/Nanbeige4.3-3B"
+      },
+      {
+        "source": "hf_base_model:finetune",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.2-3B",
+        "external_id": "Nanbeige/Nanbeige4.2-3B"
+      }
+    ],
+    "actors": [
+      "Nanbeige"
+    ],
+    "published_at": "2026-12-08T01:40:01Z",
+    "first_seen_at": "2026-12-09T12:06:59.299268Z",
+    "dedup_keys": [
+      "hf:nanbeige/nanbeige4.3-3b"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 119,
+      "hf_downloads": 8,
+      "hf_trending_score": 41.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 47.029,
+    "score_breakdown": {
+      "hf_trending": 22.426,
+      "hf_downloads": 4.394,
+      "hf_likes": 14.362,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -2.153
+    }
+  },
+  {
+    "id": "5ce14f8dcf5dcdfa",
+    "kind": "paper",
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "summary_en": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag",
+      "multimodal",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11712",
+        "external_id": "2612.11712"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11712",
+        "external_id": "2612.11712"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/dyfcalid/code-any-shape",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zehan Zheng",
+      "Wei Cao",
+      "Chenlong Wang",
+      "Xingrui Wang",
+      "Esther Xu Fei",
+      "Jianwen Xie",
+      "Yaoyao Liu",
+      "Jieneng Chen",
+      "Alan Yuille"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303794Z",
+    "dedup_keys": [
+      "arxiv:2612.11712",
+      "title:any code feedforward from generation image program shape single",
+      "github:dyfcalid/code-any-shape"
+    ],
+    "signals": {
+      "hf_upvotes": 43,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 28,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 45.252,
+    "score_breakdown": {
+      "hf_upvotes": 30.274,
+      "github_stars": 6.735,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "6fadd7d4a01b2466",
+    "kind": "paper",
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "summary_en": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required at inference. Second, training on complementary tasks can improve performance on targeted benchmarks and transfer to tasks that require similar capabilities. Third, higher benchmark scores can come at the expense of user experience with longer reasoning, redundant tool calls, and failures to deliver before the context window runs out. We release the model weights, training data, environments, and infrastructure code to support further research on post-training.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.09708",
+        "external_id": "2612.09708"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.09708",
+        "external_id": "2612.09708"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/zgcagi/ZGCM-1.5",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "ZGCM Team",
+      "Haoxiang Guan",
+      "Jiyan He",
+      "Yifei Shen",
+      "Xiaoqing Zhang",
+      "Shuai Chen",
+      "Zhangquan Chen",
+      "Wenjun Feng",
+      "Jinghao Guo",
+      "Guang Liang",
+      "Xinping Lei",
+      "Hao Liu",
+      "Shuai Liu",
+      "Yuxuan Ren",
+      "Jinbo Sun",
+      "Chuyang Wei",
+      "Yantai Xie",
+      "Yanzhi Zhang",
+      "Kexin Zhou",
+      "Minghang Zhu",
+      "Kai Chen",
+      "Yitong Duan",
+      "Weiyang Jin",
+      "Tie-Yan Liu",
+      "Duyu Tang",
+      "Yu Shi",
+      "Zihan Zhang",
+      "Shuxin Zheng"
+    ],
+    "published_at": "2026-12-06T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303617Z",
+    "dedup_keys": [
+      "arxiv:2612.09708",
+      "title:27b and benchmaxxing fully gains limits open post study the training zgcm",
+      "github:zgcagi/zgcm-1.5"
+    ],
+    "signals": {
+      "hf_upvotes": 67,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 8,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 5,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 44.893,
+    "score_breakdown": {
+      "hf_upvotes": 33.756,
+      "github_stars": 4.394,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -5.257
+    }
+  },
+  {
+    "id": "6c1cc55b063e7c53",
+    "kind": "paper",
+    "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+    "summary_en": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.09310",
+        "external_id": "2612.09310"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.09310",
+        "external_id": "2612.09310"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/AMAP-ML/ECOS",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Chengxiang Huang",
+      "Haopeng Zhang",
+      "Rui Dai",
+      "Kaikui Liu",
+      "Xiangxiang Chu",
+      "Piotr Koniusz"
+    ],
+    "published_at": "2026-12-06T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303677Z",
+    "dedup_keys": [
+      "arxiv:2612.09310",
+      "title:calibrated distillation ecos exploration policy self",
+      "github:amap-ml/ecos"
+    ],
+    "signals": {
+      "hf_upvotes": 49,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 25,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 40.555,
+    "score_breakdown": {
+      "hf_upvotes": 31.296,
+      "github_stars": 6.516,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -5.257
+    }
+  },
+  {
+    "id": "6d1b0d48ac00db4d",
+    "kind": "paper",
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "summary_en": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejected the fault in generation 1 and matched baseline loss. Together, these results show that pairing closed-loop self-hosted optimization with independent verification and automated promotion enables an optimizer to safely compound its own execution speed across generations.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11567",
+        "external_id": "2612.11567"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11567",
+        "external_id": "2612.11567"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/INTOSYN/aritheia",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Xingyu Yi",
+      "Chen Zhao",
+      "Yunshen Zhou",
+      "Xin Guo"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303820Z",
+    "dedup_keys": [
+      "arxiv:2612.11567",
+      "title:armil improvement infrastructure recursive self verifiable",
+      "github:intosyn/aritheia"
+    ],
+    "signals": {
+      "hf_upvotes": 42,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 2,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 40.53,
+    "score_breakdown": {
+      "hf_upvotes": 30.09,
+      "github_stars": 2.197,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "8a0c3d1b651b0817",
+    "kind": "paper",
+    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "summary_en": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked voxel tokens from the unmasked ones, so it learns to complete unobserved regions behind tall buildings. A geometry-anchored shortcut feeds the noisy latent and the observed geometry of every token to the decoder. Geo-Semantic Conditioning provides each chunk of a fixed metric size with a point cloud and image features aggregated from the input views. We train on real aerial images paired with city meshes, supplemented with synthetic data from public city models. On three cities unseen during training, MetroMesh reduces the Chamfer distance by 26-66% over the best baseline per city in the extremely sparse setting, and its distilled variant runs 1.2-2.0x faster than 2DGS.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.13005",
+        "external_id": "2612.13005"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.13005",
+        "external_id": "2612.13005"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/naver-ai/metro-mesh",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Minkyung Kwon",
+      "Youngjin Shin",
+      "Jooho Son",
+      "Sangoh Kim",
+      "Seungryong Kim",
+      "Jin-Hwa Kim"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303845Z",
+    "dedup_keys": [
+      "arxiv:2612.13005",
+      "title:aerial anchored city completion from generation geometry masked mesh metromesh sparse via views voxel",
+      "github:naver-ai/metro-mesh"
+    ],
+    "signals": {
+      "hf_upvotes": 39,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 9,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 39.859,
+    "score_breakdown": {
+      "hf_upvotes": 29.511,
+      "github_stars": 4.605,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "705d81fda1205229",
+    "kind": "paper",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "summary_en": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, τ-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "speech",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.13684",
+        "external_id": "2612.13684"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.13684",
+        "external_id": "2612.13684"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/AmphionTeam/AmphionLive",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Jiaqi Li",
+      "Yutong Bian",
+      "Yanglin Zhang",
+      "Zihao Wang",
+      "Wancheng Niu",
+      "Luoyuan Zhang",
+      "Junjie Ma",
+      "Yingda Shen",
+      "Yuxiang Wang",
+      "Zhizheng Wu"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304523Z",
+    "dedup_keys": [
+      "arxiv:2612.13684",
+      "title:agent amphionlive duplex full interaction open source voice",
+      "github:amphionteam/amphionlive"
+    ],
+    "signals": {
+      "hf_upvotes": 12,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 49,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 3,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 38.087,
+    "score_breakdown": {
+      "hf_upvotes": 20.52,
+      "github_stars": 7.824,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "afc31c485bbf2f09",
+    "kind": "model",
+    "title": "d3xvn/pawn",
+    "summary_en": "mlx, chess, transformer, searchless-chess",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/d3xvn/pawn",
+        "external_id": "d3xvn/pawn"
+      }
+    ],
+    "actors": [
+      "d3xvn"
+    ],
+    "published_at": "2026-12-06T12:09:47Z",
+    "first_seen_at": "2026-12-09T12:06:59.299235Z",
+    "dedup_keys": [
+      "hf:d3xvn/pawn"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 45,
+      "hf_downloads": 0,
+      "hf_trending_score": 41.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 37.415,
+    "score_breakdown": {
+      "hf_trending": 22.426,
+      "hf_likes": 11.486,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -4.497
+    }
+  },
+  {
+    "id": "b61ea8c54b647173",
+    "kind": "paper",
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "summary_en": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.13675",
+        "external_id": "2612.13675"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.13675",
+        "external_id": "2612.13675"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/zyy182/OSCP",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yaoyin Zhang",
+      "Chongjun Tu",
+      "Zhibo Wang",
+      "Wei Cheng",
+      "Shuang Li",
+      "Difan Zou",
+      "Gang Yu"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303989Z",
+    "dedup_keys": [
+      "arxiv:2612.13675",
+      "title:agents change for learning ordered oscp prediction reinforcement state",
+      "github:zyy182/oscp"
+    ],
+    "signals": {
+      "hf_upvotes": 17,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 5,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 36.45,
+    "score_breakdown": {
+      "hf_upvotes": 23.123,
+      "github_stars": 3.584,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "1a8cf7cea60e1dbd",
+    "kind": "paper",
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "summary_en": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.12434",
+        "external_id": "2612.12434"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.12434",
+        "external_id": "2612.12434"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/mbzuai-pai/RiboLoop",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Jiahao Zhang",
+      "Shiyu Jiang",
+      "Xinyue Xu",
+      "Jiayuan Ding",
+      "Hao Wang",
+      "Mohsen Guizani",
+      "Fakhreddine",
+      "Karray",
+      "Le Song",
+      "Chenglong Li",
+      "Adrian Weller",
+      "Yanjun Li",
+      "Lijie Hu"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304020Z",
+    "dedup_keys": [
+      "arxiv:2612.12434",
+      "title:and efficient foundation interpretable model parameter riboloop rna",
+      "github:mbzuai-pai/riboloop"
+    ],
+    "signals": {
+      "hf_upvotes": 16,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 4,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 35.628,
+    "score_breakdown": {
+      "hf_upvotes": 22.666,
+      "github_stars": 3.219,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "4e08161acf96bd93",
+    "kind": "paper",
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "summary_en": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.13700",
+        "external_id": "2612.13700"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.13700",
+        "external_id": "2612.13700"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Mengting Chen",
+      "Zuan Gao",
+      "Taihang Hu",
+      "Yefeng Shen",
+      "Xingjian Wang",
+      "Zhao Wang",
+      "Zhengtao Wu",
+      "Hao Yan",
+      "Ge Wu",
+      "Hao Sun",
+      "Tao Liu",
+      "Yaqi Cai",
+      "Wei Li",
+      "Bo Zheng"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303945Z",
+    "dedup_keys": [
+      "arxiv:2612.13700",
+      "title:and high interactive quality streaming try video virtual wearact",
+      "github:taobaotmall-algorithmproducts/wearact"
+    ],
+    "signals": {
+      "hf_upvotes": 21,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 5,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 34.055,
+    "score_breakdown": {
+      "hf_upvotes": 24.728,
+      "github_stars": 3.584,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "c19855994a9a8185",
+    "kind": "paper",
+    "title": "What Memory Do World Models Need?",
+    "summary_en": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.13504",
+        "external_id": "2612.13504"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.13504",
+        "external_id": "2612.13504"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Aswhalefall/AptMem",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Mingxuan Cui",
+      "Shihua Zhang",
+      "Haiquan Lu",
+      "Xinchao Wang"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304358Z",
+    "dedup_keys": [
+      "arxiv:2612.13504",
+      "title:memory models need what world",
+      "github:aswhalefall/aptmem"
+    ],
+    "signals": {
+      "hf_upvotes": 15,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 33.31,
+    "score_breakdown": {
+      "hf_upvotes": 22.181,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "dc7a448d28836e2c",
+    "kind": "paper",
+    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+    "summary_en": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map predictor, repurposed from the editing diffusion transformer, predicts a sparse edit map in a single forward step, and a sparse editor, fine-tuned from the same model, denoises only the marked tokens and copies the rest from the input. Unedited tokens are thus kept exactly, and compute follows the edit. Experiments on few-step and many-step image editors and a video editor show high-quality edits with 2.8 to 3.9times less diffusion transformer compute, more than prior region-skipping methods and superior content preservation. The method further enables map-guided editing and drift-free multi-turn editing.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11698",
+        "external_id": "2612.11698"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11698",
+        "external_id": "2612.11698"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/chih-hao-lin/revelio",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Chih-Hao Lin",
+      "Jin Huang",
+      "Haoxiang Li",
+      "Shenlong Wang"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304493Z",
+    "dedup_keys": [
+      "arxiv:2612.11698",
+      "title:and edit edit editing faithful fantastic fast maps sparse them tokens where with",
+      "github:chih-hao-lin/revelio"
+    ],
+    "signals": {
+      "hf_upvotes": 13,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 5,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 32.939,
+    "score_breakdown": {
+      "hf_upvotes": 21.112,
+      "github_stars": 3.584,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "090cb8310902ea2d",
+    "kind": "paper",
+    "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+    "summary_en": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline settings; we define this as Intent Mismatch. Second, offline-trained models inherently lack the ability to remain silent when appropriate; we define this as Proactive Mismatch. To bridge both gaps, we first introduce StreamAgent, a training-free agentic framework that guides offline MLLMs to focus on current frames before retrieving earlier evidence on demand, and to actively control when to respond. While StreamAgent brings broad gains without training, its multi-step pipeline requires extra computation and remains susceptible to errors in intermediate frame selection and response filtering. To address this, we propose StreamAPD, a single-stage, self-supervised agentic policy distillation paradigm. By using StreamAgent built on the same base model as a teacher, StreamAPD internalizes this multi-step behavior directly into the model weights for end-to-end inference. Experiments across nine streaming benchmarks and three MLLM backbones show that StreamAPD matches or surpasses StreamAgent and existing online MLLMs while preserving the models' offline video understanding capabilities, achieving broad and substantial gains across streaming perception, memory, and proactive interaction (e.g., up to +13.13 points in Overall score and +28.40 points on StreamingBench Proactive).",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11333",
+        "external_id": "2612.11333"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11333",
+        "external_id": "2612.11333"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Alexios-hub/StreamAPD",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Hongbo Liu",
+      "Peixian Chen",
+      "Kai Zou",
+      "Dian Zheng",
+      "Xiaozhe Li",
+      "Zican Hu",
+      "Peiyuan Zhang",
+      "Mengdan Zhang",
+      "Sihan Liu",
+      "Wei Liu",
+      "Weibo Gu",
+      "Shengjie Zhao"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304547Z",
+    "dedup_keys": [
+      "arxiv:2612.11333",
+      "title:agentic distillation for improving interaction llms offline online policy self streamapd via video",
+      "github:alexios-hub/streamapd"
+    ],
+    "signals": {
+      "hf_upvotes": 12,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 3,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.536,
+    "score_breakdown": {
+      "hf_upvotes": 20.52,
+      "github_stars": 2.773,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "54cec2af9809f269",
+    "kind": "paper",
+    "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+    "summary_en": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified representation space and fine-tuned for downstream dexterous robot control. We further introduce post-training strategies, including multi-view adaptation, random wrist-view dropout, and training-time RTC, to reduce the observation mismatch and enable smooth real-time execution. Extensive experiments on diverse in-domain and out-of-domain tasks show that DexWAM consistently outperforms strong baselines and generalizes well to unseen scenes. Our results validate the effectiveness of large-scale egocentric human pre-training for learning generalist dexterous robot policies with limited robot supervision.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.09718",
+        "external_id": "2612.09718"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.09718",
+        "external_id": "2612.09718"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/zhaorw02/DexWAM",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Ruowen Zhao",
+      "Rongxu Cui",
+      "Jingrui Pang",
+      "Zuyan Liu",
+      "Jiangfeng Liu",
+      "Jiahui Tian",
+      "Shuhe Huang",
+      "Chengwen Zhang",
+      "Chendong Xiang",
+      "Kai Ma",
+      "Hengkai Tan",
+      "Jun Zhu"
+    ],
+    "published_at": "2026-12-06T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303917Z",
+    "dedup_keys": [
+      "arxiv:2612.09718",
+      "title:action data dexterous dexwam egocentric from general human learning model world",
+      "github:zhaorw02/dexwam"
+    ],
+    "signals": {
+      "hf_upvotes": 21,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 6,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.363,
+    "score_breakdown": {
+      "hf_upvotes": 24.728,
+      "github_stars": 3.892,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -5.257
+    }
+  },
+  {
+    "id": "88ff8770ce0ee2f7",
+    "kind": "paper",
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "summary_en": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11717",
+        "external_id": "2612.11717"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11717",
+        "external_id": "2612.11717"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/aigc3d/PointSplatV2",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yujie Guo",
+      "Lingteng Qiu",
+      "Yihui Yang",
+      "Yudong Jin",
+      "Rui Peng",
+      "Zilong Dong",
+      "Xiaowei Zhou"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304393Z",
+    "dedup_keys": [
+      "arxiv:2612.11717",
+      "title:based feed forward gaussian pointsplatv2 query reconstruction",
+      "github:aigc3d/pointsplatv2"
+    ],
+    "signals": {
+      "hf_upvotes": 15,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 10,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.22,
+    "score_breakdown": {
+      "hf_upvotes": 22.181,
+      "github_stars": 4.796,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "c51872350dbf513a",
+    "kind": "model",
+    "title": "tazmannner/H3-Image-to-Splat",
+    "summary_en": "image-to-3d, minimax-h3, comfyui, gaussian-splatting, 3d",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/tazmannner/H3-Image-to-Splat",
+        "external_id": "tazmannner/H3-Image-to-Splat"
+      }
+    ],
+    "actors": [
+      "tazmannner"
+    ],
+    "published_at": "2026-12-07T14:21:34Z",
+    "first_seen_at": "2026-12-09T12:06:59.299250Z",
+    "dedup_keys": [
+      "hf:tazmannner/h3-image-to-splat"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 44,
+      "hf_downloads": 0,
+      "hf_trending_score": 41.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 30.986,
+    "score_breakdown": {
+      "hf_trending": 22.426,
+      "hf_likes": 11.42,
+      "age_decay": -2.86
+    }
+  },
+  {
+    "id": "186f2e855ebcf7a0",
+    "kind": "paper",
+    "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+    "summary_en": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output distributions. From a statistical manifold perspective, a teacher is unreachable when its output distributions lie off the student's manifold, which is the set of distributions the student architecture can represent. The same-architecture RL teacher is reachable by construction, and larger same-family teachers are harder to fit. Distilled from its own RL model, Qwen3-1.7B reaches a final top-16 overlap ratio of 0.9816 and a KL divergence of 0.0016. With Qwen3-4B-RL and Qwen3-8B-RL as teachers, its overlap ratio plateaus near 0.75, with final KL of 0.2907 and 0.1665, respectively. Normalized geometric mixtures of pre-RL and RL output distributions remain close to the student's manifold. Across five mixture weights from 0.8 to 1.2, Qwen3-1.7B/4B/8B fit their respective geometric mixture targets with final overlap ratios above 0.94 and KL below 0.01. In multi-teacher OPD, domain-routed distillation yields a closer fit to each domain's RL teacher than unrouted distillation from mixtures of the teachers' output distributions, achieving a mean final overlap ratio of 0.9759 and a mean KL of 0.0036 across math and code. The code is available on https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11322",
+        "external_id": "2612.11322"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11322",
+        "external_id": "2612.11322"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Mohan Jing",
+      "Yue Yang",
+      "Kaili Zhang",
+      "Bo Tang",
+      "Tao Liu",
+      "Weiqing Li"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.304471Z",
+    "dedup_keys": [
+      "arxiv:2612.11322",
+      "title:all are distillation manifold not policy reachable statistical teachers view",
+      "github:jmh0527/not-all-teachers-are-reachable"
+    ],
+    "signals": {
+      "hf_upvotes": 13,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 30.325,
+    "score_breakdown": {
+      "hf_upvotes": 21.112,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -3.757
+    }
+  },
+  {
+    "id": "2139684ea9e9ca8e",
+    "kind": "paper",
+    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+    "summary_en": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices. DreamLite2 features a 0.39B-parameter hybrid DiT backbone that combines linear and full attention to balance computational efficiency and visual modeling capacity. A lightweight module further downsamples VAE latents to reduce per-step computation, yielding an overall spatial downsampling factor of 32times relative to the input image. For training, we first adopt progressive omni pretraining followed by supervised fine-tuning to establish complementary generation and editing capabilities. Task-specific post-training then refines a generation expert through on-policy distillation (OPD) from a strong server-side teacher and an editing expert through reinforcement learning. Their complementary capabilities are consolidated into a unified compact model through task-routed multi-teacher OPD. Finally, a two-stage step-distillation pipeline enables four-step, 1024 times 1024 image generation and editing in under 3 seconds on an iPhone 17 Pro. Experiments show that DreamLite2 outperforms existing on-device models, delivering high-quality, versatile image generation and editing under mobile resource constraints.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.12225",
+        "external_id": "2612.12225"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.12225",
+        "external_id": "2612.12225"
+      }
+    ],
+    "actors": [
+      "Haoxiang Rao",
+      "Kailai Feng",
+      "Yuxiang Wei",
+      "Bo Chen",
+      "Yang Pan",
+      "Wei Zhou",
+      "Chun Liu",
+      "Xiaoming Li",
+      "Fang Zhao",
+      "Caifeng Shan",
+      "Jagmohan Chauhan",
+      "Yuan Gao",
+      "Daniel K. Du"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.303968Z",
+    "dedup_keys": [
+      "arxiv:2612.12225",
+      "title:and device diffusion dreamlite2 editing efficient generation hybrid image transformer with"
+    ],
+    "signals": {
+      "hf_upvotes": 17,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.866,
+    "score_breakdown": {
+      "hf_upvotes": 23.123,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -2.257
+    }
+  },
+  {
+    "id": "88fdaabba7f2d561",
+    "kind": "release",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "summary_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-08T18:00:00Z",
+    "first_seen_at": "2026-12-09T12:06:59.660644Z",
+    "dedup_keys": [
+      "url:openai.com/index/vulnerability-response-with-ai",
+      "title:coordinated critical response scaling vulnerabilities"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 28.868,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.132
+    }
+  },
+  {
+    "id": "cc746828bef658ba",
+    "kind": "release",
+    "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+    "summary_en": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-08T17:24:54Z",
+    "first_seen_at": "2026-12-09T12:07:01.394045Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap",
+      "title:and and bias deepsap detection improve junction nvidia parabricks reduce reference splice with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 28.831,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.169
+    }
+  },
+  {
+    "id": "88374e6f8e5563ac",
+    "kind": "release",
+    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "summary_en": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-08T17:00:00Z",
+    "first_seen_at": "2026-12-09T12:07:01.394091Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency",
+      "title:50x efficiency energy global kilometer more run scale simulations weather with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 28.805,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.195
+    }
+  },
+  {
+    "id": "b75263bd4b116d1d",
+    "kind": "release",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "deepmind",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "deepmind"
+    ],
+    "published_at": "2026-12-08T14:20:38Z",
+    "first_seen_at": "2026-12-09T12:07:00.342531Z",
+    "dedup_keys": [
+      "url:deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "title:banana brings control creative images nano precise your"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 28.639,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.361
+    }
+  },
+  {
+    "id": "3c47127d97e8284a",
+    "kind": "model",
+    "title": "lion-ai/wilga",
+    "summary_en": "text-to-speech, onnx, tts, polish, english, cpu, webassembly",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/lion-ai/wilga",
+        "external_id": "lion-ai/wilga"
+      }
+    ],
+    "actors": [
+      "lion-ai"
+    ],
+    "published_at": "2026-11-24T18:12:47Z",
+    "first_seen_at": "2026-12-09T12:06:59.299376Z",
+    "dedup_keys": [
+      "hf:lion-ai/wilga"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 41,
+      "hf_downloads": 596,
+      "hf_trending_score": 38.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 27.859,
+    "score_breakdown": {
+      "hf_trending": 21.981,
+      "hf_downloads": 12.784,
+      "hf_likes": 11.213,
+      "has_weights": 4.0,
+      "age_decay": -22.119
+    }
+  },
+  {
+    "id": "8010fde54e5eb047",
+    "kind": "release",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "huggingface",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "huggingface"
+    ],
+    "published_at": "2026-12-08T20:06:21Z",
+    "first_seen_at": "2026-12-09T12:07:01.015140Z",
+    "dedup_keys": [
+      "url:huggingface.co/blog/allenai/specter3",
+      "title:and embeddings for patent retrieval scientific search specter3"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 22.999,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "topic_match": 4.0,
+      "age_decay": -1.001
+    }
+  },
+  {
+    "id": "3526e95dd08103b9",
+    "kind": "model",
+    "title": "GrayShine/WeGen2",
+    "summary_en": "text-to-image, image-generation, image-editing, multimodal, pixel-space, mixture-of-experts",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/GrayShine/WeGen2",
+        "external_id": "GrayShine/WeGen2"
+      }
+    ],
+    "actors": [
+      "GrayShine"
+    ],
+    "published_at": "2026-11-17T13:51:38Z",
+    "first_seen_at": "2026-12-09T12:06:59.299397Z",
+    "dedup_keys": [
+      "hf:grayshine/wegen2"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 38,
+      "hf_downloads": 406,
+      "hf_trending_score": 37.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 19.944,
+    "score_breakdown": {
+      "hf_trending": 21.826,
+      "hf_downloads": 12.018,
+      "hf_likes": 10.991,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -32.891
+    }
+  }
+]
