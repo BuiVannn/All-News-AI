@@ -1,5 +1,148 @@
 [
   {
+    "id": "0e51bcbefaa9c50a",
+    "kind": "paper",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "summary_en": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "robotics",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.17181",
+        "external_id": "2612.17181"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.17181",
+        "external_id": "2612.17181"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Junwei He",
+      "Hongbo Ma",
+      "Qinfeng Xiao",
+      "Jiakui Hu",
+      "Heyuan Li",
+      "Xiangchen Yin",
+      "Meng Luo",
+      "Runyi Yang",
+      "Liaoyuan Fan",
+      "Yapeng Mi",
+      "Song Wang",
+      "Yanjun Zhao",
+      "Yuanhao Su",
+      "Xiao Cui",
+      "Jie Huang",
+      "Zhe Cao",
+      "Dubing Chen",
+      "Sibo Wang",
+      "Shuangkang Fang",
+      "Guanting Dong",
+      "Guanyu Jiang",
+      "Rui Huang",
+      "Yiwu Zhong",
+      "Xiaoguang Han",
+      "Chenfanfu Jiang",
+      "Houqiang Li",
+      "Ping Luo",
+      "Marc Pollefeys",
+      "Luc Van Gool"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578404Z",
+    "dedup_keys": [
+      "arxiv:2612.17181",
+      "title:and applications benchmarks coding foundations methods representations",
+      "github:halley-lab/awesome-3d-coding"
+    ],
+    "signals": {
+      "hf_upvotes": 93,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 154,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 55.938,
+    "score_breakdown": {
+      "hf_upvotes": 36.346,
+      "github_stars": 10.087,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "610d225b3d05ce5d",
+    "kind": "model",
+    "title": "Zyphra/ZAYA1.5-8B-Diffusion",
+    "summary_en": "text-generation, transformers, zaya, diffusion, speculative-decoding, mixture-of-experts, tool-calling",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+        "external_id": "Zyphra/ZAYA1.5-8B-Diffusion"
+      }
+    ],
+    "actors": [
+      "Zyphra"
+    ],
+    "published_at": "2026-12-09T13:01:37Z",
+    "first_seen_at": "2026-12-11T15:54:46.518662Z",
+    "dedup_keys": [
+      "hf:zyphra/zaya1.5-8b-diffusion"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 79,
+      "hf_downloads": 246,
+      "hf_trending_score": 75.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 54.969,
+    "score_breakdown": {
+      "hf_trending": 25.984,
+      "hf_downloads": 11.019,
+      "hf_likes": 13.146,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -3.18
+    }
+  },
+  {
     "id": "8604e69a79a37d1f",
     "kind": "paper",
     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
@@ -39,14 +182,14 @@
       "Chenfei Wu"
     ],
     "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654723Z",
+    "first_seen_at": "2026-12-11T15:54:46.578511Z",
     "dedup_keys": [
       "arxiv:2612.15631",
       "title:audio code generation language pure qwen representation svg unified via vision",
       "github:qwenlm/qwen-svg"
     ],
     "signals": {
-      "hf_upvotes": 17,
+      "hf_upvotes": 39,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -59,14 +202,14 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 46.616,
+    "score": 52.399,
     "score_breakdown": {
-      "hf_upvotes": 23.123,
+      "hf_upvotes": 29.511,
       "github_stars": 14.883,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -3.39
+      "age_decay": -3.995
     }
   },
   {
@@ -96,15 +239,15 @@
       "SteelmanLabs"
     ],
     "published_at": "2026-12-10T13:37:26Z",
-    "first_seen_at": "2026-12-11T06:14:41.646985Z",
+    "first_seen_at": "2026-12-11T15:54:46.518517Z",
     "dedup_keys": [
       "hf:steelmanlabs/dexter-1-0.8b"
     ],
     "signals": {
       "hf_upvotes": 0,
-      "hf_likes": 79,
+      "hf_likes": 141,
       "hf_downloads": 0,
-      "hf_trending_score": 77.0,
+      "hf_trending_score": 135.0,
       "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
@@ -114,13 +257,157 @@
       "has_code": false,
       "has_weights": true
     },
-    "score": 46.247,
+    "score": 50.7,
     "score_breakdown": {
-      "hf_trending": 26.14,
-      "hf_likes": 13.146,
+      "hf_trending": 29.476,
+      "hf_likes": 14.867,
       "has_weights": 4.0,
       "topic_match": 4.0,
-      "age_decay": -1.039
+      "age_decay": -1.643
+    }
+  },
+  {
+    "id": "2b69df920760f9c7",
+    "kind": "paper",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "summary_en": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.17246",
+        "external_id": "2612.17246"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.17246",
+        "external_id": "2612.17246"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Fei Shen",
+      "Linrui Xu",
+      "Chuancheng Shi",
+      "Chenhang Cui",
+      "Yixin Xiang",
+      "Yue Feng",
+      "Shuyi Miao",
+      "Jian Yu",
+      "Xiaohao Liu",
+      "Jinhe Bi",
+      "Pengyang Shao",
+      "Yanpeng Sun",
+      "Xiaobo Xia",
+      "Tat-Seng Chua"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578476Z",
+    "dedup_keys": [
+      "arxiv:2612.17246",
+      "title:and foundation harnessing knowledge large latent models understanding",
+      "github:muzishen/awesome-latent-knowledge"
+    ],
+    "signals": {
+      "hf_upvotes": 80,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 19,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 50.652,
+    "score_breakdown": {
+      "hf_upvotes": 35.156,
+      "github_stars": 5.991,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "772c7def61d70dae",
+    "kind": "paper",
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "summary_en": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.14777",
+        "external_id": "2612.14777"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.14777",
+        "external_id": "2612.14777"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/GenuX-Tech/ObjectAnchor",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Liujia Ma",
+      "Yiming Hao",
+      "Jiewen Xiao",
+      "Yuantao Chen",
+      "Mutian Xu",
+      "Xiaoguang Han"
+    ],
+    "published_at": "2026-12-09T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578453Z",
+    "dedup_keys": [
+      "arxiv:2612.14777",
+      "title:anchor centric generative instance object rendering scaling video",
+      "github:genux-tech/objectanchor"
+    ],
+    "signals": {
+      "hf_upvotes": 83,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 9,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 48.057,
+    "score_breakdown": {
+      "hf_upvotes": 35.447,
+      "github_stars": 4.605,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.995
     }
   },
   {
@@ -167,14 +454,14 @@
       "Yue Wang"
     ],
     "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654695Z",
+    "first_seen_at": "2026-12-11T15:54:46.578606Z",
     "dedup_keys": [
       "arxiv:2612.17346",
       "title:better code diffusion for image language model pixels programs",
       "github:hongyang-du/code_as_pixels"
     ],
     "signals": {
-      "hf_upvotes": 17,
+      "hf_upvotes": 27,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -187,67 +474,74 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 43.159,
+    "score": 46.089,
     "score_breakdown": {
-      "hf_upvotes": 23.123,
+      "hf_upvotes": 26.658,
       "github_stars": 9.926,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.89
+      "age_decay": -2.495
     }
   },
   {
-    "id": "772c7def61d70dae",
+    "id": "a4a0a607d5082d1b",
     "kind": "paper",
-    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-    "summary_en": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "summary_en": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
       "rag",
+      "multimodal",
       "cv",
-      "eval"
+      "robotics",
+      "eval",
+      "infra"
     ],
     "links": [
       {
         "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.14777",
-        "external_id": "2612.14777"
+        "url": "https://huggingface.co/papers/2612.16918",
+        "external_id": "2612.16918"
       },
       {
         "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.14777",
-        "external_id": "2612.14777"
+        "url": "https://arxiv.org/abs/2612.16918",
+        "external_id": "2612.16918"
       },
       {
         "source": "github",
-        "url": "https://github.com/GenuX-Tech/ObjectAnchor",
+        "url": "https://github.com/Weiyu0726/MiDiVLA",
         "external_id": null
       }
     ],
     "actors": [
-      "Liujia Ma",
-      "Yiming Hao",
-      "Jiewen Xiao",
-      "Yuantao Chen",
-      "Mutian Xu",
-      "Xiaoguang Han"
+      "Weiyu Zhao",
+      "Haozhe Xie",
+      "Shuo Yang",
+      "Sizhe Zhao",
+      "Huan Wang",
+      "Shuigen Wang",
+      "Qinglin Liu",
+      "Chenyang Wang",
+      "Shengping Zhang",
+      "Xiangyang Ji"
     ],
-    "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654580Z",
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578528Z",
     "dedup_keys": [
-      "arxiv:2612.14777",
-      "title:anchor centric generative instance object rendering scaling video",
-      "github:genux-tech/objectanchor"
+      "arxiv:2612.16918",
+      "title:action actions decoupled from internet language latent midivla models multi pretraining scale videos vision with",
+      "github:weiyu0726/midivla"
     ],
     "signals": {
-      "hf_upvotes": 58,
+      "hf_upvotes": 33,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 0,
+      "github_stars": 21,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -255,13 +549,90 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 41.23,
+    "score": 43.898,
     "score_breakdown": {
-      "hf_upvotes": 32.62,
+      "hf_upvotes": 28.211,
+      "github_stars": 6.182,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -3.39
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "0927b352212d3463",
+    "kind": "paper",
+    "title": "Can Coding Agents Build Search Engines?",
+    "summary_en": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.16984",
+        "external_id": "2612.16984"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.16984",
+        "external_id": "2612.16984"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Jianlyu Chen",
+      "Bingyu Yan",
+      "Haoran Jin",
+      "Niklas Muennighoff",
+      "Jianjin Zhang",
+      "Nan Wang",
+      "Jiahao Wang",
+      "Lei Xiong",
+      "Siqi Bao",
+      "Chaozhuo Li",
+      "Qiwei Ye",
+      "Defu Lian",
+      "Zheng Liu"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578591Z",
+    "dedup_keys": [
+      "arxiv:2612.16984",
+      "title:agents build can coding engines search",
+      "github:vectorspacelab/search-engine-bench"
+    ],
+    "signals": {
+      "hf_upvotes": 28,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 16,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 3,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 42.109,
+    "score_breakdown": {
+      "hf_upvotes": 26.938,
+      "github_stars": 5.666,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
     }
   },
   {
@@ -316,14 +687,14 @@
       "Wen Gao"
     ],
     "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654786Z",
+    "first_seen_at": "2026-12-11T15:54:46.578619Z",
     "dedup_keys": [
       "arxiv:2612.14377",
       "title:agent for framework household manipulation mobile mobilerua",
       "github:kaname-madoka18/mobilerua"
     ],
     "signals": {
-      "hf_upvotes": 14,
+      "hf_upvotes": 27,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -336,14 +707,294 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 37.076,
+    "score": 41.465,
     "score_breakdown": {
-      "hf_upvotes": 21.664,
+      "hf_upvotes": 26.658,
       "github_stars": 6.802,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -3.39
+      "age_decay": -3.995
+    }
+  },
+  {
+    "id": "570b76f11cca7f9d",
+    "kind": "paper",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "summary_en": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with one another, corrupting the renderings of other chunks. In this paper, we present ReMemSplat (Retrieval from Token Memory for Gaussian Splatting), which extends query-based feed-forward 3DGS with two memories from which each chunk retrieves information of previous chunks, by rendering and by token selection. Since reconstructed regions need not be generated again, ReMemSplat retrieves previous Gaussians from a 3D Gaussian spatial memory by rendering them into the current views, and initializes queries only in newly observed or poorly reconstructed regions. To better recover these regions, the decoder retrieves relevant tokens from a token memory retrieval. A streaming token refiner further retrieves the existing tokens affected by the current chunk and refines them with the new ones, preventing each chunk from degrading the renderings of the others. Across five datasets, ReMemSplat outperforms offline and streaming baselines, scales to sequence lengths at which offline methods run out of memory, and supports continual scene updates.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.17335",
+        "external_id": "2612.17335"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.17335",
+        "external_id": "2612.17335"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/cvlab-kaist/ReMemSplat",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Honggyu An",
+      "Mungyeom Kim",
+      "Minkyeong Jeon",
+      "Jisang Han",
+      "Jaewoo Jung",
+      "Sunghwan Hong",
+      "Takuya Narihira",
+      "Kazumi Fukuda",
+      "Donghwan Shin",
+      "Yuki Mitsufuji",
+      "Seungryong Kim"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578632Z",
+    "dedup_keys": [
+      "arxiv:2612.17335",
+      "title:feed forward gaussian long memory retrieval sequence splatting streaming token with",
+      "github:cvlab-kaist/rememsplat"
+    ],
+    "signals": {
+      "hf_upvotes": 26,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 40.842,
+    "score_breakdown": {
+      "hf_upvotes": 26.367,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "8c85411b18200c58",
+    "kind": "paper",
+    "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+    "summary_en": "Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to rethink the feature hierarchy of compact ViTs, given the importance of multi-scale representations, particularly high-resolution features, for small-object detection. We introduce H2-DETR, a real-time detector built upon a hierarchical hybrid ViT backbone, which learns fine-scale features directly through high-resolution convolutions and uses global self-attention at coarser resolutions to capture context efficiently. To distill this multi-scale backbone from a plain ViT teacher operating on a single spatial grid, we interpolate features from multiple backbone stages to a common spatial resolution and jointly align them with those of the teacher. On VisDrone, where small objects predominate, the small and medium variants improve AP over ECDet by 3.0 and 3.6 points, respectively. H2-DETR establishes a new state of the art in real-time object detection on COCO. With Objects365 pretraining, H2-DETR improves COCO small-object AP (AP_S) over ECDet by 2.1--3.0 points across four model sizes. Notably, H2-DETR-X achieves 61.0 box AP on COCO, surpassing RF-DETR-2X by 0.9 points with only 41% as many parameters and 1.68times faster inference speed. It also achieves 51.1 mask AP on COCO instance segmentation, surpassing all existing real-time methods.Code and pretrained models are available at https://intellindust-ai-lab.github.io/projects/H2-DETR/.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.14489",
+        "external_id": "2612.14489"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.14489",
+        "external_id": "2612.14489"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Intellindust-AI-Lab/H2-DETR",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Longfei Liu",
+      "Yuting Li",
+      "Zhe Feng",
+      "Ke Ye",
+      "Shixiong Kai",
+      "Dexiong Chen",
+      "Weiran Huang",
+      "Xuanlong Yu",
+      "Xi Shen"
+    ],
+    "published_at": "2026-12-09T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578654Z",
+    "dedup_keys": [
+      "arxiv:2612.14489",
+      "title:detection detr for hierarchical hybrid object real time transformer vision",
+      "github:intellindust-ai-lab/h2-detr"
+    ],
+    "signals": {
+      "hf_upvotes": 23,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 22,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 39.7,
+    "score_breakdown": {
+      "hf_upvotes": 25.424,
+      "github_stars": 6.271,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.995
+    }
+  },
+  {
+    "id": "5947bfe6e972639a",
+    "kind": "paper",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "summary_en": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.17336",
+        "external_id": "2612.17336"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.17336",
+        "external_id": "2612.17336"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Cheng-De Fan",
+      "Mian-Heng Shan",
+      "Ming-Lun Lee",
+      "Kun-Ru Wu",
+      "Yu-Chee Tseng",
+      "Yao-Chih Lee",
+      "Jia-Bin Huang",
+      "Yu-Lun Liu"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578675Z",
+    "dedup_keys": [
+      "arxiv:2612.17336",
+      "title:agentic editing motion point tracks video with",
+      "github:cdfan0627/agentic-video-motion-editing"
+    ],
+    "signals": {
+      "hf_upvotes": 21,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 14,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 39.649,
+    "score_breakdown": {
+      "hf_upvotes": 24.728,
+      "github_stars": 5.416,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "9b05081c347e0e26",
+    "kind": "paper",
+    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+    "summary_en": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic continuous states, and commits confident predictions to discrete tokens. This semi-continuous process lets unresolved positions retain and revise partial denoising states while completed tokens provide context for further generation. The 7B conversion uses approximately 1.1B additional training tokens, about 1/41 of ELF's OpenWebText training budget. Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT. On HumanEval Plus and MBPP Plus, the 7B model outperforms Fast-dLLM v2 by 1.83 and 8.47 points while achieving 1.27times and 1.14times throughput, respectively. Code: https://github.com/xyangzhou/SC-dLLM & Model: https://huggingface.co/xyangzhou/SC-dLLM",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.16310",
+        "external_id": "2612.16310"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.16310",
+        "external_id": "2612.16310"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/xyangzhou/SC-dLLM",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Xinyang Zhou",
+      "Zigeng Chen",
+      "Qi Li",
+      "Xinchao Wang"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578729Z",
+    "dedup_keys": [
+      "arxiv:2612.16310",
+      "title:continuous continuum diffusion efficient into llms semi the",
+      "github:xyangzhou/sc-dllm"
+    ],
+    "signals": {
+      "hf_upvotes": 17,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 12,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 37.758,
+    "score_breakdown": {
+      "hf_upvotes": 23.123,
+      "github_stars": 5.13,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
     }
   },
   {
@@ -397,13 +1048,13 @@
       "Daquan Zhou"
     ],
     "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654627Z",
+    "first_seen_at": "2026-12-11T15:54:46.578492Z",
     "dedup_keys": [
       "arxiv:2612.17172",
       "title:agent coder open pyrua real robot time towards use world"
     ],
     "signals": {
-      "hf_upvotes": 36,
+      "hf_upvotes": 46,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -416,211 +1067,71 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 35.997,
+    "score": 37.306,
     "score_breakdown": {
-      "hf_upvotes": 28.887,
+      "hf_upvotes": 30.801,
       "is_daily_paper": 5.0,
       "topic_match": 4.0,
-      "age_decay": -1.89
+      "age_decay": -2.495
     }
   },
   {
-    "id": "0927b352212d3463",
+    "id": "b9130f48d4435a4c",
     "kind": "paper",
-    "title": "Can Coding Agents Build Search Engines?",
-    "summary_en": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "summary_en": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "llm",
-      "agent",
-      "rag",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.16984",
-        "external_id": "2612.16984"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.16984",
-        "external_id": "2612.16984"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Jianlyu Chen",
-      "Bingyu Yan",
-      "Haoran Jin",
-      "Niklas Muennighoff",
-      "Jianjin Zhang",
-      "Nan Wang",
-      "Jiahao Wang",
-      "Lei Xiong",
-      "Siqi Bao",
-      "Chaozhuo Li",
-      "Qiwei Ye",
-      "Defu Lian",
-      "Zheng Liu"
-    ],
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654830Z",
-    "dedup_keys": [
-      "arxiv:2612.16984",
-      "title:agents build can coding engines search",
-      "github:vectorspacelab/search-engine-bench"
-    ],
-    "signals": {
-      "hf_upvotes": 11,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 16,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 35.655,
-    "score_breakdown": {
-      "hf_upvotes": 19.879,
-      "github_stars": 5.666,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.89
-    }
-  },
-  {
-    "id": "8c85411b18200c58",
-    "kind": "paper",
-    "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
-    "summary_en": "Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to rethink the feature hierarchy of compact ViTs, given the importance of multi-scale representations, particularly high-resolution features, for small-object detection. We introduce H2-DETR, a real-time detector built upon a hierarchical hybrid ViT backbone, which learns fine-scale features directly through high-resolution convolutions and uses global self-attention at coarser resolutions to capture context efficiently. To distill this multi-scale backbone from a plain ViT teacher operating on a single spatial grid, we interpolate features from multiple backbone stages to a common spatial resolution and jointly align them with those of the teacher. On VisDrone, where small objects predominate, the small and medium variants improve AP over ECDet by 3.0 and 3.6 points, respectively. H2-DETR establishes a new state of the art in real-time object detection on COCO. With Objects365 pretraining, H2-DETR improves COCO small-object AP (AP_S) over ECDet by 2.1--3.0 points across four model sizes. Notably, H2-DETR-X achieves 61.0 box AP on COCO, surpassing RF-DETR-2X by 0.9 points with only 41% as many parameters and 1.68times faster inference speed. It also achieves 51.1 mask AP on COCO instance segmentation, surpassing all existing real-time methods.Code and pretrained models are available at https://intellindust-ai-lab.github.io/projects/H2-DETR/.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
+      "multimodal",
       "cv",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.14489",
-        "external_id": "2612.14489"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.14489",
-        "external_id": "2612.14489"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/Intellindust-AI-Lab/H2-DETR",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Longfei Liu",
-      "Yuting Li",
-      "Zhe Feng",
-      "Ke Ye",
-      "Shixiong Kai",
-      "Dexiong Chen",
-      "Weiran Huang",
-      "Xuanlong Yu",
-      "Xi Shen"
-    ],
-    "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654850Z",
-    "dedup_keys": [
-      "arxiv:2612.14489",
-      "title:detection detr for hierarchical hybrid object real time transformer vision",
-      "github:intellindust-ai-lab/h2-detr"
-    ],
-    "signals": {
-      "hf_upvotes": 11,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 22,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 34.76,
-    "score_breakdown": {
-      "hf_upvotes": 19.879,
-      "github_stars": 6.271,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -3.39
-    }
-  },
-  {
-    "id": "9b05081c347e0e26",
-    "kind": "paper",
-    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
-    "summary_en": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic continuous states, and commits confident predictions to discrete tokens. This semi-continuous process lets unresolved positions retain and revise partial denoising states while completed tokens provide context for further generation. The 7B conversion uses approximately 1.1B additional training tokens, about 1/41 of ELF's OpenWebText training budget. Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT. On HumanEval Plus and MBPP Plus, the 7B model outperforms Fast-dLLM v2 by 1.83 and 8.47 points while achieving 1.27times and 1.14times throughput, respectively. Code: https://github.com/xyangzhou/SC-dLLM & Model: https://huggingface.co/xyangzhou/SC-dLLM",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "cv",
+      "robotics",
       "eval",
       "infra"
     ],
     "links": [
       {
         "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.16310",
-        "external_id": "2612.16310"
+        "url": "https://huggingface.co/papers/2612.17132",
+        "external_id": "2612.17132"
       },
       {
         "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.16310",
-        "external_id": "2612.16310"
+        "url": "https://arxiv.org/abs/2612.17132",
+        "external_id": "2612.17132"
       },
       {
         "source": "github",
-        "url": "https://github.com/xyangzhou/SC-dLLM",
+        "url": "https://github.com/ky-ji/WM4VLA",
         "external_id": null
       }
     ],
     "actors": [
-      "Xinyang Zhou",
-      "Zigeng Chen",
-      "Qi Li",
-      "Xinchao Wang"
+      "Kangye Ji",
+      "Lei Bai",
+      "Huanan Liu",
+      "Ye Li",
+      "Hanyun Cui",
+      "Liuyang Song",
+      "Chenglei Wu",
+      "Hongbo Zhang",
+      "Yuan Meng",
+      "Zhi Wang"
     ],
     "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654767Z",
+    "first_seen_at": "2026-12-11T15:54:46.578741Z",
     "dedup_keys": [
-      "arxiv:2612.16310",
-      "title:continuous continuum diffusion efficient into llms semi the",
-      "github:xyangzhou/sc-dllm"
+      "arxiv:2612.17132",
+      "title:foresight model real time vlas with world",
+      "github:ky-ji/wm4vla"
     ],
     "signals": {
-      "hf_upvotes": 14,
+      "hf_upvotes": 16,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 3,
+      "github_stars": 9,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -628,232 +1139,14 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 34.547,
+    "score": 36.776,
     "score_breakdown": {
-      "hf_upvotes": 21.664,
-      "github_stars": 2.773,
+      "hf_upvotes": 22.666,
+      "github_stars": 4.605,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.89
-    }
-  },
-  {
-    "id": "3ff9e2b6fa3390da",
-    "kind": "release",
-    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
-    "summary_en": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent"
-    ],
-    "links": [
-      {
-        "source": "nvidia",
-        "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "nvidia"
-    ],
-    "published_at": "2026-12-10T17:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:43.860028Z",
-    "dedup_keys": [
-      "url:developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
-      "title:applications develop faster mockoptix nvidia optix with"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 33.172,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "topic_match": 4.0,
-      "age_decay": -0.828
-    }
-  },
-  {
-    "id": "4a504e8147be338b",
-    "kind": "release",
-    "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-    "summary_en": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "rag",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "nvidia",
-        "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "nvidia"
-    ],
-    "published_at": "2026-12-10T17:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:43.860094Z",
-    "dedup_keys": [
-      "url:developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe",
-      "title:and autonomous behavior evaluate halos how nvidia performance safe safety vehicle with"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 33.172,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "topic_match": 4.0,
-      "age_decay": -0.828
-    }
-  },
-  {
-    "id": "27fdcafd46ce757d",
-    "kind": "release",
-    "title": "Reconstructing molecular structures with AI",
-    "summary_en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm"
-    ],
-    "links": [
-      {
-        "source": "openai",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "openai"
-    ],
-    "published_at": "2026-12-10T08:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:42.108406Z",
-    "dedup_keys": [
-      "url:openai.com/index/reconstructing-molecular-structures-with-ai",
-      "title:molecular reconstructing structures with"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 32.61,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "topic_match": 4.0,
-      "age_decay": -1.39
-    }
-  },
-  {
-    "id": "570b76f11cca7f9d",
-    "kind": "paper",
-    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
-    "summary_en": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with one another, corrupting the renderings of other chunks. In this paper, we present ReMemSplat (Retrieval from Token Memory for Gaussian Splatting), which extends query-based feed-forward 3DGS with two memories from which each chunk retrieves information of previous chunks, by rendering and by token selection. Since reconstructed regions need not be generated again, ReMemSplat retrieves previous Gaussians from a 3D Gaussian spatial memory by rendering them into the current views, and initializes queries only in newly observed or poorly reconstructed regions. To better recover these regions, the decoder retrieves relevant tokens from a token memory retrieval. A streaming token refiner further retrieves the existing tokens affected by the current chunk and refines them with the new ones, preventing each chunk from degrading the renderings of the others. Across five datasets, ReMemSplat outperforms offline and streaming baselines, scales to sequence lengths at which offline methods run out of memory, and supports continual scene updates.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "rag",
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.17335",
-        "external_id": "2612.17335"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.17335",
-        "external_id": "2612.17335"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/cvlab-kaist/ReMemSplat",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Honggyu An",
-      "Mungyeom Kim",
-      "Minkyeong Jeon",
-      "Jisang Han",
-      "Jaewoo Jung",
-      "Sunghwan Hong",
-      "Takuya Narihira",
-      "Kazumi Fukuda",
-      "Donghwan Shin",
-      "Yuki Mitsufuji",
-      "Seungryong Kim"
-    ],
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654807Z",
-    "dedup_keys": [
-      "arxiv:2612.17335",
-      "title:feed forward gaussian long memory retrieval sequence splatting streaming token with",
-      "github:cvlab-kaist/rememsplat"
-    ],
-    "signals": {
-      "hf_upvotes": 13,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 31.222,
-    "score_breakdown": {
-      "hf_upvotes": 21.112,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.89
+      "age_decay": -2.495
     }
   },
   {
@@ -908,13 +1201,13 @@
       "Ke Zhang"
     ],
     "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654656Z",
+    "first_seen_at": "2026-12-11T15:54:46.578544Z",
     "dedup_keys": [
       "arxiv:2612.16321",
       "title:commerce foundation joyai models multimodal native retail"
     ],
     "signals": {
-      "hf_upvotes": 18,
+      "hf_upvotes": 30,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -923,16 +1216,85 @@
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
-      "num_comments": 1,
+      "num_comments": 2,
       "has_code": false,
       "has_weights": false
     },
-    "score": 30.666,
+    "score": 33.977,
     "score_breakdown": {
-      "hf_upvotes": 23.556,
+      "hf_upvotes": 27.472,
       "is_daily_paper": 5.0,
       "topic_match": 4.0,
-      "age_decay": -1.89
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "1f9296385443eb71",
+    "kind": "paper",
+    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+    "summary_en": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.17345",
+        "external_id": "2612.17345"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.17345",
+        "external_id": "2612.17345"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Sytwu/VITRO",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Li-Zhong Szu-Tu",
+      "Ting-Lin Wu",
+      "Chia-Jui Chang",
+      "He Syu",
+      "Yi-Ruei Liu",
+      "Wei-Lun Chao",
+      "Yu-Lun Liu"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578796Z",
+    "dedup_keys": [
+      "arxiv:2612.17345",
+      "title:containers extracting gaussian objects ray refractive sealed tracing vitro with",
+      "github:sytwu/vitro"
+    ],
+    "signals": {
+      "hf_upvotes": 12,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 5,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 33.609,
+    "score_breakdown": {
+      "hf_upvotes": 20.52,
+      "github_stars": 3.584,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.495
     }
   },
   {
@@ -982,14 +1344,14 @@
       "Xue Yang"
     ],
     "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654925Z",
+    "first_seen_at": "2026-12-11T15:54:46.578826Z",
     "dedup_keys": [
       "arxiv:2612.16893",
       "title:across and complex compositions constraints edit editing guided image instruction rethinking scenes",
       "github:visionxlab/c3-edit"
     ],
     "signals": {
-      "hf_upvotes": 7,
+      "hf_upvotes": 11,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1002,14 +1364,327 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 29.965,
+    "score": 32.603,
     "score_breakdown": {
-      "hf_upvotes": 16.636,
+      "hf_upvotes": 19.879,
       "github_stars": 3.219,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.89
+      "age_decay": -2.495
+    }
+  },
+  {
+    "id": "3ff9e2b6fa3390da",
+    "kind": "release",
+    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+    "summary_en": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-10T17:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:48.271685Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+      "title:applications develop faster mockoptix nvidia optix with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.568,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -1.432
+    }
+  },
+  {
+    "id": "4a504e8147be338b",
+    "kind": "release",
+    "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+    "summary_en": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-10T17:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:48.271748Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe",
+      "title:and autonomous behavior evaluate halos how nvidia performance safe safety vehicle with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.568,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -1.432
+    }
+  },
+  {
+    "id": "27fdcafd46ce757d",
+    "kind": "release",
+    "title": "Reconstructing molecular structures with AI",
+    "summary_en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-10T08:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.806882Z",
+    "dedup_keys": [
+      "url:openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title:molecular reconstructing structures with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.005,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -1.995
+    }
+  },
+  {
+    "id": "dd0535da58251f04",
+    "kind": "paper",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "summary_en": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.15230",
+        "external_id": "2612.15230"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.15230",
+        "external_id": "2612.15230"
+      }
+    ],
+    "actors": [
+      "Xikai Liu",
+      "Chunyang Li",
+      "Yingxin Li",
+      "Kaiyu Jiang",
+      "Bin Wen",
+      "Tingting Gao"
+    ],
+    "published_at": "2026-12-09T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578570Z",
+    "dedup_keys": [
+      "arxiv:2612.15230",
+      "title:agents beyond evolution harness improvement recursive rethinking search self via weights"
+    ],
+    "signals": {
+      "hf_upvotes": 28,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 31.943,
+    "score_breakdown": {
+      "hf_upvotes": 26.938,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.995
+    }
+  },
+  {
+    "id": "ead5579b63b9498f",
+    "kind": "release",
+    "title": "Easing power grid congestion",
+    "summary_en": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "deepmind",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "deepmind"
+    ],
+    "published_at": "2026-12-11T14:59:34Z",
+    "first_seen_at": "2026-12-11T15:54:47.129091Z",
+    "dedup_keys": [
+      "url:deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title:congestion easing grid power"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.942,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.058
+    }
+  },
+  {
+    "id": "66fba5d6f86f1ab7",
+    "kind": "paper",
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "summary_en": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.15464",
+        "external_id": "2612.15464"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.15464",
+        "external_id": "2612.15464"
+      }
+    ],
+    "actors": [
+      "Luchao Qi",
+      "Ishan Rajendrakumar Dave",
+      "Jui-Hsien Wang",
+      "Jiaye Wu",
+      "Jun Myeong Choi",
+      "Rushikesh Zawar",
+      "Roni Sengupta",
+      "Xue Bai"
+    ],
+    "published_at": "2026-12-09T00:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.578689Z",
+    "dedup_keys": [
+      "arxiv:2612.15464",
+      "title:animation beyond character contrast copying guided instruction instruction motion via"
+    ],
+    "signals": {
+      "hf_upvotes": 20,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.361,
+    "score_breakdown": {
+      "hf_upvotes": 24.356,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.995
     }
   },
   {
@@ -1031,7 +1706,7 @@
       "microsoft_research"
     ],
     "published_at": "2026-12-11T02:00:19Z",
-    "first_seen_at": "2026-12-11T06:14:44.282982Z",
+    "first_seen_at": "2026-12-11T15:54:48.761857Z",
     "dedup_keys": [
       "url:microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
       "title:2026 future microsoft neurips research shaping the"
@@ -1050,148 +1725,11 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 29.735,
+    "score": 29.131,
     "score_breakdown": {
       "kind_base": 20.0,
       "known_org": 10.0,
-      "age_decay": -0.265
-    }
-  },
-  {
-    "id": "a20d2caa38f94694",
-    "kind": "release",
-    "title": "Accurate, robust transcription for real-world audio",
-    "summary_en": null,
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "speech"
-    ],
-    "links": [
-      {
-        "source": "deepmind",
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "deepmind"
-    ],
-    "published_at": "2026-12-10T17:06:40Z",
-    "first_seen_at": "2026-12-11T06:14:42.690624Z",
-    "dedup_keys": [
-      "url:deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "title:accurate audio for real robust transcription world"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 29.179,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "age_decay": -0.821
-    }
-  },
-  {
-    "id": "320a5acfa83068dd",
-    "kind": "release",
-    "title": "Investing in San Francisco",
-    "summary_en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [],
-    "links": [
-      {
-        "source": "openai",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "openai"
-    ],
-    "published_at": "2026-12-10T15:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:42.108269Z",
-    "dedup_keys": [
-      "url:openai.com/index/investing-in-san-francisco-housing",
-      "title:francisco investing san"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 29.047,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "age_decay": -0.953
-    }
-  },
-  {
-    "id": "5db424d0fadbe4cd",
-    "kind": "release",
-    "title": "Additional privacy information for Australian users",
-    "summary_en": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [],
-    "links": [
-      {
-        "source": "openai",
-        "url": "https://openai.com/policies/au-privacy-information",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "openai"
-    ],
-    "published_at": "2026-12-10T12:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:42.108376Z",
-    "dedup_keys": [
-      "url:openai.com/policies/au-privacy-information",
-      "title:additional australian for information privacy users"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 28.86,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "age_decay": -1.14
+      "age_decay": -0.869
     }
   },
   {
@@ -1232,19 +1770,19 @@
       "Eunbyung Park"
     ],
     "published_at": "2026-12-06T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654869Z",
+    "first_seen_at": "2026-12-11T15:54:46.578811Z",
     "dedup_keys": [
       "arxiv:2612.09618",
       "title:agent anchor anchors consistent generation multi with world worlds",
       "github:kowoonho/worlds-at-anchor"
     ],
     "signals": {
-      "hf_upvotes": 11,
+      "hf_upvotes": 12,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 7,
+      "github_stars": 10,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -1252,216 +1790,61 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 28.148,
+    "score": 28.821,
     "score_breakdown": {
-      "hf_upvotes": 19.879,
-      "github_stars": 4.159,
+      "hf_upvotes": 20.52,
+      "github_stars": 4.796,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -7.89
+      "age_decay": -8.495
     }
   },
   {
-    "id": "5d27147a87617a49",
-    "kind": "paper",
-    "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
-    "summary_en": "Feed-forward 3D Gaussian Splatting enables fast novel view synthesis, but scaling to a high resolution, like 4K or 2K, remains costly in memory and computation. We present 4K4World, a framework that reconstructs a 3D Gaussian scene for 4K novel-view rendering from fewer than 10 forward-facing 4K images in approximately 2 seconds. We first fuse multi-view observations in a sparse, non-uniform frustum voxel grid, reducing cross-view redundancy while allocating finer cells nearby and coarser cells farther away. We then progressively incorporate 2K and 4K image features into the fixed grid to update the Gaussian prediction and recover fine detail. Finally, a learned refiner uses differences between renderings and input images to update voxel features and correct the Gaussians. Trained only on DL3DV, 4K4World outperforms feed-forward and per-scene optimization baselines in novel-view synthesis quality across six real and synthetic datasets covering indoor and outdoor scenes.",
+    "id": "a20d2caa38f94694",
+    "kind": "release",
+    "title": "Accurate, robust transcription for real-world audio",
+    "summary_en": null,
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "cv"
+      "speech"
     ],
     "links": [
       {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.01299",
-        "external_id": "2612.01299"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.01299",
-        "external_id": "2612.01299"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/weiyixue999/4K4World",
+        "source": "deepmind",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
         "external_id": null
       }
     ],
     "actors": [
-      "Weiyi Xue",
-      "Jialiang Chen",
-      "Jiahao Lu",
-      "Yuanhao Su",
-      "Siqi Li",
-      "Yulou Liu",
-      "Yiheng Zhang",
-      "Wenhao Hong",
-      "Yi Wei",
-      "Siwei Liu",
-      "Sirui Han",
-      "Haiping Wang",
-      "Yuan Liu"
+      "deepmind"
     ],
-    "published_at": "2026-12-01T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654746Z",
+    "published_at": "2026-12-10T17:06:40Z",
+    "first_seen_at": "2026-12-11T15:54:47.129133Z",
     "dedup_keys": [
-      "arxiv:2612.01299",
-      "title:4k4world feed forward gaussian photorealistic resolution splatting",
-      "github:weiyixue999/4k4world"
+      "url:deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "title:accurate audio for real robust transcription world"
     ],
     "signals": {
-      "hf_upvotes": 17,
+      "hf_upvotes": 0,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 107,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 2,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 25.097,
-    "score_breakdown": {
-      "hf_upvotes": 23.123,
-      "github_stars": 9.364,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "age_decay": -15.39
-    }
-  },
-  {
-    "id": "1f9296385443eb71",
-    "kind": "paper",
-    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-    "summary_en": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "cv",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.17345",
-        "external_id": "2612.17345"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.17345",
-        "external_id": "2612.17345"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/Sytwu/VITRO",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Li-Zhong Szu-Tu",
-      "Ting-Lin Wu",
-      "Chia-Jui Chang",
-      "He Syu",
-      "Yi-Ruei Liu",
-      "Wei-Lun Chao",
-      "Yu-Lun Liu"
-    ],
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654964Z",
-    "dedup_keys": [
-      "arxiv:2612.17345",
-      "title:containers extracting gaussian objects ray refractive sealed tracing vitro with",
-      "github:sytwu/vitro"
-    ],
-    "signals": {
-      "hf_upvotes": 5,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
+      "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 24.444,
-    "score_breakdown": {
-      "hf_upvotes": 14.334,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.89
-    }
-  },
-  {
-    "id": "66fba5d6f86f1ab7",
-    "kind": "paper",
-    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-    "summary_en": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "rag",
-      "cv",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.15464",
-        "external_id": "2612.15464"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.15464",
-        "external_id": "2612.15464"
-      }
-    ],
-    "actors": [
-      "Luchao Qi",
-      "Ishan Rajendrakumar Dave",
-      "Jui-Hsien Wang",
-      "Jiaye Wu",
-      "Jun Myeong Choi",
-      "Rushikesh Zawar",
-      "Roni Sengupta",
-      "Xue Bai"
-    ],
-    "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654903Z",
-    "dedup_keys": [
-      "arxiv:2612.15464",
-      "title:animation beyond character contrast copying guided instruction instruction motion via"
-    ],
-    "signals": {
-      "hf_upvotes": 9,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
+      "num_comments": 0,
       "has_code": false,
       "has_weights": false
     },
-    "score": 24.031,
+    "score": 28.575,
     "score_breakdown": {
-      "hf_upvotes": 18.421,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -3.39
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.425
     }
   },
   {
@@ -1496,13 +1879,13 @@
       "Seungbae Bang"
     ],
     "published_at": "2026-12-09T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654884Z",
+    "first_seen_at": "2026-12-11T15:54:46.578718Z",
     "dedup_keys": [
       "arxiv:2612.15910",
       "title:contour flow generation latent struc structured svg via"
     ],
     "signals": {
-      "hf_upvotes": 9,
+      "hf_upvotes": 18,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1515,239 +1898,37 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 24.031,
+    "score": 28.561,
     "score_breakdown": {
-      "hf_upvotes": 18.421,
+      "hf_upvotes": 23.556,
       "is_daily_paper": 5.0,
       "topic_match": 4.0,
-      "age_decay": -3.39
+      "age_decay": -3.995
     }
   },
   {
-    "id": "f77e499f902196bb",
-    "kind": "paper",
-    "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
-    "summary_en": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this inefficiency, we propose CAFE (Cost-efficient Agentic Feature Explanation), which introduces a stagnation-aware handoff rule to terminate unproductive refinement and uses TokenChange as complementary output-side evidence for terminal verification. CAFE, this automated SAE feature explanation framework, is evaluated on SAEs from different model families with multiple runs. The extensive experiments show that CAFE can substantially reduce token consumption for iterative explanation workflows while maintaining competitive explanation quality, compared to the existing iterative agentic baselines. Further ablations show that stagnation-aware handoff reduces token consumption relative to longer fixed iteration budgets, while additional TokenChange evidence mostly benefits explanation quality. Overall, CAFE achieves a favorable trade-off between explanation quality and token consumption.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.17119",
-        "external_id": "2612.17119"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.17119",
-        "external_id": "2612.17119"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/jiujiubuhejiu/CAFE",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Jiaojiao Han",
-      "Zhenjie Wan",
-      "Xiujin Liu",
-      "Jinman Zhao",
-      "Minghao Guo",
-      "Mengru Wang",
-      "Julian McAuley",
-      "Xin Xu"
-    ],
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.655008Z",
-    "dedup_keys": [
-      "arxiv:2612.17119",
-      "title:agentic aware cafe cost early efficient explanation features sae stagnation stopping via",
-      "github:jiujiubuhejiu/cafe"
-    ],
-    "signals": {
-      "hf_upvotes": 4,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 22.986,
-    "score_breakdown": {
-      "hf_upvotes": 12.876,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.89
-    }
-  },
-  {
-    "id": "6fc49e43ca50e23f",
-    "kind": "paper",
-    "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
-    "summary_en": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion, and camera cues to guide a pretrained video generator. To support diverse activities and camera motion, we train the model on real and synthetic data covering recordings from both static and moving cameras. Quantitative evaluations on Ego-Exo4D and Nymeria show that our method improves visual fidelity and video quality over existing methods. Additionally, qualitative results on DAVIS demonstrate the method's effectiveness on casual, in-the-wild recordings.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.16424",
-        "external_id": "2612.16424"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.16424",
-        "external_id": "2612.16424"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/ShihMengLi/casual_exo2ego",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Meng-Li Shih",
-      "Yu-Hsuan Yeh",
-      "Yu-Lun Liu",
-      "Brian Curless"
-    ],
-    "published_at": "2026-12-10T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654987Z",
-    "dedup_keys": [
-      "arxiv:2612.16424",
-      "title:casual exo2ego first from person person recordings third videos",
-      "github:shihmengli/casual_exo2ego"
-    ],
-    "signals": {
-      "hf_upvotes": 5,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 1,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 21.83,
-    "score_breakdown": {
-      "hf_upvotes": 14.334,
-      "github_stars": 1.386,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "age_decay": -1.89
-    }
-  },
-  {
-    "id": "3843b5654c423419",
-    "kind": "paper",
-    "title": "Perdura: The Model Decides, the Runtime Keeps State",
-    "summary_en": "Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do? Today it keeps a transcript, a record of what happened, and leaves the model to work out at every step what holds now. We argue for a division of labor: the model decides, and the harness keeps the state of the task. The division holds for any task when actions are code, as in CodeAct: the state they create is the state of a running program. Perdura is a CodeAct harness whose runtime keeps this state and shows the model a projection of it. Against four widely used harnesses, Perdura lies on the score-cost Pareto frontier in seven of eight model-benchmark settings. Without its state mechanisms, a strong model holds its score within run-to-run variation at 11-38% higher cost, and a runtime killed mid-task resumes from its stored state.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.05288",
-        "external_id": "2612.05288"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.05288",
-        "external_id": "2612.05288"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/R0k1e/perdura-agent",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Haoyu Wang",
-      "Zhen Wang",
-      "Zhiyu Yang",
-      "Hanqing Wang",
-      "Kaichen Huang",
-      "Shuo Wang",
-      "Bo An"
-    ],
-    "published_at": "2026-12-03T00:00:00Z",
-    "first_seen_at": "2026-12-11T06:14:41.654944Z",
-    "dedup_keys": [
-      "arxiv:2612.05288",
-      "title:decides keeps model perdura runtime state the the",
-      "github:r0k1e/perdura-agent"
-    ],
-    "signals": {
-      "hf_upvotes": 7,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 8,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 20.64,
-    "score_breakdown": {
-      "hf_upvotes": 16.636,
-      "github_stars": 4.394,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -12.39
-    }
-  },
-  {
-    "id": "6cd38692b77b6cfb",
+    "id": "320a5acfa83068dd",
     "kind": "release",
-    "title": "The Open Data Behind Nemotron Models",
-    "summary_en": null,
+    "title": "Investing in San Francisco",
+    "summary_en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [],
     "links": [
       {
-        "source": "huggingface",
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "source": "openai",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
         "external_id": null
       }
     ],
     "actors": [
-      "huggingface"
+      "openai"
     ],
-    "published_at": "2026-12-10T19:15:09Z",
-    "first_seen_at": "2026-12-11T06:14:43.316761Z",
+    "published_at": "2026-12-10T15:00:00Z",
+    "first_seen_at": "2026-12-11T15:54:46.806778Z",
     "dedup_keys": [
-      "url:huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "title:behind data models nemotron open the"
+      "url:openai.com/index/investing-in-san-francisco-housing",
+      "title:francisco investing san"
     ],
     "signals": {
       "hf_upvotes": 0,
@@ -1763,100 +1944,11 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 19.313,
+    "score": 28.443,
     "score_breakdown": {
       "kind_base": 20.0,
-      "age_decay": -0.687
-    }
-  },
-  {
-    "id": "23cd1edbcff99279",
-    "kind": "release",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "summary_en": null,
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [],
-    "links": [
-      {
-        "source": "huggingface",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "huggingface"
-    ],
-    "published_at": "2026-12-10T15:05:52Z",
-    "first_seen_at": "2026-12-11T06:14:43.316817Z",
-    "dedup_keys": [
-      "url:huggingface.co/blog/allenai/google-cloud-neurips",
-      "title:cloud google next olmo the tpus training with"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 19.053,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "age_decay": -0.947
-    }
-  },
-  {
-    "id": "0ba7db0b7296e895",
-    "kind": "release",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "summary_en": null,
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "speech"
-    ],
-    "links": [
-      {
-        "source": "huggingface",
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "huggingface"
-    ],
-    "published_at": "2026-12-10T09:18:08Z",
-    "first_seen_at": "2026-12-11T06:14:43.316845Z",
-    "dedup_keys": [
-      "url:huggingface.co/blog/qvac/transcribepsy2",
-      "title:accurate from gpu more multilingual phone qvac recognition speech transcribepsy2"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 18.691,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "age_decay": -1.309
+      "known_org": 10.0,
+      "age_decay": -1.557
     }
   }
 ]
