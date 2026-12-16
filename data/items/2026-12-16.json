@@ -1,0 +1,1733 @@
+[
+  {
+    "id": "c1a5769f0ab43846",
+    "kind": "paper",
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "summary_en": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.22951",
+        "external_id": "2612.22951"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.22951",
+        "external_id": "2612.22951"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/TencentARC/JiT-World",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Canyu Zhao",
+      "Xunzhi Xiang",
+      "Zhu Yu",
+      "Wenbo Hu",
+      "Kunhao Liu",
+      "Hao Chen",
+      "Mingyu Liu",
+      "Weijie Wang",
+      "Hua Geng",
+      "Duochao Shi",
+      "Liyang Li",
+      "Ying Shan",
+      "Chunhua Shen"
+    ],
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738751Z",
+    "dedup_keys": [
+      "arxiv:2612.22951",
+      "title:agentic grows just model that time where world worlds you",
+      "github:tencentarc/jit-world"
+    ],
+    "signals": {
+      "hf_upvotes": 35,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 27,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 43.946,
+    "score_breakdown": {
+      "hf_upvotes": 28.668,
+      "github_stars": 6.664,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.386
+    }
+  },
+  {
+    "id": "8561cc55d6797961",
+    "kind": "paper",
+    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "summary_en": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side,  turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.24800",
+        "external_id": "2612.24800"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.24800",
+        "external_id": "2612.24800"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/InternLM/Sage-Evolve",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Guangran Cheng",
+      "Youqing Fang",
+      "Xincong Hu",
+      "Lingkai Kong",
+      "Xintian Shen",
+      "Hanyu Sun",
+      "Yanan Sun",
+      "Yinhao Tang",
+      "Yue Wu",
+      "Yicheng Xu",
+      "Lin Yang",
+      "Zhuo Zhang",
+      "Qi Zhang"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738845Z",
+    "dedup_keys": [
+      "arxiv:2612.24800",
+      "title:blackbox driven dynamic evolve evolving framework observation sage self",
+      "github:internlm/sage-evolve"
+    ],
+    "signals": {
+      "hf_upvotes": 20,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 34,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 37.581,
+    "score_breakdown": {
+      "hf_upvotes": 24.356,
+      "github_stars": 7.111,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "d97b4fd40d9b036b",
+    "kind": "paper",
+    "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+    "summary_en": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "multimodal",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.21257",
+        "external_id": "2612.21257"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.21257",
+        "external_id": "2612.21257"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Tianle Niu",
+      "Junjie Chen",
+      "Yuhang Han",
+      "Qinming Zhou",
+      "Delin Mao",
+      "Haocong He",
+      "Xi Fang",
+      "Qingyan Wei",
+      "Duo Xu",
+      "Kang An",
+      "Chenxu Du",
+      "Siheng Chen",
+      "Qibing Ren",
+      "Weinan E",
+      "Linfeng Zhang",
+      "Linfeng Zhang"
+    ],
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738809Z",
+    "dedup_keys": [
+      "arxiv:2612.21257",
+      "title:and discovery for industry innovatorvl language large model multimodal scientific",
+      "github:turturturturtur/innovatorvl-v2-eval-harness"
+    ],
+    "signals": {
+      "hf_upvotes": 23,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 3,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 36.811,
+    "score_breakdown": {
+      "hf_upvotes": 25.424,
+      "github_stars": 2.773,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.386
+    }
+  },
+  {
+    "id": "bff17a6419ca9c35",
+    "kind": "paper",
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "summary_en": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.22573",
+        "external_id": "2612.22573"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.22573",
+        "external_id": "2612.22573"
+      }
+    ],
+    "actors": [
+      "Yao Zhang",
+      "Shijie Lian",
+      "Bin Yu",
+      "Haishan Liu",
+      "Changti Wu",
+      "Hang Phung",
+      "Zheng Hu",
+      "Kai Hu",
+      "Yichao Du",
+      "Zhirui Zhang",
+      "Zhaoyang Zeng",
+      "Yu Wu",
+      "Kai Chen"
+    ],
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738784Z",
+    "dedup_keys": [
+      "arxiv:2612.22573",
+      "title:360 all jepa latent need prediction you"
+    ],
+    "signals": {
+      "hf_upvotes": 33,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 33.825,
+    "score_breakdown": {
+      "hf_upvotes": 28.211,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.386
+    }
+  },
+  {
+    "id": "65b0f721533f2c14",
+    "kind": "paper",
+    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+    "summary_en": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "speech",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11004",
+        "external_id": "2612.11004"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11004",
+        "external_id": "2612.11004"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yijing Chen",
+      "Shaojie Zhang",
+      "Kaipeng Huang",
+      "Wenhui Tan",
+      "Ruoceng Zhang",
+      "Xin Cheng",
+      "Kaisi Guan",
+      "Pei Fu",
+      "Jian Luan",
+      "Ruihua Song"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738829Z",
+    "dedup_keys": [
+      "arxiv:2612.11004",
+      "title:audio benchmarking dialogue duplex duplexbench dynamics full interaction visual",
+      "github:seerray-lab/av-duplexbench"
+    ],
+    "signals": {
+      "hf_upvotes": 21,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 3,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 33.615,
+    "score_breakdown": {
+      "hf_upvotes": 24.728,
+      "github_stars": 2.773,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "717ed41f4499b477",
+    "kind": "model",
+    "title": "mrfakename/overtone",
+    "summary_en": "audio-to-audio, audio, bandwidth-extension, music-restoration, flow-matching, dit",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/mrfakename/overtone",
+        "external_id": "mrfakename/overtone"
+      }
+    ],
+    "actors": [
+      "mrfakename"
+    ],
+    "published_at": "2026-12-12T12:23:27Z",
+    "first_seen_at": "2026-12-16T06:10:35.737788Z",
+    "dedup_keys": [
+      "hf:mrfakename/overtone"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 61,
+      "hf_downloads": 0,
+      "hf_trending_score": 59.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 31.335,
+    "score_breakdown": {
+      "hf_trending": 24.566,
+      "hf_likes": 12.381,
+      "age_decay": -5.612
+    }
+  },
+  {
+    "id": "fbeba1460e8ed267",
+    "kind": "release",
+    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+    "summary_en": "Algorithms & Theory",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "google_research",
+        "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "google_research"
+    ],
+    "published_at": "2026-12-15T20:59:02Z",
+    "first_seen_at": "2026-12-16T06:10:36.909317Z",
+    "dedup_keys": [
+      "url:research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+      "title:2026 accelerating asking bold breakthroughs google questions research"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.425,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.575
+    }
+  },
+  {
+    "id": "92717caf5af4e4f2",
+    "kind": "release",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "deepmind",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "deepmind"
+    ],
+    "published_at": "2026-12-15T18:01:30Z",
+    "first_seen_at": "2026-12-16T06:10:36.505563Z",
+    "dedup_keys": [
+      "url:deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "title:evolving generation into lyria music production"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.24,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.76
+    }
+  },
+  {
+    "id": "8ee30c132440040e",
+    "kind": "release",
+    "title": "The judgement bubble",
+    "summary_en": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-15T18:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:36.141092Z",
+    "dedup_keys": [
+      "url:openai.com/index/the-judgement-bubble",
+      "title:bubble judgement the"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.239,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.761
+    }
+  },
+  {
+    "id": "b69c9c3a10580583",
+    "kind": "release",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "summary_en": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-15T18:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:37.240462Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+      "title:and developers directx for game geometry mega model new rtx shader what"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.239,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.761
+    }
+  },
+  {
+    "id": "ecc2c4b234683bd9",
+    "kind": "release",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "deepmind",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "deepmind"
+    ],
+    "published_at": "2026-12-15T17:53:30Z",
+    "first_seen_at": "2026-12-16T06:10:36.505611Z",
+    "dedup_keys": [
+      "url:deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "title:accelerate gemini helping how research scientists their"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.232,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.768
+    }
+  },
+  {
+    "id": "dce50cc1634c22c5",
+    "kind": "release",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "deepmind",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "deepmind"
+    ],
+    "published_at": "2026-12-15T09:55:26Z",
+    "first_seen_at": "2026-12-16T06:10:36.505630Z",
+    "dedup_keys": [
+      "url:deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "title:decision decision frontier gemini model"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 28.734,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.266
+    }
+  },
+  {
+    "id": "7d2d5d14c7dd7550",
+    "kind": "paper",
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+    "summary_en": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.24999",
+        "external_id": "2612.24999"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.24999",
+        "external_id": "2612.24999"
+      }
+    ],
+    "actors": [
+      "Yunsong Zhou",
+      "Kailin Li",
+      "Xiaosong Jia",
+      "Xuekun Jiang",
+      "Hangxu Liu",
+      "Chaojian Shi",
+      "Kaipeng Fang",
+      "Jinchuan Shi",
+      "Kaifeng Zhang",
+      "Yunzhe Pan",
+      "Guanqi He",
+      "Xinyu Chen",
+      "Letian Wang",
+      "Jianyu Chen",
+      "Lixin Xu",
+      "Hongyang Li",
+      "Dong Wang",
+      "Lue Fan",
+      "Lixin Yang",
+      "Hongzi Zhu",
+      "Minyi Guo",
+      "Cewu Lu",
+      "Junchi Yan",
+      "Yugang Jiang",
+      "Zhaoxiang Zhang",
+      "Bin Zhao",
+      "Weinan Zhang"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738878Z",
+    "dedup_keys": [
+      "arxiv:2612.24999",
+      "title:and dexterous for future hierarchical learning manipulation policy status"
+    ],
+    "signals": {
+      "hf_upvotes": 9,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 25.535,
+    "score_breakdown": {
+      "hf_upvotes": 18.421,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "a40fa4073820bdec",
+    "kind": "release",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "huggingface",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "huggingface"
+    ],
+    "published_at": "2026-12-15T18:00:53Z",
+    "first_seen_at": "2026-12-16T06:10:37.046667Z",
+    "dedup_keys": [
+      "url:huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title:brings context kumo labs language learning llms model nvidia prediction tabular tabular"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 23.24,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "topic_match": 4.0,
+      "age_decay": -0.76
+    }
+  },
+  {
+    "id": "328190d0e0b51f7c",
+    "kind": "paper",
+    "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+    "summary_en": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free erasure capacity scales exponentially with dimension while co-aged persistent facts have zero decay. Page-aligned kernels and Survival-Time RoPE convert soft decay during parallel training into physical page removal at inference, unlocking 0.0 B/tok 3{:}1 hybrids and doubling the asymptotic log-slope of test-time compute scaling. Delta-Softmax solves 8times super-rank overwriting and removes outdated pages at zero perplexity gap in native pretraining. For frozen models, Zero-LoRA self-distillation and Reinforcement Learning for Selective Erasure (RLSE) adapt Qwen3.5-9B with 0.38% added parameters, outperforming full memory on LongBench v2 (54.87% vs.\\ 53.28% in 2048 MB) and compressing 262K-token state by 12.0times to 689 MB at 0.0 B/tok.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.20844",
+        "external_id": "2612.20844"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.20844",
+        "external_id": "2612.20844"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/pgg3/delta-softmax",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Ping Guo",
+      "Tiantian Zhang",
+      "Rui Zhang",
+      "Xiaotian Song",
+      "Xi Lin",
+      "Mingxuan Yuan"
+    ],
+    "published_at": "2026-12-13T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738927Z",
+    "dedup_keys": [
+      "arxiv:2612.20844",
+      "title:and attention constant delta erasure key memory recall scaling selective softmax unbounded with",
+      "github:pgg3/delta-softmax"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 22.681,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.886
+    }
+  },
+  {
+    "id": "80b49f3e46834034",
+    "kind": "paper",
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+    "summary_en": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.24780",
+        "external_id": "2612.24780"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.24780",
+        "external_id": "2612.24780"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/baidu/Unlimited-SVG",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Fanfan Liu",
+      "Youyang Yin",
+      "Mingxin Huang",
+      "Jinyue Chen",
+      "Xin Zhao",
+      "Kangheng Lin",
+      "Yichen Zhang",
+      "Zefeng Zhang",
+      "Shuaiyi Nie",
+      "Zhenyu Zhang",
+      "YY"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738942Z",
+    "dedup_keys": [
+      "arxiv:2612.24780",
+      "title:anything into projection svg svg trace unlimited visual works worlds",
+      "github:baidu/unlimited-svg"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 21.204,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "6fe6d7f7c6d5f0ec",
+    "kind": "release",
+    "title": "BAIR at CDC 2026",
+    "summary_en": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sess",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "bair",
+        "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "bair"
+    ],
+    "published_at": "2026-12-14T09:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:38.375959Z",
+    "dedup_keys": [
+      "url:bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026",
+      "title:2026 bair cdc"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 21.176,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "topic_match": 4.0,
+      "age_decay": -2.824
+    }
+  },
+  {
+    "id": "78b94654ecbc33ef",
+    "kind": "paper",
+    "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+    "summary_en": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "multimodal",
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.13532",
+        "external_id": "2612.13532"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.13532",
+        "external_id": "2612.13532"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/bl9cksheep/touch-in-the-loop-code",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Moyang Liu",
+      "Chen Gao",
+      "Yuhang Zheng",
+      "Yujie Zang",
+      "Qingda Hu",
+      "Yupeng Zheng",
+      "Yizhou Hong",
+      "Zhiwei Yang",
+      "Shuicheng Yan",
+      "Si Liu",
+      "Wenchao Ding"
+    ],
+    "published_at": "2026-12-08T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738897Z",
+    "dedup_keys": [
+      "arxiv:2612.13532",
+      "title:action contact for hierarchical loop manipulation models rich tactile the touch visuo world",
+      "github:bl9cksheep/touch-in-the-loop-code"
+    ],
+    "signals": {
+      "hf_upvotes": 9,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 2,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 20.232,
+    "score_breakdown": {
+      "hf_upvotes": 18.421,
+      "github_stars": 2.197,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -12.386
+    }
+  },
+  {
+    "id": "32417ca1678e5b57",
+    "kind": "paper",
+    "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+    "summary_en": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect dispersed knowledge. Generating such reports presents two challenges: organizing this dispersed knowledge and recovering fine-grained visual evidence, such as boardwork and example explanations. To address these challenges, we introduce Educational Video Agent (EVA), a multimodal deep research framework with two complementary agents. The Memorizer dynamically synthesizes concepts, derivations, and examples scattered across videos into a source-linked hierarchy that serves as both a knowledge memory and an evolving report outline. Guided by this memory, the Researcher generates the report while selectively revisiting original video segments and frames to recover fine-grained visual evidence missing from the memory. To evaluate this task, we introduce Video2ReportBench, comprising 240 educational video collections with independently constructed, source-localized knowledge references and exam questions. On Video2ReportBench, EVA achieves 100.0%, 90.9%, and 73.1% overall preference over adapted STORM, AutoSurvey, and WebWeaver, respectively. Shared memory boosts knowledge coverage by +6.18 percentage points, and up to +10.36 pp on highly complementary collections, while transferring across writer models. Just-intime source inspection and visual presentation earn 64.6% and 93.9% preference over their respective ablations. Across 14 model readers, reports generated with memory improve average exam accuracy by 7.14 percentage points over reports generated without memory.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "multimodal",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.21700",
+        "external_id": "2612.21700"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.21700",
+        "external_id": "2612.21700"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/chrisx599/EVA",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zhengyang Liang",
+      "Ming Li",
+      "Kun Zhu",
+      "Lizi Liao"
+    ],
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738956Z",
+    "dedup_keys": [
+      "arxiv:2612.21700",
+      "title:collections connecting dots illustrated into learning reports the turning video",
+      "github:chrisx599/eva"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 19.704,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.386
+    }
+  },
+  {
+    "id": "34a6e0cd6a039de0",
+    "kind": "release",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "huggingface",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "huggingface"
+    ],
+    "published_at": "2026-12-15T15:47:52Z",
+    "first_seen_at": "2026-12-16T06:10:37.046726Z",
+    "dedup_keys": [
+      "url:huggingface.co/blog/multiversecomputingcai/ash-on-a-real-robot-arm",
+      "title:arm ash drives from jetson learned real robot simulation skills with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 19.101,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -0.899
+    }
+  },
+  {
+    "id": "86c86c9d968bdec5",
+    "kind": "release",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "huggingface",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "huggingface"
+    ],
+    "published_at": "2026-12-15T15:13:08Z",
+    "first_seen_at": "2026-12-16T06:10:37.046750Z",
+    "dedup_keys": [
+      "url:huggingface.co/blog/ibm-research/rad-tfm",
+      "title:adapted and building domain foundation models robust tabular"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 19.065,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -0.935
+    }
+  },
+  {
+    "id": "1d3afd508a947bc3",
+    "kind": "paper",
+    "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "summary_en": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. We formalize the discounted least-squares write family, the budget's cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions vs. 21 closed-book and 916 full-context (53.4% of full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Frozen-checkpoint diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate the three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain). On Qwen3.8-Flash-Next's native table, the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain from 38 to 1,103), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -> 29/97).",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.24932",
+        "external_id": "2612.24932"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.24932",
+        "external_id": "2612.24932"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/af-74413592/looped-delta-ngram",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Hao Wu"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738983Z",
+    "dedup_keys": [
+      "arxiv:2612.24932",
+      "title:address delta forward gram gram looped memory recitation the written",
+      "github:af-74413592/looped-delta-ngram"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 18.903,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "083919162d45c025",
+    "kind": "release",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "huggingface",
+        "url": "https://huggingface.co/blog/diffusersjs",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "huggingface"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:37.046769Z",
+    "dedup_keys": [
+      "url:huggingface.co/blog/diffusersjs",
+      "title:and browser diffusers generation image introducing local music video your"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 18.114,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "201f471542648411",
+    "kind": "release",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary_en": null,
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "huggingface",
+        "url": "https://huggingface.co/blog/phonon-small",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "huggingface"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:37.046788Z",
+    "dedup_keys": [
+      "url:huggingface.co/blog/phonon-small",
+      "title:from gets models open phonon smaller sourcing speech text three"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 18.114,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "73ee499107ad3bfe",
+    "kind": "release",
+    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+    "summary_en": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with inc",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "bair",
+        "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "bair"
+    ],
+    "published_at": "2026-12-14T08:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:38.377866Z",
+    "dedup_keys": [
+      "url:bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
+      "title:and for laws neurons rosetta scaling specialization superposition universality"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 17.114,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -2.886
+    }
+  },
+  {
+    "id": "cee4b231c5282c60",
+    "kind": "paper",
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "summary_en": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and π_{0.5} models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With π_{0.5}, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.15996",
+        "external_id": "2612.15996"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.15996",
+        "external_id": "2612.15996"
+      }
+    ],
+    "actors": [
+      "Sohyun An",
+      "Jieyu Lin",
+      "Anxhelo Diko",
+      "Ziyun Li",
+      "Vikas Natesh",
+      "Gianmarco Ottavi",
+      "Ennio Salemi",
+      "Cho-Jui Hsieh",
+      "Yuchen Cui",
+      "Chiao Liu",
+      "Barbara De Salvo",
+      "Stefano Ambrogio"
+    ],
+    "published_at": "2026-12-10T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738912Z",
+    "dedup_keys": [
+      "arxiv:2612.15996",
+      "title:action edge efficient expert for integration language models multi view vision vla"
+    ],
+    "signals": {
+      "hf_upvotes": 7,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 16.25,
+    "score_breakdown": {
+      "hf_upvotes": 16.636,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -9.386
+    }
+  },
+  {
+    "id": "10698ebcdfa9a69e",
+    "kind": "paper",
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+    "summary_en": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "multimodal",
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.24835",
+        "external_id": "2612.24835"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.24835",
+        "external_id": "2612.24835"
+      }
+    ],
+    "actors": [
+      "Pingxin Ku",
+      "Runze Lv",
+      "Siyuan Chen",
+      "Jiahong Zhang",
+      "Irvine Lu",
+      "Xinlei Yi"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.739012Z",
+    "dedup_keys": [
+      "arxiv:2612.24835",
+      "title:action and anneal camera egocentric for from hand language model pose single trajectory video world"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 15.903,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -1.886
+    }
+  },
+  {
+    "id": "3f1e2d1652912302",
+    "kind": "paper",
+    "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+    "summary_en": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator's hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.21000",
+        "external_id": "2612.21000"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.21000",
+        "external_id": "2612.21000"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/primorLee/I-WAM",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Wenzhen Li",
+      "Haojian Huang",
+      "Chenxu Zhang",
+      "Xiaofang Wu",
+      "Pingrui Zhang",
+      "Yanrui Liu",
+      "Li Zhang",
+      "Dongfu Yin"
+    ],
+    "published_at": "2026-12-13T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738998Z",
+    "dedup_keys": [
+      "arxiv:2612.21000",
+      "title:context data efficient from human interaction learning supervised tokens videos wam with",
+      "github:primorlee/i-wam"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 15.903,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.886
+    }
+  },
+  {
+    "id": "da11348ef26a7954",
+    "kind": "release",
+    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+    "summary_en": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer ar",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "bair",
+        "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "bair"
+    ],
+    "published_at": "2026-12-13T09:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:38.378569Z",
+    "dedup_keys": [
+      "url:bair.berkeley.edu/blog/2026/12/13/fdfo",
+      "title:based difference finite flow flow for generators image optimization post training"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 15.676,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -4.324
+    }
+  },
+  {
+    "id": "d750da9e9d93b13f",
+    "kind": "paper",
+    "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+    "summary_en": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within this loop, we introduce two self-consistency principles: next-hop prediction aligns the predicted state with the next observation-updated state, while multi-hop invariance encourages direct and composed forecasts from the same initial state to agree at the same future time. To evaluate transient forecasting, we establish a benchmark using data from the Zwicky Transient Facility. Across four benchmark tasks, AstroWM achieves superior performance in comparisons involving 21 baselines. Further evaluation shows more stable and consistent latent evolution as the prediction interval increases.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.24370",
+        "external_id": "2612.24370"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.24370",
+        "external_id": "2612.24370"
+      }
+    ],
+    "actors": [
+      "Jingyi Liu",
+      "Ge-Peng Ji",
+      "Yulian Wu",
+      "Chong-Chong He",
+      "Salman Khan",
+      "Fahad Shahbaz Khan",
+      "Rao Muhammad Anwer"
+    ],
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-16T06:10:35.738968Z",
+    "dedup_keys": [
+      "arxiv:2612.24370",
+      "title:astronomical astrowm for forecasting modeling recursive transient world"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 14.403,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.386
+    }
+  }
+]
