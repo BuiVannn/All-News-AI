@@ -1,5 +1,52 @@
 [
   {
+    "id": "74e31911d84face0",
+    "kind": "model",
+    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "summary_en": "vLLM, en, fr, de, es, pt",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "external_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      }
+    ],
+    "actors": [
+      "mistralai"
+    ],
+    "published_at": "2026-12-16T13:29:19Z",
+    "first_seen_at": "2026-12-17T18:07:06.866897Z",
+    "dedup_keys": [
+      "hf:mistralai/nemochonk-nano-95b-a7b-preview"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 261,
+      "hf_downloads": 0,
+      "hf_trending_score": 258.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 52.257,
+    "score_breakdown": {
+      "hf_trending": 33.341,
+      "hf_likes": 16.705,
+      "topic_match": 4.0,
+      "age_decay": -1.789
+    }
+  },
+  {
     "id": "823b3b1633d7c6f6",
     "kind": "model",
     "title": "0ppxnhximxr/snapref-v3",
@@ -25,15 +72,15 @@
       "0ppxnhximxr"
     ],
     "published_at": "2026-12-12T10:11:44Z",
-    "first_seen_at": "2026-12-17T06:44:23.218654Z",
+    "first_seen_at": "2026-12-17T18:07:06.867526Z",
     "dedup_keys": [
       "hf:0ppxnhximxr/snapref-v3"
     ],
     "signals": {
       "hf_upvotes": 0,
-      "hf_likes": 63,
-      "hf_downloads": 9913,
-      "hf_trending_score": 60.0,
+      "hf_likes": 64,
+      "hf_downloads": 12393,
+      "hf_trending_score": 61.0,
       "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
@@ -43,87 +90,130 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 48.261,
+    "score": 48.141,
     "score_breakdown": {
-      "hf_trending": 24.665,
-      "hf_downloads": 18.403,
-      "hf_likes": 12.477,
-      "age_decay": -7.284
+      "hf_trending": 24.763,
+      "hf_downloads": 18.85,
+      "hf_likes": 12.523,
+      "age_decay": -7.995
     }
   },
   {
-    "id": "d3e7aa31f15fefa8",
+    "id": "5598f6081e85201a",
     "kind": "paper",
-    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-    "summary_en": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "summary_en": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "llm",
-      "agent",
-      "cv",
+      "rag",
       "robotics",
       "eval"
     ],
     "links": [
       {
         "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.26190",
-        "external_id": "2612.26190"
+        "url": "https://huggingface.co/papers/2612.21936",
+        "external_id": "2612.21936"
       },
       {
         "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.26190",
-        "external_id": "2612.26190"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/mlvlab/VideoFoundry",
-        "external_id": null
+        "url": "https://arxiv.org/abs/2612.21936",
+        "external_id": "2612.21936"
       }
     ],
     "actors": [
-      "Seohyun Lee",
-      "Dohwan Ko",
-      "Jihwan Park",
-      "Jinyoung Park",
-      "Sihyeon Kim",
-      "Joonmyung Choi",
-      "Jaewon Chu",
-      "Heera Kim",
-      "Noo-ri Kim",
-      "Minho Kim",
-      "Hyunwoo J. Kim"
+      "Chaozhuo Li",
+      "Xin Yao",
+      "Yuhui Wang",
+      "Zihao Xiao",
+      "Zelong Yu",
+      "You Wu",
+      "Yuanbo Zhao",
+      "Chenxi Li",
+      "Litian Zhang",
+      "Yiming Hei",
+      "Lin Shi",
+      "Zhiwei Yu",
+      "Tian Tian",
+      "Huanran Wang",
+      "Zheng Liu",
+      "Qiwei Ye",
+      "Zhongyuan Wang"
     ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298461Z",
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.868925Z",
     "dedup_keys": [
-      "arxiv:2612.26190",
-      "title:agentic and annotation collection data engine evolving for scalable self video videofoundry",
-      "github:mlvlab/videofoundry"
+      "arxiv:2612.21936",
+      "title:benchmark centric comprehensive embodied embodied for human safety safeworld"
     ],
     "signals": {
-      "hf_upvotes": 18,
+      "hf_upvotes": 191,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 12,
+      "github_stars": 0,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
-      "num_comments": 3,
-      "has_code": true,
+      "num_comments": 1,
+      "has_code": false,
       "has_weights": false
     },
-    "score": 38.765,
+    "score": 45.428,
     "score_breakdown": {
-      "hf_upvotes": 23.556,
-      "github_stars": 5.13,
+      "hf_upvotes": 42.06,
       "is_daily_paper": 5.0,
-      "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.921
+      "age_decay": -5.632
+    }
+  },
+  {
+    "id": "46b1522332afd413",
+    "kind": "model",
+    "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "summary_en": "vLLM, en, fr, de, es, pt",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "external_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      }
+    ],
+    "actors": [
+      "mistralai"
+    ],
+    "published_at": "2026-12-16T13:27:53Z",
+    "first_seen_at": "2026-12-17T18:07:06.867173Z",
+    "dedup_keys": [
+      "hf:mistralai/nemochonk-flash-422b-a24b-preview"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 119,
+      "hf_downloads": 0,
+      "hf_trending_score": 117.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 45.195,
+    "score_breakdown": {
+      "hf_trending": 28.624,
+      "hf_likes": 14.362,
+      "topic_match": 4.0,
+      "age_decay": -1.791
     }
   },
   {
@@ -203,19 +293,19 @@
       "Changhu Wang"
     ],
     "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298405Z",
+    "first_seen_at": "2026-12-17T18:07:06.869095Z",
     "dedup_keys": [
       "arxiv:2612.25958",
       "title:and beyond error generation modal omni paradigm reliable shift toward trial video",
       "github:dagroup-pku/pixverse-omni"
     ],
     "signals": {
-      "hf_upvotes": 32,
+      "hf_upvotes": 53,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 0,
+      "github_stars": 6,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -223,13 +313,281 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 38.051,
+    "score": 45.172,
     "score_breakdown": {
-      "hf_upvotes": 27.972,
+      "hf_upvotes": 31.912,
+      "github_stars": 3.892,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.921
+      "age_decay": -2.632
+    }
+  },
+  {
+    "id": "b080af96b4ede029",
+    "kind": "model",
+    "title": "Comfy-Org/Comfy-Tatami",
+    "summary_en": "diffusion-single-file, comfyui",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+        "external_id": "Comfy-Org/Comfy-Tatami"
+      },
+      {
+        "source": "hf_base_model:finetune",
+        "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2509",
+        "external_id": "Qwen/Qwen-Image-Edit-2509"
+      }
+    ],
+    "actors": [
+      "Comfy-Org"
+    ],
+    "published_at": "2026-12-07T01:45:05Z",
+    "first_seen_at": "2026-12-17T18:07:06.867324Z",
+    "dedup_keys": [
+      "hf:comfy-org/comfy-tatami"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 86,
+      "hf_downloads": 37553,
+      "hf_trending_score": 82.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 44.955,
+    "score_breakdown": {
+      "hf_trending": 26.513,
+      "hf_downloads": 21.067,
+      "hf_likes": 13.398,
+      "age_decay": -16.023
+    }
+  },
+  {
+    "id": "eedf6a16b7fcba5a",
+    "kind": "paper",
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "summary_en": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.26709",
+        "external_id": "2612.26709"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.26709",
+        "external_id": "2612.26709"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/NoizAI/AuraWorld",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yaqi Zhao",
+      "Zeyue Tian",
+      "Lin Wang",
+      "Mingzhe Zheng",
+      "Mengtian Li",
+      "Weijia Chen",
+      "Ziyu Wan",
+      "Qifeng Chen",
+      "Hongyu Liu"
+    ],
+    "published_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869155Z",
+    "dedup_keys": [
+      "arxiv:2612.26709",
+      "title:agent auraworld code evolving for harness self world",
+      "github:noizai/auraworld"
+    ],
+    "signals": {
+      "hf_upvotes": 32,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 9,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 41.945,
+    "score_breakdown": {
+      "hf_upvotes": 27.972,
+      "github_stars": 4.605,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.632
+    }
+  },
+  {
+    "id": "300a60bac9c72e21",
+    "kind": "paper",
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "summary_en": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.26075",
+        "external_id": "2612.26075"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.26075",
+        "external_id": "2612.26075"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/PolyU-VCLab/StreamDuo",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Junwei Chen",
+      "Jinrui Zhang",
+      "Zhiyuan Qi",
+      "Lei Zhang"
+    ],
+    "published_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869119Z",
+    "dedup_keys": [
+      "arxiv:2612.26075",
+      "title:and complementary distillation harmonizing past policy present self streaming understanding via video",
+      "github:polyu-vclab/streamduo"
+    ],
+    "signals": {
+      "hf_upvotes": 41,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 40.655,
+    "score_breakdown": {
+      "hf_upvotes": 29.901,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.632
+    }
+  },
+  {
+    "id": "da5d5b02fdaf94d2",
+    "kind": "paper",
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "summary_en": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.11568",
+        "external_id": "2612.11568"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.11568",
+        "external_id": "2612.11568"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Linxi000/attention-misalignment",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yang Liu",
+      "Bo Wang",
+      "Enxi Wang",
+      "Luozhijie Jin",
+      "Yuqian Yao",
+      "Yikai Zhang",
+      "Xiaojie Li",
+      "Jianhan Liao",
+      "Yuchen Ni",
+      "Fengye Yuan",
+      "Xinchi Chen",
+      "Yining Zheng",
+      "Xipeng Qiu"
+    ],
+    "published_at": "2026-12-07T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869060Z",
+    "dedup_keys": [
+      "arxiv:2612.11568",
+      "title:attention human interaction matters misalignment multi now right turn unpacking what",
+      "github:linxi000/attention-misalignment"
+    ],
+    "signals": {
+      "hf_upvotes": 97,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 55,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 40.599,
+    "score_breakdown": {
+      "hf_upvotes": 36.68,
+      "github_stars": 8.051,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -16.132
     }
   },
   {
@@ -253,15 +611,15 @@
       "apple"
     ],
     "published_at": "2026-12-14T20:22:01Z",
-    "first_seen_at": "2026-12-17T06:44:23.218623Z",
+    "first_seen_at": "2026-12-17T18:07:06.867361Z",
     "dedup_keys": [
       "hf:apple/flito"
     ],
     "signals": {
       "hf_upvotes": 0,
-      "hf_likes": 63,
+      "hf_likes": 76,
       "hf_downloads": 0,
-      "hf_trending_score": 61.0,
+      "hf_trending_score": 74.0,
       "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
@@ -271,12 +629,159 @@
       "has_code": false,
       "has_weights": true
     },
-    "score": 37.592,
+    "score": 38.576,
     "score_breakdown": {
-      "hf_trending": 24.763,
-      "hf_likes": 12.477,
+      "hf_trending": 25.905,
+      "hf_likes": 13.031,
       "has_weights": 4.0,
-      "age_decay": -3.648
+      "age_decay": -4.36
+    }
+  },
+  {
+    "id": "d3e7aa31f15fefa8",
+    "kind": "paper",
+    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+    "summary_en": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.26190",
+        "external_id": "2612.26190"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.26190",
+        "external_id": "2612.26190"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/mlvlab/VideoFoundry",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Seohyun Lee",
+      "Dohwan Ko",
+      "Jihwan Park",
+      "Jinyoung Park",
+      "Sihyeon Kim",
+      "Joonmyung Choi",
+      "Jaewon Chu",
+      "Heera Kim",
+      "Noo-ri Kim",
+      "Minho Kim",
+      "Hyunwoo J. Kim"
+    ],
+    "published_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869205Z",
+    "dedup_keys": [
+      "arxiv:2612.26190",
+      "title:agentic and annotation collection data engine evolving for scalable self video videofoundry",
+      "github:mlvlab/videofoundry"
+    ],
+    "signals": {
+      "hf_upvotes": 18,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 15,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 3,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 38.469,
+    "score_breakdown": {
+      "hf_upvotes": 23.556,
+      "github_stars": 5.545,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.632
+    }
+  },
+  {
+    "id": "e458b1c6478cc169",
+    "kind": "paper",
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "summary_en": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.27215",
+        "external_id": "2612.27215"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.27215",
+        "external_id": "2612.27215"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/NVlabs/fastgen",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Chao Liu",
+      "Ying Shen",
+      "Shaowei Liu",
+      "Julius Berner",
+      "Amirmojtaba Sabour",
+      "Liyuan Zhu",
+      "Alex Trevithick",
+      "Rafał Karp",
+      "Enting Liu",
+      "Shalini De Mello",
+      "Ismini Lourentzou",
+      "Arash Vahdat"
+    ],
+    "published_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869312Z",
+    "dedup_keys": [
+      "arxiv:2612.27215",
+      "title:autoregressive causal decoding distillation few for generation parallel step video",
+      "github:nvlabs/fastgen"
+    ],
+    "signals": {
+      "hf_upvotes": 9,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1155,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 37.894,
+    "score_breakdown": {
+      "hf_upvotes": 18.421,
+      "github_stars": 14.105,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -2.632
     }
   },
   {
@@ -338,11 +843,475 @@
       "Xierui Song"
     ],
     "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298493Z",
+    "first_seen_at": "2026-12-17T18:07:06.869243Z",
     "dedup_keys": [
       "arxiv:2612.26079",
       "title:abilities action agents basic challenge have how mastered toy visual well",
       "github:bijiaxihh/toy-challenge"
+    ],
+    "signals": {
+      "hf_upvotes": 16,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 37.004,
+    "score_breakdown": {
+      "hf_upvotes": 22.666,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.632
+    }
+  },
+  {
+    "id": "e95d3c203200f709",
+    "kind": "release",
+    "title": "Global post-election report",
+    "summary_en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/index/global-post-election-report",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-17T17:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:07.217701Z",
+    "dedup_keys": [
+      "url:openai.com/index/global-post-election-report",
+      "title:election global post report"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 33.93,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -0.07
+    }
+  },
+  {
+    "id": "cd02658520ea8597",
+    "kind": "release",
+    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+    "summary_en": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-17T17:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:09.239080Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "title:agents auto business context ground nvidia ontology with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 33.93,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -0.07
+    }
+  },
+  {
+    "id": "d22af347825c8c14",
+    "kind": "release",
+    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "summary_en": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-17T16:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:09.239108Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "title:agents and and controlling durable nemo nvidia openshell relay simulation tracing with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 33.868,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -0.132
+    }
+  },
+  {
+    "id": "41f8f4446af6096e",
+    "kind": "release",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary_en": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/business/customer-stories/perfectted",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-17T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:07.217771Z",
+    "dedup_keys": [
+      "url:openai.com/business/customer-stories/perfectted",
+      "title:advantage everyone making perfectted"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.868,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -1.132
+    }
+  },
+  {
+    "id": "a180b4629c3d6502",
+    "kind": "paper",
+    "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+    "summary_en": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "multimodal",
+      "cv",
+      "robotics",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.23913",
+        "external_id": "2612.23913"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.23913",
+        "external_id": "2612.23913"
+      }
+    ],
+    "actors": [
+      "Ziyu Shan",
+      "Xiao Ma",
+      "Gaoyuan Wu",
+      "Dikai Liu",
+      "Yatian Pang",
+      "Lu Shi",
+      "Daquan Zhou",
+      "Ruihua Zhang",
+      "Duomin Wang",
+      "Ming-Yu Liu",
+      "Ziwei Wang"
+    ],
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869172Z",
+    "dedup_keys": [
+      "arxiv:2612.23913",
+      "title:action cosmos foundation latent latent learner model policy policy space video"
+    ],
+    "signals": {
+      "hf_upvotes": 31,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.594,
+    "score_breakdown": {
+      "hf_upvotes": 27.726,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -4.132
+    }
+  },
+  {
+    "id": "3ae00295f82f53cc",
+    "kind": "paper",
+    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+    "summary_en": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.23105",
+        "external_id": "2612.23105"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.23105",
+        "external_id": "2612.23105"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/choiszt/context-for-vla",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Shuai Liu",
+      "Jiawei Gu",
+      "Li Siyao",
+      "Lingdong Kong",
+      "Jingkang Yang",
+      "Ziwei Liu"
+    ],
+    "published_at": "2026-12-14T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869224Z",
+    "dedup_keys": [
+      "arxiv:2612.23105",
+      "title:action action conditioning context empirical language model models planner should study tell vision what",
+      "github:choiszt/context-for-vla"
+    ],
+    "signals": {
+      "hf_upvotes": 17,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 2,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.688,
+    "score_breakdown": {
+      "hf_upvotes": 23.123,
+      "github_stars": 2.197,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -5.632
+    }
+  },
+  {
+    "id": "56f3f4798f95eaec",
+    "kind": "paper",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "summary_en": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.27220",
+        "external_id": "2612.27220"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.27220",
+        "external_id": "2612.27220"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/facebookresearch/DeFormer",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Or Tal",
+      "Yossi Adi"
+    ],
+    "published_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869278Z",
+    "dedup_keys": [
+      "arxiv:2612.27220",
+      "title:based beyond deformer four latent music separation source stems",
+      "github:facebookresearch/deformer"
+    ],
+    "signals": {
+      "hf_upvotes": 12,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 30.858,
+    "score_breakdown": {
+      "hf_upvotes": 20.52,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -2.632
+    }
+  },
+  {
+    "id": "a4c0eb385131af61",
+    "kind": "paper",
+    "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+    "summary_en": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and cover limited types of tasks. We present Lorikeet, which incorporates panoramic photography tasks like stitching, and further bridges panoramic perception and editing, making it the first multimodal model to unify 13 tasks in the panoramic community. The model unifies panoramic vision tasks through prompt-guided generation on an ERP canvas and supports panoramic language tasks through view-consistent text generation across spherical orientations. Beyond unifying these tasks, Lorikeet extends input format to camera-native, unstitched dual-fisheye views while remaining compatible with a single ERP image. All tasks and both input formats share the same framework, without task-specific output heads or adapters. We also build a panoramic multi-task dataset for joint training. Our results on the constructed test set and public benchmarks demonstrate competitive performance compared with the specialized models. To promote the development of the panoramic community, we will release the code, model, and dataset.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.26249",
+        "external_id": "2612.26249"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.26249",
+        "external_id": "2612.26249"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/iuiuJaon/Lorikeet",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Junsong Zhang",
+      "Ziyang Wang",
+      "Zhijie Shen",
+      "Yinxi He",
+      "Chunyu Lin",
+      "Lang Nie",
+      "Rongxin Xu",
+      "Tao Hu",
+      "Huaida Liu",
+      "Kang Liao"
+    ],
+    "published_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869260Z",
+    "dedup_keys": [
+      "arxiv:2612.26249",
+      "title:and editing for lorikeet model multimodal panoramic perception photography unified",
+      "github:iuiujaon/lorikeet"
     ],
     "signals": {
       "hf_upvotes": 13,
@@ -350,7 +1319,7 @@
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 8,
+      "github_stars": 0,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -358,94 +1327,20 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 35.585,
+    "score": 30.48,
     "score_breakdown": {
       "hf_upvotes": 21.112,
-      "github_stars": 4.394,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.921
+      "age_decay": -2.632
     }
   },
   {
-    "id": "eedf6a16b7fcba5a",
+    "id": "06842a253158bcf3",
     "kind": "paper",
-    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-    "summary_en": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "rag",
-      "cv",
-      "eval",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.26709",
-        "external_id": "2612.26709"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.26709",
-        "external_id": "2612.26709"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/NoizAI/AuraWorld",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Yaqi Zhao",
-      "Zeyue Tian",
-      "Lin Wang",
-      "Mingzhe Zheng",
-      "Mengtian Li",
-      "Weijia Chen",
-      "Ziyu Wan",
-      "Qifeng Chen",
-      "Hongyu Liu"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298510Z",
-    "dedup_keys": [
-      "arxiv:2612.26709",
-      "title:agent auraworld code evolving for harness self world",
-      "github:noizai/auraworld"
-    ],
-    "signals": {
-      "hf_upvotes": 9,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 9,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 33.105,
-    "score_breakdown": {
-      "hf_upvotes": 18.421,
-      "github_stars": 4.605,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "e458b1c6478cc169",
-    "kind": "paper",
-    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-    "summary_en": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+    "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+    "summary_en": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, while the commitment loss gradient opposes it for most encoder features. We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. The gradient pulls a code toward the encoder feature when selecting that code would lower the loss and pushes it away otherwise. This pull-push gradient replaces the auxiliary losses, so PPVQ trains the whole tokenizer with the reconstruction loss alone and keeps every code in use. On ImageNet 256times256, replacing only the quantizer of FVQ and IBQ with PPVQ lowers rFID at every codebook size we test, and class-conditional AR models trained on PPVQ tokens reach lower gFID. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ. Overall, PPVQ offers a way to train VQ tokenizers in which the reconstruction loss is the only training signal for every code.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
@@ -455,137 +1350,137 @@
     "links": [
       {
         "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.27215",
-        "external_id": "2612.27215"
+        "url": "https://huggingface.co/papers/2612.21769",
+        "external_id": "2612.21769"
       },
       {
         "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.27215",
-        "external_id": "2612.27215"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/NVlabs/fastgen",
-        "external_id": null
+        "url": "https://arxiv.org/abs/2612.21769",
+        "external_id": "2612.21769"
       }
     ],
     "actors": [
-      "Chao Liu",
-      "Ying Shen",
-      "Shaowei Liu",
-      "Julius Berner",
-      "Amirmojtaba Sabour",
-      "Liyuan Zhu",
-      "Alex Trevithick",
-      "Rafał Karp",
-      "Enting Liu",
-      "Shalini De Mello",
-      "Ismini Lourentzou",
-      "Arash Vahdat"
+      "Joowon Kim",
+      "Jung Hyun Lee",
+      "Joonsuk Park",
+      "Eunho Yang",
+      "Jeonghoon Kim"
     ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298599Z",
+    "published_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:06.869135Z",
     "dedup_keys": [
-      "arxiv:2612.27215",
-      "title:autoregressive causal decoding distillation few for generation parallel step video",
-      "github:nvlabs/fastgen"
+      "arxiv:2612.21769",
+      "title:auxiliary code every learning losses pull push quantization vector without"
     ],
     "signals": {
-      "hf_upvotes": 4,
+      "hf_upvotes": 38,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 1153,
+      "github_stars": 0,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
       "num_comments": 1,
-      "has_code": true,
+      "has_code": false,
       "has_weights": false
     },
-    "score": 33.057,
+    "score": 30.176,
     "score_breakdown": {
-      "hf_upvotes": 12.876,
-      "github_stars": 14.102,
+      "hf_upvotes": 29.308,
       "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "age_decay": -1.921
+      "age_decay": -4.132
     }
   },
   {
-    "id": "da5d5b02fdaf94d2",
-    "kind": "paper",
-    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-    "summary_en": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+    "id": "f4b510d871cd7f2e",
+    "kind": "release",
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "summary_en": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
     "summary_vi": null,
     "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "eval"
-    ],
+    "topics": [],
     "links": [
       {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.11568",
-        "external_id": "2612.11568"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.11568",
-        "external_id": "2612.11568"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/Linxi000/attention-misalignment",
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
         "external_id": null
       }
     ],
     "actors": [
-      "Yang Liu",
-      "Bo Wang",
-      "Enxi Wang",
-      "Luozhijie Jin",
-      "Yuqian Yao",
-      "Yikai Zhang",
-      "Xiaojie Li",
-      "Jianhan Liao",
-      "Yuchen Ni",
-      "Fengye Yuan",
-      "Xinchi Chen",
-      "Yining Zheng",
-      "Xipeng Qiu"
+      "nvidia"
     ],
-    "published_at": "2026-12-07T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298365Z",
+    "published_at": "2026-12-17T18:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:09.238987Z",
     "dedup_keys": [
-      "arxiv:2612.11568",
-      "title:attention human interaction matters misalignment multi now right turn unpacking what",
-      "github:linxi000/attention-misalignment"
+      "url:developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+      "title:decision fine nemotron nvidia pytorch tune with"
     ],
     "signals": {
-      "hf_upvotes": 51,
+      "hf_upvotes": 0,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 4,
+      "is_daily_paper": false,
+      "github_stars": 0,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
+      "num_comments": 0,
+      "has_code": false,
       "has_weights": false
     },
-    "score": 31.408,
+    "score": 29.993,
     "score_breakdown": {
-      "hf_upvotes": 31.61,
-      "github_stars": 3.219,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -15.421
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.007
+    }
+  },
+  {
+    "id": "f805f1fe1e8a37c5",
+    "kind": "release",
+    "title": "Flexible Floating Point Precision and Analysis in CCCL",
+    "summary_en": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "nvidia"
+    ],
+    "published_at": "2026-12-17T17:39:15Z",
+    "first_seen_at": "2026-12-17T18:07:09.239052Z",
+    "dedup_keys": [
+      "url:developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
+      "title:analysis and cccl flexible floating point precision"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 29.971,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -0.029
     }
   },
   {
@@ -630,7 +1525,7 @@
       "Yunsong Zhou"
     ],
     "published_at": "2026-12-15T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298524Z",
+    "first_seen_at": "2026-12-17T18:07:06.869328Z",
     "dedup_keys": [
       "arxiv:2612.24998",
       "title:action dexterous grounding models physical representations world",
@@ -642,7 +1537,7 @@
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 4,
+      "github_stars": 5,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -650,110 +1545,41 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 30.219,
+    "score": 29.873,
     "score_breakdown": {
       "hf_upvotes": 18.421,
-      "github_stars": 3.219,
+      "github_stars": 3.584,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -3.421
+      "age_decay": -4.132
     }
   },
   {
-    "id": "5598f6081e85201a",
-    "kind": "paper",
-    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-    "summary_en": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+    "id": "f66783167701f1a1",
+    "kind": "release",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "summary_en": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "rag",
-      "robotics",
-      "eval"
+      "cv"
     ],
     "links": [
       {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.21936",
-        "external_id": "2612.21936"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.21936",
-        "external_id": "2612.21936"
-      }
-    ],
-    "actors": [
-      "Chaozhuo Li",
-      "Xin Yao",
-      "Yuhui Wang",
-      "Zihao Xiao",
-      "Zelong Yu",
-      "You Wu",
-      "Yuanbo Zhao",
-      "Chenxi Li",
-      "Litian Zhang",
-      "Yiming Hei",
-      "Lin Shi",
-      "Zhiwei Yu",
-      "Tian Tian",
-      "Huanran Wang",
-      "Zheng Liu",
-      "Qiwei Ye",
-      "Zhongyuan Wang"
-    ],
-    "published_at": "2026-12-14T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298441Z",
-    "dedup_keys": [
-      "arxiv:2612.21936",
-      "title:benchmark centric comprehensive embodied embodied for human safety safeworld"
-    ],
-    "signals": {
-      "hf_upvotes": 25,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 30.144,
-    "score_breakdown": {
-      "hf_upvotes": 26.065,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -4.921
-    }
-  },
-  {
-    "id": "56de87a3ea825285",
-    "kind": "release",
-    "title": "Building planetary resilience against disease outbreaks",
-    "summary_en": "Earth AI",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [],
-    "links": [
-      {
-        "source": "google_research",
-        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+        "source": "nvidia",
+        "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
         "external_id": null
       }
     ],
     "actors": [
-      "google_research"
+      "nvidia"
     ],
-    "published_at": "2026-12-16T21:50:44Z",
-    "first_seen_at": "2026-12-17T06:44:24.482133Z",
+    "published_at": "2026-12-17T16:00:00Z",
+    "first_seen_at": "2026-12-17T18:07:09.239133Z",
     "dedup_keys": [
-      "url:research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-      "title:against building disease outbreaks planetary resilience"
+      "url:developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+      "title:cut diffusion gpus latency model rtx rtx tensorrt torch with"
     ],
     "signals": {
       "hf_upvotes": 0,
@@ -769,748 +1595,11 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 29.444,
+    "score": 29.868,
     "score_breakdown": {
       "kind_base": 20.0,
       "known_org": 10.0,
-      "age_decay": -0.556
-    }
-  },
-  {
-    "id": "06842a253158bcf3",
-    "kind": "paper",
-    "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-    "summary_en": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, while the commitment loss gradient opposes it for most encoder features. We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. The gradient pulls a code toward the encoder feature when selecting that code would lower the loss and pushes it away otherwise. This pull-push gradient replaces the auxiliary losses, so PPVQ trains the whole tokenizer with the reconstruction loss alone and keeps every code in use. On ImageNet 256times256, replacing only the quantizer of FVQ and IBQ with PPVQ lowers rFID at every codebook size we test, and class-conditional AR models trained on PPVQ tokens reach lower gFID. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ. Overall, PPVQ offers a way to train VQ tokenizers in which the reconstruction loss is the only training signal for every code.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "cv",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.21769",
-        "external_id": "2612.21769"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.21769",
-        "external_id": "2612.21769"
-      }
-    ],
-    "actors": [
-      "Joowon Kim",
-      "Jung Hyun Lee",
-      "Joonsuk Park",
-      "Eunho Yang",
-      "Jeonghoon Kim"
-    ],
-    "published_at": "2026-12-15T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298426Z",
-    "dedup_keys": [
-      "arxiv:2612.21769",
-      "title:auxiliary code every learning losses pull push quantization vector without"
-    ],
-    "signals": {
-      "hf_upvotes": 29,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 28.789,
-    "score_breakdown": {
-      "hf_upvotes": 27.21,
-      "is_daily_paper": 5.0,
-      "age_decay": -3.421
-    }
-  },
-  {
-    "id": "a180b4629c3d6502",
-    "kind": "paper",
-    "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-    "summary_en": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "rag",
-      "multimodal",
-      "cv",
-      "robotics",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.23913",
-        "external_id": "2612.23913"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.23913",
-        "external_id": "2612.23913"
-      }
-    ],
-    "actors": [
-      "Ziyu Shan",
-      "Xiao Ma",
-      "Gaoyuan Wu",
-      "Dikai Liu",
-      "Yatian Pang",
-      "Lu Shi",
-      "Daquan Zhou",
-      "Ruihua Zhang",
-      "Duomin Wang",
-      "Ming-Yu Liu",
-      "Ziwei Wang"
-    ],
-    "published_at": "2026-12-15T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298474Z",
-    "dedup_keys": [
-      "arxiv:2612.23913",
-      "title:action cosmos foundation latent latent learner model policy policy space video"
-    ],
-    "signals": {
-      "hf_upvotes": 17,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 28.702,
-    "score_breakdown": {
-      "hf_upvotes": 23.123,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -3.421
-    }
-  },
-  {
-    "id": "0a3cf8839bae721d",
-    "kind": "paper",
-    "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
-    "summary_en": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpecGS, a pose-aligned Gaussian splatting method with spectrum-response rendering for multimodal novel-view synthesis. Inspired by sensor spectral responses, we first introduce Spectrum-Response Rendering, which synthesizes modality-specific images from alpha-composited shared Gaussian spectral features using compact modality-channel response operators. To address pose inaccuracies, we further introduce Cross-Modal Alignment, which registers auxiliary-modality cameras to an RGB structure-from-motion backbone and jointly refines their poses and scene parameters using RGB-guided reprojection consistency, without known rig extrinsics or synchronized frame correspondences. The representation supports static and time-conditioned multimodal reconstruction. Moreover, shared response operators pretrained across scenes enable zero-shot one-to-multimodal transfer under RGB-only supervision. Experiments demonstrate state-of-the-art reconstruction quality on the evaluated benchmarks, with reduced model storage and fewer training iterations.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "rag",
-      "multimodal",
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.22300",
-        "external_id": "2612.22300"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.22300",
-        "external_id": "2612.22300"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/zju3dv/PoseSpecGS",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Tao Cheng",
-      "Xingxuan Li",
-      "Yuanhang Lei",
-      "Weiran Shi",
-      "Minghao Feng",
-      "Zesong Yang",
-      "Hujun Bao",
-      "Zhaopeng Cui"
-    ],
-    "published_at": "2026-12-14T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298573Z",
-    "dedup_keys": [
-      "arxiv:2612.22300",
-      "title:aligned gaussian multimodal pose posespecgs rendering response spectrum splatting with",
-      "github:zju3dv/posespecgs"
-    ],
-    "signals": {
-      "hf_upvotes": 5,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 4,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 24.632,
-    "score_breakdown": {
-      "hf_upvotes": 14.334,
-      "github_stars": 3.219,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -4.921
-    }
-  },
-  {
-    "id": "8a1ca486cd12d1d0",
-    "kind": "paper",
-    "title": "JevAgent: Bringing Decision Models into Agent Systems",
-    "summary_en": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making. We first build Jev by replacing the vocabulary prediction head of a pretrained Vision-Language Model with a linear decision head. Then the Jev model is fine-tuned on general vision-language understanding tasks to develop preliminary decision-making capabilities, and further trained on single step decisions from expert trajectories to adapt interactive tasks. Finally, reinforcement learning is applied using task-level rewards to improve long-horizon sequential action selection, with importance sampling over decision steps to reduce the computational cost of policy updates. Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld. These results highlight the potential of Jev-based agent systems for interactive tasks.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "multimodal",
-      "cv"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.26255",
-        "external_id": "2612.26255"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.26255",
-        "external_id": "2612.26255"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/taoszhang/JevAgent",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Tao Zhang",
-      "Ziqi Zhang",
-      "Zongyang Ma",
-      "Kang Rong",
-      "Yuxin Yang",
-      "Nian Liu",
-      "Bing Li",
-      "Chunfeng Yuan",
-      "Dongnuan Cai",
-      "Yifan Sun",
-      "Fengyun Rao",
-      "Jing Lyu",
-      "Weiming Hu"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298586Z",
-    "dedup_keys": [
-      "arxiv:2612.26255",
-      "title:agent bringing decision into jevagent models systems",
-      "github:taoszhang/jevagent"
-    ],
-    "signals": {
-      "hf_upvotes": 4,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 1,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 24.341,
-    "score_breakdown": {
-      "hf_upvotes": 12.876,
-      "github_stars": 1.386,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "300a60bac9c72e21",
-    "kind": "paper",
-    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-    "summary_en": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "multimodal",
-      "cv"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.26075",
-        "external_id": "2612.26075"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.26075",
-        "external_id": "2612.26075"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/PolyU-VCLab/StreamDuo",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Junwei Chen",
-      "Jinrui Zhang",
-      "Zhiyuan Qi",
-      "Lei Zhang"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298627Z",
-    "dedup_keys": [
-      "arxiv:2612.26075",
-      "title:and complementary distillation harmonizing past policy present self streaming understanding via video",
-      "github:polyu-vclab/streamduo"
-    ],
-    "signals": {
-      "hf_upvotes": 3,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 1,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 2,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 22.555,
-    "score_breakdown": {
-      "hf_upvotes": 11.09,
-      "github_stars": 1.386,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "f6723bff3ee5403f",
-    "kind": "paper",
-    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-    "summary_en": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "multimodal",
-      "cv",
-      "speech"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.27231",
-        "external_id": "2612.27231"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.27231",
-        "external_id": "2612.27231"
-      }
-    ],
-    "actors": [
-      "Shilong Zhang",
-      "Shoufa Chen",
-      "Yatai Ji",
-      "Hui Ding",
-      "Wei Peng",
-      "Fanny Yang",
-      "Lu Guo",
-      "Mindi Yuan",
-      "Wei Liu",
-      "Ping Luo"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298556Z",
-    "dedup_keys": [
-      "arxiv:2612.27231",
-      "title:diffusability for frontier latent matter multimodal noisy pushing reconstruction semantics synthesis the vaes"
-    ],
-    "signals": {
-      "hf_upvotes": 5,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 21.413,
-    "score_breakdown": {
-      "hf_upvotes": 14.334,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "0ad5100df86e3268",
-    "kind": "model",
-    "title": "KingNish/Chotu-TTS-v0.3",
-    "summary_en": "text-to-speech, onnx, tts, streaming, edge-ai, quantized, int8",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "speech"
-    ],
-    "links": [
-      {
-        "source": "hf_models",
-        "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
-        "external_id": "KingNish/Chotu-TTS-v0.3"
-      }
-    ],
-    "actors": [
-      "KingNish"
-    ],
-    "published_at": "2026-11-26T04:45:02Z",
-    "first_seen_at": "2026-12-17T06:44:23.218602Z",
-    "dedup_keys": [
-      "hf:kingnish/chotu-tts-v0.3"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 66,
-      "hf_downloads": 220,
-      "hf_trending_score": 62.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": true
-    },
-    "score": 20.645,
-    "score_breakdown": {
-      "hf_trending": 24.859,
-      "hf_downloads": 10.796,
-      "hf_likes": 12.614,
-      "has_weights": 4.0,
-      "age_decay": -31.624
-    }
-  },
-  {
-    "id": "19c76e68bc459b50",
-    "kind": "paper",
-    "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
-    "summary_en": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap. However, existing methods often confine coding agents to limited stages of predefined 3D pipelines, severely limiting agents' capability. To address these limitations, we propose Mathes, a multi-agent harness framework that enables coding agents to flexibly orchestrate 3D modules and improve their use through experience. Specifically, 3D subagents autonomously orchestrate standardized 3D tool bricks into executable pipelines, review their results, and return reliable 3D evidence to the main agent, reducing tool orchestration overhead. Meanwhile, we design an evolving advisor to abstract past reconstruction issues and repair outcomes into reusable strategies, guiding agents to prioritize promising repairs. Extensive experiments on Mathes-Bench demonstrate that Mathes outperforms GPT-6 Astra across multiple metrics and generalizes across foundation models and consistently outperforms different coding harnesses.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.10899",
-        "external_id": "2612.10899"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.10899",
-        "external_id": "2612.10899"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/adamcwan/mathes",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Cheng Wan",
-      "Yongsen Mao",
-      "Zhiyang Dou",
-      "Haiping Wang",
-      "Yiheng Zhang",
-      "Guanghui Ma",
-      "Minhua Xu",
-      "Yuanzhi Gan",
-      "Yuan Liu",
-      "Wenping Wang"
-    ],
-    "published_at": "2026-12-07T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298540Z",
-    "dedup_keys": [
-      "arxiv:2612.10899",
-      "title:agent agentic evolving for framework harness mathes multi reconstruction single strategies tool view with",
-      "github:adamcwan/mathes"
-    ],
-    "signals": {
-      "hf_upvotes": 6,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 50,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 20.01,
-    "score_breakdown": {
-      "hf_upvotes": 15.567,
-      "github_stars": 7.864,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -15.421
-    }
-  },
-  {
-    "id": "19d66abf4e4b6de1",
-    "kind": "paper",
-    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-    "summary_en": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose NavRSI, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce NavSkill, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "eval",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.25663",
-        "external_id": "2612.25663"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.25663",
-        "external_id": "2612.25663"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/UCSB-AI/NavRSI",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Chengzhi Liu",
-      "Zhuo Liu",
-      "Yichen Guo",
-      "Yanqing Liu",
-      "Yuxiang Lai",
-      "Zhen Zhang",
-      "Xin Yu",
-      "Yuzhe Yang",
-      "Xin Eric Wang"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298665Z",
-    "dedup_keys": [
-      "arxiv:2612.25663",
-      "title:agent harnesses improvement multi navigating navrsi objective recursive self",
-      "github:ucsb-ai/navrsi"
-    ],
-    "signals": {
-      "hf_upvotes": 2,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 18.868,
-    "score_breakdown": {
-      "hf_upvotes": 8.789,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "29eaa402e3b069f5",
-    "kind": "release",
-    "title": "Hugging Face Memo Series",
-    "summary_en": null,
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [],
-    "links": [
-      {
-        "source": "huggingface",
-        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "huggingface"
-    ],
-    "published_at": "2026-12-16T12:20:44Z",
-    "first_seen_at": "2026-12-17T06:44:24.643531Z",
-    "dedup_keys": [
-      "url:huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "title:face hugging memo series"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 18.85,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "age_decay": -1.15
-    }
-  },
-  {
-    "id": "284ed36c308acf09",
-    "kind": "paper",
-    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
-    "summary_en": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.25599",
-        "external_id": "2612.25599"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.25599",
-        "external_id": "2612.25599"
-      }
-    ],
-    "actors": [
-      "Siqi Zhu",
-      "Zhanyang Jin",
-      "Suozhi Huang",
-      "Jiaxuan You"
-    ],
-    "published_at": "2026-12-15T23:06:26Z",
-    "first_seen_at": "2026-12-17T06:44:23.298639Z",
-    "dedup_keys": [
-      "arxiv:2612.25599",
-      "title:count language looped loops models nature pretrained reasoning recurrence steps the"
-    ],
-    "signals": {
-      "hf_upvotes": 3,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 18.113,
-    "score_breakdown": {
-      "hf_upvotes": 11.09,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -1.977
-    }
-  },
-  {
-    "id": "2da4e382570c721d",
-    "kind": "release",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "summary_en": null,
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [],
-    "links": [
-      {
-        "source": "huggingface",
-        "url": "https://huggingface.co/blog/tokenizers-v1-release",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "huggingface"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:24.643577Z",
-    "dedup_keys": [
-      "url:huggingface.co/blog/tokenizers-v1-release",
-      "title:correct everywhere faster tokenizers"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 18.079,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "age_decay": -1.921
+      "age_decay": -0.132
     }
   },
   {
@@ -1554,13 +1643,13 @@
       "Qi Zhang"
     ],
     "published_at": "2026-12-14T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298612Z",
+    "first_seen_at": "2026-12-17T18:07:06.869187Z",
     "dedup_keys": [
       "arxiv:2611.09218",
       "title:boxbox for harness improvement long optimization performance recursive running self"
     ],
     "signals": {
-      "hf_upvotes": 3,
+      "hf_upvotes": 26,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1573,298 +1662,37 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 15.169,
+    "score": 29.735,
     "score_breakdown": {
-      "hf_upvotes": 11.09,
+      "hf_upvotes": 26.367,
       "is_daily_paper": 5.0,
       "topic_match": 4.0,
-      "age_decay": -4.921
+      "age_decay": -5.632
     }
   },
   {
-    "id": "3ae00295f82f53cc",
-    "kind": "paper",
-    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-    "summary_en": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
+    "id": "56de87a3ea825285",
+    "kind": "release",
+    "title": "Building planetary resilience against disease outbreaks",
+    "summary_en": "Earth AI",
     "summary_vi": null,
     "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "multimodal",
-      "cv",
-      "robotics",
-      "eval"
-    ],
+    "topics": [],
     "links": [
       {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.23105",
-        "external_id": "2612.23105"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.23105",
-        "external_id": "2612.23105"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/choiszt/context-for-vla",
+        "source": "google_research",
+        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
         "external_id": null
       }
     ],
     "actors": [
-      "Shuai Liu",
-      "Jiawei Gu",
-      "Li Siyao",
-      "Lingdong Kong",
-      "Jingkang Yang",
-      "Ziwei Liu"
+      "google_research"
     ],
-    "published_at": "2026-12-14T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298680Z",
+    "published_at": "2026-12-16T21:50:44Z",
+    "first_seen_at": "2026-12-17T18:07:08.163915Z",
     "dedup_keys": [
-      "arxiv:2612.23105",
-      "title:action action conditioning context empirical language model models planner should study tell vision what",
-      "github:choiszt/context-for-vla"
-    ],
-    "signals": {
-      "hf_upvotes": 1,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 2,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 14.821,
-    "score_breakdown": {
-      "hf_upvotes": 5.545,
-      "github_stars": 2.197,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -4.921
-    }
-  },
-  {
-    "id": "13e43564f605e1d1",
-    "kind": "paper",
-    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
-    "summary_en": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the standard horizon. On LIBERO, the gap between goal attainment and retention reaches 12.0-15.1 percentage points (pp) for pi0.5, pi0, and OpenVLA-OFT at twice the standard horizon. Success lasting fewer than 10 consecutive steps accounts for only 1-6% of these regressions. We introduce risk-controlled internal stopping for frozen VLAs. A lightweight head reuses hidden states computed during action generation to predict whether the goal will remain satisfied after a 30-step physical hold. It requires no extra Transformer forward pass and runs in under 0.1 ms on CPU. We calibrate the stopping rule with Learn-then-Test at a 5% risk budget. In live closed-loop trials at the standard Meta-World horizon, conservative calibration raises post-hold success from 26.5% to 35.6%, rescuing 92 episodes at the cost of one premature-stop failure and reducing rollout time by 20.3%. Calibrating for counterfactual harm raises success to 39.8% and reduces rollout time by 32.2%. On LIBERO, stopping improves retention by 0.9-3.5 pp and cuts rollout time by 29.9-35.8% across all three policies at the standard horizon. Under conservative calibration on Meta-World, training on hold outcomes outperforms an otherwise identical instantaneous-success classifier by 2.9-4.9 pp. On unseen tasks, retention improves by 3.9-5.1 pp across all four policy-benchmark pairs. On seen LIBERO tasks, 28 paired comparisons detect no significant retention difference between frozen-policy stopping and LoRA stop fine-tuning.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "multimodal",
-      "cv",
-      "robotics",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.19947",
-        "external_id": "2612.19947"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.19947",
-        "external_id": "2612.19947"
-      }
-    ],
-    "actors": [
-      "Zerui Yang",
-      "Quan Xue",
-      "Weikang Guo",
-      "Haolin Ruan",
-      "Chaorui Zhang",
-      "Xiyuan Wang",
-      "Xueyan Niu",
-      "Guangcheng Song",
-      "Weixi Zhang",
-      "Wei Han",
-      "Bo Bai"
-    ],
-    "published_at": "2026-12-12T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298652Z",
-    "dedup_keys": [
-      "arxiv:2612.19947",
-      "title:action controlled for internal knowing language policies risk stop stopping vision when"
-    ],
-    "signals": {
-      "hf_upvotes": 3,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 12.169,
-    "score_breakdown": {
-      "hf_upvotes": 11.09,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -7.921
-    }
-  },
-  {
-    "id": "aee4cc823cb4d684",
-    "kind": "paper",
-    "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
-    "summary_en": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. However, the enforcement of such permits when developers can conceal both quantities remains underexplored. In this work, we model developers who strategically conceal compute, manipulate risk evaluations, or do both, and a regulator who sets an audit rate to disincentivise them from doing so. We derive the exact condition under which non-compliance is never profitable, along with a sufficient condition for a regulator who does not know how developers conceal compute or risk. We further show that capped fines, such as those in the EU AI Act, can limit deterrence to the point where no audit rate removes the incentive to cheat, if audits rarely recover both quantities and concealment is cheap. We also simulate the model and find that audit rates which deter each method of concealment separately can fail against a developer who conceals both quantities. These results indicate that audits for risk-weighted regulation need to be designed against joint concealment rather than individual concealment.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.25838",
-        "external_id": "2612.25838"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.25838",
-        "external_id": "2612.25838"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/compute-permits/joint-hiddenness",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Arjhun Swaminathan",
-      "Alex Kreischer",
-      "Justin Szczepaniak",
-      "Joel Naoki Christoph"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298693Z",
-    "dedup_keys": [
-      "arxiv:2612.25838",
-      "title:compute enforcement hiddenness joint permit risk weighted",
-      "github:compute-permits/joint-hiddenness"
-    ],
-    "signals": {
-      "hf_upvotes": 1,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 11.624,
-    "score_breakdown": {
-      "hf_upvotes": 5.545,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "1107c53162b5e9d8",
-    "kind": "paper",
-    "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-    "summary_en": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g., robotics and self-driving cars). In the cloud, we model system load, API calls and telemetry as a dynamical system. We present two DWMs: (1) cloud-1, a latent predictive model, designed to learn how an environment responds to users and agents, predicts events ahead of time to prevent incidents and maintain systems in a healthy state. (2) cloud-g, a diffusion model that generates realistic cloud scenarios and serves as a simulator. We evaluate them, in a first study, on scenario workloads run on real infrastructure, always on environments or sessions unseen in training. Both DWMs, with 1.3M and 8.0M parameters respectively, outperform 29 forecasting models run in more than 50 configurations, including state-of-the-art time-series foundation models (up to 2.5B parameters) given covariates and fine-tuned when possible. The specificity of infrastructure data makes this problem uncharted. DWMs are paving the way with next-gen intelligence to provide foresight to clouds.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "cv",
-      "robotics",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.26213",
-        "external_id": "2612.26213"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.26213",
-        "external_id": "2612.26213"
-      }
-    ],
-    "actors": [
-      "Annah Augier",
-      "Arthur Chevalier",
-      "Benjamin Rey",
-      "Tony Tung"
-    ],
-    "published_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.298731Z",
-    "dedup_keys": [
-      "arxiv:2612.26213",
-      "title:cloud digital foresight infrastructure learning models physics the world"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 7.079,
-    "score_breakdown": {
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -1.921
-    }
-  },
-  {
-    "id": "ffecaef9d7a0e09c",
-    "kind": "paper",
-    "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
-    "summary_en": "Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small open models with strong knowledge of Turkish culture that keep their general skills. A Turkish culture dataset, CulTURLU-Corpus, was built from Wikipedia, textbooks, news texts and dictionaries, with every example generated from a source text and verified by a separate model or by a program. Gemma models with 1, 2 (effective) and 4 billion parameters were trained on this data mixed with English and general Turkish data, and the weakened skills were recovered with reinforcement learning, distillation from a larger teacher model, and weight merging with the original instruction-tuned model. Accuracy on CulTURLU-Bench, a 1,000-question Turkish culture test, rose from 0.528 to 0.653 for the 4-billion-parameter model, from 0.498 to 0.588 for the 2-billion-effective-parameter model, and from 0.365 to 0.445 for the 1-billion model, while mathematics and instruction following were largely restored. Small open models can thus gain substantial cultural knowledge without training from scratch while largely keeping their general skills. The datasets CulTURLU-Corpus and CulTURLU-Bench are publicly released together with the models https://huggingface.co/collections/ytu-ce-cosmos/culturlu",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm"
-    ],
-    "links": [
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.25428",
-        "external_id": "2612.25428"
-      }
-    ],
-    "actors": [
-      "Himmet Toprak Kesgin",
-      "Mehmet Fatih Amasyali"
-    ],
-    "published_at": "2026-12-17T05:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.283705Z",
-    "dedup_keys": [
-      "arxiv:2612.25428",
-      "title:culture culturlu general keeping learning skills turkish"
+      "url:research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "title:against building disease outbreaks planetary resilience"
     ],
     "signals": {
       "hf_upvotes": 0,
@@ -1880,53 +1708,43 @@
       "has_code": false,
       "has_weights": false
     },
-    "score": 3.891,
+    "score": 28.733,
     "score_breakdown": {
-      "topic_match": 4.0,
-      "age_decay": -0.109
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "age_decay": -1.267
     }
   },
   {
-    "id": "76aca6ce4d5e7577",
-    "kind": "paper",
-    "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-    "summary_en": "RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted pairs chosen by the retrieval policy. This makes support verification a post-selection inference problem. We introduce TRIDENT, a contract-scoped framework for post-selection evidence accountability. Safe-Cover emits structural-facet support certificates with query-level Bonferroni FWER control, or abstains when the logged contract cannot certify support. Pareto-Knapsack relaxes certification and uses the same frozen facet table as a token-efficient multi-hop QA selector. Across HotpotQA, 2Wiki, and MuSiQue, TRIDENT controls false certificates under deployed contracts, identifies higher-quality answer-linked slices when certificates are emitted, and improves the matched-budget multi-hop QA frontier. The accountable unit is therefore not a retrieved passage or generated citation, but a support claim calibrated under the policy that selected it.",
+    "id": "0ad5100df86e3268",
+    "kind": "model",
+    "title": "KingNish/Chotu-TTS-v0.3",
+    "summary_en": "text-to-speech, onnx, tts, streaming, edge-ai, quantized, int8",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "rag",
-      "eval",
-      "infra"
+      "speech"
     ],
     "links": [
       {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.25259",
-        "external_id": "2612.25259"
+        "source": "hf_models",
+        "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
+        "external_id": "KingNish/Chotu-TTS-v0.3"
       }
     ],
     "actors": [
-      "Wutong Zhang",
-      "Jiong Lou",
-      "Richard Liu",
-      "Sizhe Zhang",
-      "Hefeng Zhou",
-      "Kaixiang Wang",
-      "Celimuge Wu",
-      "Wei Zhao",
-      "Jie LI"
+      "KingNish"
     ],
-    "published_at": "2026-12-17T05:00:00Z",
-    "first_seen_at": "2026-12-17T06:44:23.283611Z",
+    "published_at": "2026-11-26T04:45:02Z",
+    "first_seen_at": "2026-12-17T18:07:06.867373Z",
     "dedup_keys": [
-      "arxiv:2612.25259",
-      "title:accountability efficient evidence for post rag selection token trident"
+      "hf:kingnish/chotu-tts-v0.3"
     ],
     "signals": {
       "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
+      "hf_likes": 76,
+      "hf_downloads": 435,
+      "hf_trending_score": 72.0,
       "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
@@ -1934,12 +1752,69 @@
       "reddit_score": 0,
       "num_comments": 0,
       "has_code": false,
-      "has_weights": false
+      "has_weights": true
     },
-    "score": 3.891,
+    "score": 22.593,
     "score_breakdown": {
+      "hf_trending": 25.743,
+      "hf_downloads": 12.155,
+      "hf_likes": 13.031,
+      "has_weights": 4.0,
+      "age_decay": -32.336
+    }
+  },
+  {
+    "id": "460926e1010ccba0",
+    "kind": "model",
+    "title": "sabicap/sabi-noema-1.5",
+    "summary_en": "text-generation, qwen3_5, agentic, coding, tool-use, hybrid-attention, loopres",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+        "external_id": "sabicap/sabi-noema-1.5"
+      },
+      {
+        "source": "hf_base_model:finetune",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "external_id": "Qwen/Qwen3.8-27B"
+      }
+    ],
+    "actors": [
+      "sabicap"
+    ],
+    "published_at": "2026-11-20T20:38:41Z",
+    "first_seen_at": "2026-12-17T18:07:06.867298Z",
+    "dedup_keys": [
+      "hf:sabicap/sabi-noema-1.5"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 85,
+      "hf_downloads": 139,
+      "hf_trending_score": 82.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 17.417,
+    "score_breakdown": {
+      "hf_trending": 26.513,
+      "hf_downloads": 9.883,
+      "hf_likes": 13.363,
+      "has_weights": 4.0,
       "topic_match": 4.0,
-      "age_decay": -0.109
+      "age_decay": -40.342
     }
   }
 ]
