@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "a78de0ee744dd649",
+    "kind": "release",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.902539Z",
+    "dedup_keys": [
+      "url:openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title:answer fewer gets gpt hebbia right steps the with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.054,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -1.946
+    }
+  },
+  {
+    "id": "9838ded869b5053f",
+    "kind": "paper",
+    "title": "Ichnia: From General to Medical Deep Research",
+    "summary_en": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.34550",
+        "external_id": "2612.34550"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.34550",
+        "external_id": "2612.34550"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/AQ-MedAI/Ichnia",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "The Ichnia Project Team"
+    ],
+    "published_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496770Z",
+    "dedup_keys": [
+      "arxiv:2612.34550",
+      "title:deep from general ichnia medical research",
+      "github:aq-medai/ichnia"
+    ],
+    "signals": {
+      "hf_upvotes": 14,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.718,
+    "score_breakdown": {
+      "hf_upvotes": 21.664,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.946
+    }
+  },
+  {
+    "id": "1198279ffcb62e7d",
+    "kind": "paper",
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "summary_en": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.18102",
+        "external_id": "2612.18102"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.18102",
+        "external_id": "2612.18102"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/cyberplayground-bench/cyberplayground",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yiyang Chen",
+      "Longfei Chen",
+      "Junjie Li",
+      "Zihan Wang",
+      "Keyun Luo",
+      "Jiaming Wang",
+      "Long Wang",
+      "XiaoFeng Wang",
+      "Chao Zhang"
+    ],
+    "published_at": "2026-12-11T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496705Z",
+    "dedup_keys": [
+      "arxiv:2612.18102",
+      "title:agentic benchmark controllable cyberplayground discovery for level repository vulnerability",
+      "github:cyberplayground-bench/cyberplayground"
+    ],
+    "signals": {
+      "hf_upvotes": 32,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 20,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 29.115,
+    "score_breakdown": {
+      "hf_upvotes": 27.972,
+      "github_stars": 6.089,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -16.946
+    }
+  },
+  {
+    "id": "ce3ac1a0dc4065b4",
+    "kind": "paper",
+    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+    "summary_en": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.32252",
+        "external_id": "2612.32252"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.32252",
+        "external_id": "2612.32252"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/waltonfuture/Riemann-8K",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Lai Wei",
+      "Xiangyu Zou",
+      "Linghe Kong",
+      "Weiran Huang"
+    ],
+    "published_at": "2026-12-19T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496820Z",
+    "dedup_keys": [
+      "arxiv:2612.32252",
+      "title:data for formalization high hypothesis mining quality riemann riemann training verified",
+      "github:waltonfuture/riemann-8k"
+    ],
+    "signals": {
+      "hf_upvotes": 9,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 2,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 27.672,
+    "score_breakdown": {
+      "hf_upvotes": 18.421,
+      "github_stars": 2.197,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.946
+    }
+  },
+  {
+    "id": "df0cded74c667569",
+    "kind": "paper",
+    "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+    "summary_en": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.34071",
+        "external_id": "2612.34071"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.34071",
+        "external_id": "2612.34071"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/cyw-3d/CoSiT",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yongwei Chen",
+      "Zexin He",
+      "Zhi Hou",
+      "Xingang Pan"
+    ],
+    "published_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496839Z",
+    "dedup_keys": [
+      "arxiv:2612.34071",
+      "title:and construct cosit for manipulation real real robot sim simulate transfer",
+      "github:cyw-3d/cosit"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 25.621,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.946
+    }
+  },
+  {
+    "id": "4a594bf26b2e8e51",
+    "kind": "paper",
+    "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+    "summary_en": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimplementing Code Arena with sealed, restorable artifacts; and (iii) an interactive dual-axis reward agent scoring usability via live browser operation and aesthetics via a versioned nine-dimension (47-item) rubric distilled from production design reviews. MiaodaBench jointly evaluates functional usability and visual aesthetics under reproducible criteria without collapsing them into a single composite score. Across nine frontier models, four metrics crown three different leaders: Qwen3.8-Max on excellent rate (60.9%), Kimi K3 on usable rate (91.3%), and Qwen3.8-Flash on aesthetic mean and pass rate (84.90, 39.7%). Task difficulty rather than category decides rankings: both axes drop sharply at the D3 -> D4 cliff, where cross-model usability spread widens from 8.5 to 45.5 points, while 55.6% of aesthetic discrimination stems from one positive dimension measuring deliberate visual highlights over defect avoidance. We release the task suite, harness, reward agent, and evaluation artifacts.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.32326",
+        "external_id": "2612.32326"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.32326",
+        "external_id": "2612.32326"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/baidubce/Miaoda-Bench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Daxiang Dong",
+      "Haoran Wang",
+      "Chunhua Luo",
+      "Haifeng Zhang",
+      "Yuxuan Li",
+      "Hengshan Liu",
+      "Xiao Su",
+      "Wenyu Zhang",
+      "Lun Tian",
+      "Mingyang Dai",
+      "Longwei Li",
+      "Cheng Ju",
+      "Wei Tang",
+      "Guqi Peng",
+      "Guangxiang Zhu",
+      "Jianmin Wu"
+    ],
+    "published_at": "2026-12-19T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496797Z",
+    "dedup_keys": [
+      "arxiv:2612.32326",
+      "title:application benchmarking construction end end miaodabench",
+      "github:baidubce/miaoda-bench"
+    ],
+    "signals": {
+      "hf_upvotes": 9,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 25.475,
+    "score_breakdown": {
+      "hf_upvotes": 18.421,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.946
+    }
+  },
+  {
+    "id": "fc211ceb1f386b6c",
+    "kind": "paper",
+    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+    "summary_en": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refines it with feedback from independent critics, and can later edit it into harder variants. Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks. We evaluate 10 configurations from five MLLM families on a public leaderboard, where the strongest succeeds in only 55.0% of episodes overall and 30.0% on cooperation tasks. Together, Embodied Studio and RoboCha-40 provide a benchmark that can grow alongside the policies it evaluates.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.33569",
+        "external_id": "2612.33569"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.33569",
+        "external_id": "2612.33569"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/YS-IMTech/EmbodiedStudio",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Shuai Yang",
+      "Tianyu Wang",
+      "Jiuxiang Gu",
+      "Shaoteng Liu",
+      "Hanwen Jiang",
+      "Haodong Li",
+      "Xiangyan Liu",
+      "Tong Wu",
+      "Chongjian Ge"
+    ],
+    "published_at": "2026-12-20T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496900Z",
+    "dedup_keys": [
+      "arxiv:2612.33569",
+      "title:agent agents benchmarking driven embodied generation robot studio task use with",
+      "github:ys-imtech/embodiedstudio"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 19.644,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.446
+    }
+  },
+  {
+    "id": "358d22290bd6a5f1",
+    "kind": "release",
+    "title": "Hardening Neural Networks for Space",
+    "summary_en": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping ex",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "bair",
+        "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "bair"
+    ],
+    "published_at": "2026-12-21T21:30:00Z",
+    "first_seen_at": "2026-12-22T07:08:29.257302Z",
+    "dedup_keys": [
+      "url:bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "title:for hardening networks neural space"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 19.397,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -0.603
+    }
+  },
+  {
+    "id": "a96cfc5503c768c4",
+    "kind": "release",
+    "title": "Learning Continually from Inference Compute",
+    "summary_en": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served i",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "bair",
+        "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "bair"
+    ],
+    "published_at": "2026-12-21T20:54:00Z",
+    "first_seen_at": "2026-12-22T07:08:29.259043Z",
+    "dedup_keys": [
+      "url:bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "title:compute continually from inference learning"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 19.36,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "age_decay": -0.64
+    }
+  },
+  {
+    "id": "4fb66aadceab9ff1",
+    "kind": "paper",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "summary_en": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided harness evolution (RHE), which introduces behavioral rubrics as an implementation-agnostic interface between execution evidence and harness modifications. By decoupling behavioral objectives from concrete harness realizations across prompts, memory, tools, and middleware, a single rubric can guide diverse implementations of the same behavioral requirement. A hierarchical experience memory further preserves the provenance among execution evidence, behavioral rubrics, and historical realizations, enabling continual reuse across evolution iterations. We evaluate RHE on SWE-bench Verified and AppWorld across three backbone models, where it consistently outperforms existing harness-evolution and experience-based self-improvement methods. Cross-environment transfer experiments further show that behavioral rubrics discovered on SWE-bench Verified transfer effectively to AppWorld, demonstrating that behavioral rubrics enable generalizable harness evolution for self-evolving agents beyond trajectory-specific optimization.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.33053",
+        "external_id": "2612.33053"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.33053",
+        "external_id": "2612.33053"
+      }
+    ],
+    "actors": [
+      "Ruishan Fang",
+      "Xin Ye",
+      "Huaisheng Zhu",
+      "Bowen Ding",
+      "Jingang Wang",
+      "Zhengyu Chen",
+      "Tao Lin"
+    ],
+    "published_at": "2026-12-20T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496964Z",
+    "dedup_keys": [
+      "arxiv:2612.33053",
+      "title:agent behavioral evolution evolving failures for from harnesses rubrics self"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 14.343,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.446
+    }
+  },
+  {
+    "id": "469bd08a8f0b0eaa",
+    "kind": "paper",
+    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+    "summary_en": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbone's native token layout with a token count independent of video length. Fine-tuned from MiniMax-H3, our model achieves a competitive VBench score of 84.78, outperforming the encoder-free PixelUMM while matching the visual quality of its latent counterpart and improving prompt alignment. Project page: https://quandao10.github.io/pixel-perceiver/{quandao10.github.io/pixel-perceiver}",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.32684",
+        "external_id": "2612.32684"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.32684",
+        "external_id": "2612.32684"
+      }
+    ],
+    "actors": [
+      "Quan Dao",
+      "Mamshad Nayeem Rizve",
+      "Prem Seetharaman",
+      "Naji Khosravan"
+    ],
+    "published_at": "2026-12-20T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496979Z",
+    "dedup_keys": [
+      "arxiv:2612.32684",
+      "title:diffusion generators into latent perceiver pixel pixel space transformers turning video"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 14.343,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.446
+    }
+  },
+  {
+    "id": "4de3001854beafb6",
+    "kind": "paper",
+    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+    "summary_en": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the reference (Token Tax). Across 10 builder models, Future Pass@20 ranges from 50.3\\% to 74.7\\%, below the 93.3\\% reference rate, and successful edits require 1.09times to 1.95times as many tokens as the reference. Diagnostic analysis shows that contract violations account for most failures, and higher structural burden in the built codebases correlates with higher token cost. In summary, this work provides a reproducible testbed for evaluating and developing coding agents that support sustainable software evolution beyond immediate task completion. The code and data are available at https://github.com/COOLPKU/SpaghettiCodeBench",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.25624",
+        "external_id": "2612.25624"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.25624",
+        "external_id": "2612.25624"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/COOLPKU/SpaghettiCodeBench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Qiliang Liang",
+      "Jianyong Xia",
+      "Kewen Zhu",
+      "Zhihao Li",
+      "Zhong Liang",
+      "Zongchao Chen",
+      "Ran Le",
+      "Yang Song",
+      "Tao Zhang",
+      "Yunfang Wu",
+      "Yang Liu"
+    ],
+    "published_at": "2026-12-13T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496878Z",
+    "dedup_keys": [
+      "arxiv:2612.25624",
+      "title:benchmarking beyond building completion maintainability repositories repository solving spaghetti spaghetticodebench task tasks",
+      "github:coolpku/spaghetticodebench"
+    ],
+    "signals": {
+      "hf_upvotes": 5,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 13.774,
+    "score_breakdown": {
+      "hf_upvotes": 14.334,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -13.946
+    }
+  },
+  {
+    "id": "82f480b40b29de49",
+    "kind": "paper",
+    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+    "summary_en": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretraining inserts unrelated clips into videos to simulate camera look-away during event progression, improving generalization across diverse types of state evolution; fine-tuning on a customized dataset then enables smooth world changes along camera-revisit trajectories. Experiments on our benchmark and public benchmarks show that our method outperforms existing baselines.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.31529",
+        "external_id": "2612.31529"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.31529",
+        "external_id": "2612.31529"
+      }
+    ],
+    "actors": [
+      "Sihui Ji",
+      "Tianyu Wang",
+      "Shaoteng Liu",
+      "Chongjian GE",
+      "Zonglin Di",
+      "Zhe Lin",
+      "Hengshuang Zhao"
+    ],
+    "published_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496918Z",
+    "dedup_keys": [
+      "arxiv:2612.31529",
+      "title:evolution model modeling out sight state stateflow video world"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 13.644,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -6.446
+    }
+  },
+  {
+    "id": "4e1333bd1db35ab8",
+    "kind": "paper",
+    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+    "summary_en": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.26994",
+        "external_id": "2612.26994"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.26994",
+        "external_id": "2612.26994"
+      }
+    ],
+    "actors": [
+      "Zhenglin Wan",
+      "Jiayu Chen",
+      "Weijia Mao",
+      "Pengfei Zhou",
+      "Wangbo Zhao",
+      "Fangyuan Kong",
+      "Pengfei Wan",
+      "Kun Gai",
+      "Yang You"
+    ],
+    "published_at": "2026-12-16T17:18:49Z",
+    "first_seen_at": "2026-12-22T07:08:26.496936Z",
+    "dedup_keys": [
+      "arxiv:2612.26994",
+      "title:and diffusion for generation insights learning observations recipes reinforcement scaling supercharging visual"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 7.726,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "age_decay": -8.364
+    }
+  },
+  {
+    "id": "20c69df907b42408",
+    "kind": "paper",
+    "title": "Waifu2D: We Animate Illustrations For You",
+    "summary_en": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering & Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomposition methods and an agent without our harness, Waifu2D keeps fine line art, completes hidden surfaces and moves naturally under interaction.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.20310",
+        "external_id": "2612.20310"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.20310",
+        "external_id": "2612.20310"
+      }
+    ],
+    "actors": [
+      "Hanke Chen",
+      "Bo Zhu"
+    ],
+    "published_at": "2026-12-12T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496948Z",
+    "dedup_keys": [
+      "arxiv:2612.20310",
+      "title:animate for illustrations waifu2d you"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 4.644,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -15.446
+    }
+  },
+  {
+    "id": "4d23ed017d547c41",
+    "kind": "paper",
+    "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+    "summary_en": "Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical execution separately from action generation can improve control, reduce reliance on frequent upstream inference, and preserve the benefits of stronger guidance. To bridge this execution gap between black-box action generation (System 1) and low-level motor control (System 0), we introduce Sys0.5, a 319k-parameter, model-external sensorimotor executor that treats action chunks as motion guidance and adapts their execution through live proprioceptive feedback. In simulated 16-DoF LEAP Hand reorientation with a state-based PPO surrogate, Sys0.5 improves primary success by 17.6 percentage points over two baselines at 250 ms latency under a matched fixed-stride schedule issuing 45% fewer upstream requests than arrival-triggered querying. With the executor frozen, success at 1000 ms increases from 2.6% to 36.3% across four progressively stronger upstream policy checkpoints. Further experiments reveal zero-shot transfer to unseen object conditions and actuator changes, while broader multi-object training can increase survival yet reduce task success. Together, these findings motivate a path toward independently scalable yet cooperative task and sensorimotor intelligence, where physical interaction remains continuous and benefits from increasingly capable upstream models.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "robotics",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.19876",
+        "external_id": "2612.19876"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.19876",
+        "external_id": "2612.19876"
+      }
+    ],
+    "actors": [
+      "Junqi Yang",
+      "Dongping Chen"
+    ],
+    "published_at": "2026-12-12T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496993Z",
+    "dedup_keys": [
+      "arxiv:2612.19876",
+      "title:action decoupling dexterous execution for from generation manipulation physical sys0"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": -1.657,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "age_decay": -15.446
+    }
+  },
+  {
+    "id": "65b501e5148cd0e5",
+    "kind": "paper",
+    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+    "summary_en": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer evidence from different modalities, enabling targeted assessment of joint understanding across evidence combinations. Option provenance annotations distinguish segment-association errors, intra-modal hallucinations, and cross-modal hallucinations, extending error analysis beyond answer correctness to the content models confuse. We evaluate 17 open-weight and proprietary omni models and conduct evidence deletion and counterfactual text interventions to examine responses to missing evidence and misleading information. OEABench provides a systematic framework for assessing joint understanding and evidence attribution, revealing specific capability gaps obscured by aggregate audiovisual performance.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "speech",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.19105",
+        "external_id": "2612.19105"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.19105",
+        "external_id": "2612.19105"
+      }
+    ],
+    "actors": [
+      "Wenxu Jia",
+      "Zihan Zhang",
+      "Yongbo He",
+      "Yihang Zhang",
+      "Linjun Li",
+      "Wenshi Chen",
+      "Tao Jin"
+    ],
+    "published_at": "2026-11-30T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.496859Z",
+    "dedup_keys": [
+      "arxiv:2612.19105",
+      "title:and attribution cross evidence gap interference mind modal models omni the unraveling"
+    ],
+    "signals": {
+      "hf_upvotes": 5,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": -10.112,
+    "score_breakdown": {
+      "hf_upvotes": 14.334,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -33.446
+    }
+  },
+  {
+    "id": "ac85f0a374f9df3b",
+    "kind": "paper",
+    "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+    "summary_en": "A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having a large language model (LLM) write code that a weight-free deterministic engine (e.g., Manim, Remotion, Blender) renders locally. We show that for this code-rendered paradigm, AI involvement leaves no generator trace in the distributed pixels, so governance anchored on the finished artifact (post-hoc detection, pixel watermarking, service-side implicit labels) is aimed at the wrong place rather than merely underpowered. Because deterministic rendering is many-to-one, programs that render to the same output have zero total variation distance, bounding any pixel-only classifier at chance; we give a reproducible pair of structurally distinct programs (character similarity 0.094) that render to bit-identical frames and MP4 files. In a controlled three-way comparison of human After Effects work, single-pass LLM-coded rendering, and commercial diffusion video across two motion-graphics scenes, static-background shimmer is exactly zero for both human and code-rendered clips while isolating diffusion (AUROC 1.00). Across four public detectors, including our re-implementation of the training-free D3 statistic, seven of eight detector-scene comparisons score the code-rendered clip as equally or less AI-like than the human-made one, and the remaining difference is negligible beside the gap to diffusion. Auditing the IPTC digitalSourceType vocabulary used by C2PA, we show why honest declarers of code-rendered video have no valid category, and propose evidence locus (artifact-resident versus process-resident) as a classification dimension orthogonal to trained-model involvement, with explicit limits on what process records can prove.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.32296",
+        "external_id": "2612.32296"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.32296",
+        "external_id": "2612.32296"
+      }
+    ],
+    "actors": [
+      "Bo Zou",
+      "Shuwen Yang"
+    ],
+    "published_at": "2026-11-26T00:00:00Z",
+    "first_seen_at": "2026-12-22T07:08:26.497009Z",
+    "dedup_keys": [
+      "arxiv:2612.32296",
+      "title:and and artifact based code detection evidence labeling limits not pixels rendered the the the video"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": -30.446,
+    "score_breakdown": {
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -39.446
+    }
+  }
+]
