@@ -1,56 +1,5 @@
 [
   {
-    "id": "328ec1ec12a624ef",
-    "kind": "model",
-    "title": "tencent/Hy4.1-flash",
-    "summary_en": "image-text-to-text, transformers, hy_v4_flash, text-generation, hunyuan, hy4.1-flash, moe, multimodal",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "multimodal",
-      "cv"
-    ],
-    "links": [
-      {
-        "source": "hf_models",
-        "url": "https://huggingface.co/tencent/Hy4.1-flash",
-        "external_id": "tencent/Hy4.1-flash"
-      }
-    ],
-    "actors": [
-      "tencent"
-    ],
-    "published_at": "2026-12-22T12:27:47Z",
-    "first_seen_at": "2026-12-24T06:52:38.393885Z",
-    "dedup_keys": [
-      "hf:tencent/hy4.1-flash"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 94,
-      "hf_downloads": 6,
-      "hf_trending_score": 87.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": true
-    },
-    "score": 49.767,
-    "score_breakdown": {
-      "hf_trending": 26.864,
-      "hf_downloads": 3.892,
-      "hf_likes": 13.662,
-      "has_weights": 4.0,
-      "topic_match": 4.0,
-      "age_decay": -2.651
-    }
-  },
-  {
     "id": "1ee0dc4798892aba",
     "kind": "model",
     "title": "Eas00000n/RepressedMouse",
@@ -77,15 +26,15 @@
       "Eas00000n"
     ],
     "published_at": "2026-12-23T10:00:30Z",
-    "first_seen_at": "2026-12-24T06:52:38.394100Z",
+    "first_seen_at": "2026-12-24T19:17:47.757558Z",
     "dedup_keys": [
       "hf:eas00000n/repressedmouse"
     ],
     "signals": {
       "hf_upvotes": 0,
-      "hf_likes": 86,
-      "hf_downloads": 0,
-      "hf_trending_score": 71.0,
+      "hf_likes": 124,
+      "hf_downloads": 49224,
+      "hf_trending_score": 104.0,
       "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
@@ -95,13 +44,351 @@
       "has_code": false,
       "has_weights": true
     },
-    "score": 45.754,
+    "score": 69.936,
     "score_breakdown": {
-      "hf_trending": 25.66,
-      "hf_likes": 13.398,
+      "hf_trending": 27.924,
+      "hf_downloads": 21.608,
+      "hf_likes": 14.485,
       "has_weights": 4.0,
       "topic_match": 4.0,
-      "age_decay": -1.304
+      "age_decay": -2.081
+    }
+  },
+  {
+    "id": "ca319b0c86882f9f",
+    "kind": "paper",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "summary_en": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.39766",
+        "external_id": "2612.39766"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.39766",
+        "external_id": "2612.39766"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yuxuan Zhang",
+      "Yiwen Xie",
+      "Haoxiang Cao",
+      "Shaoyong Li",
+      "Hao Zhang",
+      "Dingjie Song",
+      "Junwen Miao",
+      "Tianlin Qu",
+      "Xinyang Bai",
+      "Yuxuan Wu",
+      "Jiarong Liang",
+      "Songcheng Cai",
+      "Qiulin Shang",
+      "Qiqi Lin",
+      "Rui-Jie Zhu",
+      "Cong Wei",
+      "Ruoxi Ning",
+      "Ziyang Wu",
+      "Yubo Wang",
+      "Cheng Luo",
+      "Haowen Xue",
+      "Yanfu Chen",
+      "Yulin Qiu",
+      "Liya Zhu",
+      "Zonglin Wu",
+      "Yipeng Zhu",
+      "Xinrui Qin",
+      "Xiangchao Chen",
+      "Zelin Zhao",
+      "Zining Huang",
+      "Yueyang Wang",
+      "Zehao Jin",
+      "Wenlong Deng",
+      "Jingyuan Zhang",
+      "Mingyang Gao",
+      "Jingzhe Ding",
+      "Xingwei Qu",
+      "Jiajun Shi",
+      "Keming Wu",
+      "Ziyan Jiang",
+      "Weicheng Gu",
+      "Xian Wu",
+      "Xueguang Ma",
+      "Wentao Ma",
+      "Yi Lu",
+      "Yuyu Zhang",
+      "Jimmy Lin",
+      "Haodong Duan",
+      "Rui Meng",
+      "Ge Zhang",
+      "Dongfu Jiang",
+      "Wenhu Chen",
+      "Ping Nie",
+      "Shen Yan",
+      "Kelsey R. Allen"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.857869Z",
+    "dedup_keys": [
+      "arxiv:2612.39766",
+      "title:agents browser can exploration rebuild through websitebench websites",
+      "github:tiger-ai-lab/websitebench"
+    ],
+    "signals": {
+      "hf_upvotes": 188,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1193,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 5,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 65.398,
+    "score_breakdown": {
+      "hf_upvotes": 41.934,
+      "github_stars": 14.17,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "328ec1ec12a624ef",
+    "kind": "model",
+    "title": "tencent/Hy4.1-flash",
+    "summary_en": "image-text-to-text, transformers, hy_v4_flash, text-generation, hunyuan, hy4.1-flash, moe, multimodal",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "external_id": "tencent/Hy4.1-flash"
+      }
+    ],
+    "actors": [
+      "tencent"
+    ],
+    "published_at": "2026-12-22T12:27:47Z",
+    "first_seen_at": "2026-12-24T19:17:47.757206Z",
+    "dedup_keys": [
+      "hf:tencent/hy4.1-flash"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 248,
+      "hf_downloads": 167,
+      "hf_trending_score": 237.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 64.207,
+    "score_breakdown": {
+      "hf_trending": 32.834,
+      "hf_downloads": 10.248,
+      "hf_likes": 16.552,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -3.427
+    }
+  },
+  {
+    "id": "3227c55b3f9940a6",
+    "kind": "model",
+    "title": "Sauers/daughter-eim1",
+    "summary_en": "text-generation, pytorch, character-level, poetry, interpretability, zh",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/Sauers/daughter-eim1",
+        "external_id": "Sauers/daughter-eim1"
+      }
+    ],
+    "actors": [
+      "Sauers"
+    ],
+    "published_at": "2026-12-24T03:00:39Z",
+    "first_seen_at": "2026-12-24T19:17:47.757607Z",
+    "dedup_keys": [
+      "hf:sauers/daughter-eim1"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 103,
+      "hf_downloads": 111,
+      "hf_trending_score": 100.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 54.043,
+    "score_breakdown": {
+      "hf_trending": 27.691,
+      "hf_downloads": 9.437,
+      "hf_likes": 13.933,
+      "has_weights": 4.0,
+      "age_decay": -1.018
+    }
+  },
+  {
+    "id": "9fbbf6eaa9d511b7",
+    "kind": "paper",
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "summary_en": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "robotics",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.37079",
+        "external_id": "2612.37079"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.37079",
+        "external_id": "2612.37079"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/ky-ji/OneFlow",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Kangye Ji",
+      "Yanze Zou",
+      "Hanyun Cui",
+      "Zhijian Fang",
+      "Yuzhi Huang",
+      "Jingyan Jiang",
+      "Chenglei Wu",
+      "Yuan Meng",
+      "Zhi Wang"
+    ],
+    "published_at": "2026-12-22T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.857937Z",
+    "dedup_keys": [
+      "arxiv:2612.37079",
+      "title:action flows for generation one parallelizing pass",
+      "github:ky-ji/oneflow"
+    ],
+    "signals": {
+      "hf_upvotes": 92,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 68,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 52.523,
+    "score_breakdown": {
+      "hf_upvotes": 36.261,
+      "github_stars": 8.468,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.206
+    }
+  },
+  {
+    "id": "61ca4c255768fc3d",
+    "kind": "model",
+    "title": "0ppxnhximxr/SnapRef-Moss-v4",
+    "summary_en": "text-to-image, diffusion-single-file, snapref, moss-image, comfyui, reference-image, character-consistency",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
+        "external_id": "0ppxnhximxr/SnapRef-Moss-v4"
+      },
+      {
+        "source": "hf_base_model:adapter",
+        "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base",
+        "external_id": "OpenMOSS-Team/MOSS-Image-Base"
+      }
+    ],
+    "actors": [
+      "0ppxnhximxr"
+    ],
+    "published_at": "2026-12-22T14:26:29Z",
+    "first_seen_at": "2026-12-24T19:17:47.757890Z",
+    "dedup_keys": [
+      "hf:0ppxnhximxr/snapref-moss-v4"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 61,
+      "hf_downloads": 4583,
+      "hf_trending_score": 60.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 50.603,
+    "score_breakdown": {
+      "hf_trending": 24.665,
+      "hf_downloads": 16.861,
+      "hf_likes": 12.381,
+      "age_decay": -3.304
     }
   },
   {
@@ -194,19 +481,19 @@
       "Weiqiang Wang"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395371Z",
+    "first_seen_at": "2026-12-24T19:17:47.857984Z",
     "dedup_keys": [
       "arxiv:2612.39625",
       "title:advancing agent agentic capability efficient frontier intelligence safety the venus",
       "github:inclusionai/agent-venus"
     ],
     "signals": {
-      "hf_upvotes": 36,
+      "hf_upvotes": 51,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 27,
+      "github_stars": 47,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -214,14 +501,79 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 45.621,
+    "score": 48.646,
     "score_breakdown": {
-      "hf_upvotes": 28.887,
-      "github_stars": 6.664,
+      "hf_upvotes": 31.61,
+      "github_stars": 7.742,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "f688090f7b0eeae5",
+    "kind": "paper",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "summary_en": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.37536",
+        "external_id": "2612.37536"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.37536",
+        "external_id": "2612.37536"
+      }
+    ],
+    "actors": [
+      "Heng You",
+      "Jinyi Liu",
+      "Haoran Li",
+      "Yuanliang Zhu",
+      "Hao Wei",
+      "Xiaoyong Chen",
+      "Qiyu Wu",
+      "Dong Li",
+      "Yan Zheng",
+      "Jianye Hao"
+    ],
+    "published_at": "2026-12-22T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.857910Z",
+    "dedup_keys": [
+      "arxiv:2612.37536",
+      "title:agents dedicated for learning long memory remember term what writers"
+    ],
+    "signals": {
+      "hf_upvotes": 136,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 4,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 44.154,
+    "score_breakdown": {
+      "hf_upvotes": 39.36,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -4.206
     }
   },
   {
@@ -265,14 +617,14 @@
       "Bohan Zhuang"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395533Z",
+    "first_seen_at": "2026-12-24T19:17:47.858115Z",
     "dedup_keys": [
       "arxiv:2612.38455",
       "title:adaptive aware bottleneck compression feed for forward nvs scalable zpressor",
       "github:ziplab/zpressor"
     ],
     "signals": {
-      "hf_upvotes": 15,
+      "hf_upvotes": 19,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -285,14 +637,14 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 42.713,
+    "score": 43.722,
     "score_breakdown": {
-      "hf_upvotes": 22.181,
+      "hf_upvotes": 23.966,
       "github_stars": 10.462,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
     }
   },
   {
@@ -332,14 +684,14 @@
       "Yitao Duan"
     ],
     "published_at": "2026-12-22T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395503Z",
+    "first_seen_at": "2026-12-24T19:17:47.858081Z",
     "dedup_keys": [
       "arxiv:2612.36232",
       "title:confucius4 optimization pareto policy simultaneous t3po translation via",
       "github:netease-youdao/confucius4-t3po"
     ],
     "signals": {
-      "hf_upvotes": 16,
+      "hf_upvotes": 24,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -352,14 +704,159 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 41.061,
+    "score": 43.37,
     "score_breakdown": {
-      "hf_upvotes": 22.666,
+      "hf_upvotes": 25.751,
       "github_stars": 9.825,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -3.43
+      "age_decay": -4.206
+    }
+  },
+  {
+    "id": "fe4cdf79556772cc",
+    "kind": "paper",
+    "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+    "summary_en": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets. Evaluating 21 models in controlled generalization settings, EmbodiGrade-Lab identifies new object positions and actions as the most challenging dimensions, whereas background, camera, and embodiment perturbations are handled comparatively well. EmbodiGrade-Real shows that real-world tasks remain demanding for VLM agents in terms of completion, safety and efficiency. Further, we verify the validity of human-data scaling, whose gains come from visual supervision together with data curation to enlarge the data pool from lower-quality data.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.34004",
+        "external_id": "2612.34004"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.34004",
+        "external_id": "2612.34004"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/meituan-longcat/EmbodiGrade",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Heqing Yang",
+      "Yang Yi",
+      "Zitong Bai",
+      "Xuanyu Yin",
+      "Fengjiao Chen",
+      "Zhe Tang",
+      "Qi Lv",
+      "Minzhe Niu",
+      "Ziwen Wang",
+      "Xuezhi Cao",
+      "Linjiang Huang",
+      "Si Liu"
+    ],
+    "published_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858004Z",
+    "dedup_keys": [
+      "arxiv:2612.34004",
+      "title:benchmarking embodied embodigrade from generalization lab real skills works world",
+      "github:meituan-longcat/embodigrade"
+    ],
+    "signals": {
+      "hf_upvotes": 35,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 22,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 41.233,
+    "score_breakdown": {
+      "hf_upvotes": 28.668,
+      "github_stars": 6.271,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -5.706
+    }
+  },
+  {
+    "id": "176c8114055f03b5",
+    "kind": "paper",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "summary_en": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.38306",
+        "external_id": "2612.38306"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.38306",
+        "external_id": "2612.38306"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/WURO-AI/WorldRUA",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Guangyang Wu",
+      "Zhibin Qin",
+      "Wenting Luan",
+      "Xiufeng Song",
+      "Wenzhen Li",
+      "Xinchao Wang",
+      "Yongbin Zheng",
+      "Xiaohong Liu"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858043Z",
+    "dedup_keys": [
+      "arxiv:2612.38306",
+      "title:agents built model robot shot use with world worldrua zero",
+      "github:wuro-ai/worldrua"
+    ],
+    "signals": {
+      "hf_upvotes": 30,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 6,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 40.658,
+    "score_breakdown": {
+      "hf_upvotes": 27.472,
+      "github_stars": 3.892,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.706
     }
   },
   {
@@ -406,19 +903,19 @@
       "Zheng Liu"
     ],
     "published_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395417Z",
+    "first_seen_at": "2026-12-24T19:17:47.858062Z",
     "dedup_keys": [
       "arxiv:2612.34691",
       "title:agents and autonomous discovery evaluating genetic human livegenebench mechanistic prospective translation",
       "github:shuqilu/livegenebench"
     ],
     "signals": {
-      "hf_upvotes": 27,
+      "hf_upvotes": 29,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 18,
+      "github_stars": 23,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -426,414 +923,14 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 39.617,
+    "score": 39.86,
     "score_breakdown": {
-      "hf_upvotes": 26.658,
-      "github_stars": 5.889,
+      "hf_upvotes": 27.21,
+      "github_stars": 6.356,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -4.93
-    }
-  },
-  {
-    "id": "f688090f7b0eeae5",
-    "kind": "paper",
-    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-    "summary_en": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.37536",
-        "external_id": "2612.37536"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37536",
-        "external_id": "2612.37536"
-      }
-    ],
-    "actors": [
-      "Heng You",
-      "Jinyi Liu",
-      "Haoran Li",
-      "Yuanliang Zhu",
-      "Hao Wei",
-      "Xiaoyong Chen",
-      "Qiyu Wu",
-      "Dong Li",
-      "Yan Zheng",
-      "Jianye Hao"
-    ],
-    "published_at": "2026-12-22T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395188Z",
-    "dedup_keys": [
-      "arxiv:2612.37536",
-      "title:agents dedicated for learning long memory remember term what writers"
-    ],
-    "signals": {
-      "hf_upvotes": 61,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 3,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 38.587,
-    "score_breakdown": {
-      "hf_upvotes": 33.017,
-      "is_daily_paper": 5.0,
-      "topic_match": 4.0,
-      "age_decay": -3.43
-    }
-  },
-  {
-    "id": "748e2009fae59ee3",
-    "kind": "paper",
-    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-    "summary_en": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "cv",
-      "robotics",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.37032",
-        "external_id": "2612.37032"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37032",
-        "external_id": "2612.37032"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/ant-research/Touch-AoE",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Yifan Yang",
-      "Yanlin Jin",
-      "Bowen Yang",
-      "Yunliang Wang",
-      "Zishuo Li",
-      "Zhaowen Zhou",
-      "Changtao Miao",
-      "Zhao Zhang",
-      "Qun Zhang",
-      "Yingtian Xu",
-      "Bo Zhang",
-      "Zhe Li",
-      "Kai Zhu"
-    ],
-    "published_at": "2026-12-22T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395476Z",
-    "dedup_keys": [
-      "arxiv:2612.37032",
-      "title:and aoe egocentric geometric hand joint manipulation modeling tactile touch",
-      "github:ant-research/touch-aoe"
-    ],
-    "signals": {
-      "hf_upvotes": 24,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 6,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 34.213,
-    "score_breakdown": {
-      "hf_upvotes": 25.751,
-      "github_stars": 3.892,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "age_decay": -3.43
-    }
-  },
-  {
-    "id": "9fbbf6eaa9d511b7",
-    "kind": "paper",
-    "title": "Parallelizing Flows for One-Pass Action Generation",
-    "summary_en": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "cv",
-      "robotics",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.37079",
-        "external_id": "2612.37079"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37079",
-        "external_id": "2612.37079"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/ky-ji/OneFlow",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Kangye Ji",
-      "Yanze Zou",
-      "Hanyun Cui",
-      "Zhijian Fang",
-      "Yuzhi Huang",
-      "Jingyan Jiang",
-      "Chenglei Wu",
-      "Yuan Meng",
-      "Zhi Wang"
-    ],
-    "published_at": "2026-12-22T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395556Z",
-    "dedup_keys": [
-      "arxiv:2612.37079",
-      "title:action flows for generation one parallelizing pass",
-      "github:ky-ji/oneflow"
-    ],
-    "signals": {
-      "hf_upvotes": 14,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 6,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 34.126,
-    "score_breakdown": {
-      "hf_upvotes": 21.664,
-      "github_stars": 3.892,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -3.43
-    }
-  },
-  {
-    "id": "d980fdf318987a04",
-    "kind": "release",
-    "title": "A Sonnet for Another Machine",
-    "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent"
-    ],
-    "links": [
-      {
-        "source": "openai",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "openai"
-    ],
-    "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.389937Z",
-    "dedup_keys": [
-      "url:openai.com/index/surprising-agent-behavior-in-eim1",
-      "title:another for machine sonnet"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 32.07,
-    "score_breakdown": {
-      "kind_base": 20.0,
-      "known_org": 10.0,
-      "topic_match": 4.0,
-      "age_decay": -1.93
-    }
-  },
-  {
-    "id": "f08666e7c5a3861f",
-    "kind": "paper",
-    "title": "Roll-JEPA: Compressing the World Without Losing Control",
-    "summary_en": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world.\n  Homepage: https://teee000.github.io/Roll-JEPA/{https://teee000.github.io/Roll-JEPA/} \\quad Code: https://github.com/teee000/Roll-JEPA/{https://github.com/teee000/Roll-JEPA}",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "rag",
-      "cv",
-      "robotics",
-      "eval",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.37438",
-        "external_id": "2612.37438"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37438",
-        "external_id": "2612.37438"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/teee000/Roll-JEPA",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Fan Yang",
-      "Yuting Su",
-      "Yuncheng You",
-      "Zesen Gan",
-      "Fugui Fan",
-      "Ningyuan Zhao",
-      "Xiaobo Wang",
-      "Peiguang Jing"
-    ],
-    "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395812Z",
-    "dedup_keys": [
-      "arxiv:2612.37438",
-      "title:compressing control jepa losing roll the without world",
-      "github:teee000/roll-jepa"
-    ],
-    "signals": {
-      "hf_upvotes": 2,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 604,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 31.669,
-    "score_breakdown": {
-      "hf_upvotes": 8.789,
-      "github_stars": 12.81,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.93
-    }
-  },
-  {
-    "id": "176c8114055f03b5",
-    "kind": "paper",
-    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-    "summary_en": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "agent",
-      "robotics"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.38306",
-        "external_id": "2612.38306"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.38306",
-        "external_id": "2612.38306"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/WURO-AI/WorldRUA",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Guangyang Wu",
-      "Zhibin Qin",
-      "Wenting Luan",
-      "Xiufeng Song",
-      "Wenzhen Li",
-      "Xinchao Wang",
-      "Yongbin Zheng",
-      "Xiaohong Liu"
-    ],
-    "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395606Z",
-    "dedup_keys": [
-      "arxiv:2612.38306",
-      "title:agents built model robot shot use with world worldrua zero",
-      "github:wuro-ai/worldrua"
-    ],
-    "signals": {
-      "hf_upvotes": 11,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 1,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 31.335,
-    "score_breakdown": {
-      "hf_upvotes": 19.879,
-      "github_stars": 1.386,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -5.706
     }
   },
   {
@@ -881,19 +978,19 @@
       "Lin Chen"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395580Z",
+    "first_seen_at": "2026-12-24T19:17:47.858098Z",
     "dedup_keys": [
       "arxiv:2612.39200",
       "title:agents benchmarking realistic see2work visual working workspaces",
       "github:costaliya/see2work"
     ],
     "signals": {
-      "hf_upvotes": 11,
+      "hf_upvotes": 22,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 0,
+      "github_stars": 7,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -901,13 +998,88 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 29.949,
+    "score": 38.537,
     "score_breakdown": {
-      "hf_upvotes": 19.879,
+      "hf_upvotes": 25.084,
+      "github_stars": 4.159,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "748e2009fae59ee3",
+    "kind": "paper",
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "summary_en": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.37032",
+        "external_id": "2612.37032"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.37032",
+        "external_id": "2612.37032"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/ant-research/Touch-AoE",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yifan Yang",
+      "Yanlin Jin",
+      "Bowen Yang",
+      "Yunliang Wang",
+      "Zishuo Li",
+      "Zhaowen Zhou",
+      "Changtao Miao",
+      "Zhao Zhang",
+      "Qun Zhang",
+      "Yingtian Xu",
+      "Bo Zhang",
+      "Zhe Li",
+      "Kai Zhu"
+    ],
+    "published_at": "2026-12-22T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858025Z",
+    "dedup_keys": [
+      "arxiv:2612.37032",
+      "title:and aoe egocentric geometric hand joint manipulation modeling tactile touch",
+      "github:ant-research/touch-aoe"
+    ],
+    "signals": {
+      "hf_upvotes": 32,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 36.736,
+    "score_breakdown": {
+      "hf_upvotes": 27.972,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -4.206
     }
   },
   {
@@ -956,19 +1128,19 @@
       "Qiuqiang Kong"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395703Z",
+    "first_seen_at": "2026-12-24T19:17:47.858150Z",
     "dedup_keys": [
       "arxiv:2612.38500",
       "title:for imagining interaction modal omni only streaming text training",
       "github:harlandzzc/imagining"
     ],
     "signals": {
-      "hf_upvotes": 8,
+      "hf_upvotes": 14,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 2,
+      "github_stars": 16,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -976,14 +1148,152 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 29.845,
+    "score": 36.624,
     "score_breakdown": {
-      "hf_upvotes": 17.578,
-      "github_stars": 2.197,
+      "hf_upvotes": 21.664,
+      "github_stars": 5.666,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "f08666e7c5a3861f",
+    "kind": "paper",
+    "title": "Roll-JEPA: Compressing the World Without Losing Control",
+    "summary_en": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world.\n  Homepage: https://teee000.github.io/Roll-JEPA/{https://teee000.github.io/Roll-JEPA/} \\quad Code: https://github.com/teee000/Roll-JEPA/{https://github.com/teee000/Roll-JEPA}",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "robotics",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.37438",
+        "external_id": "2612.37438"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.37438",
+        "external_id": "2612.37438"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/teee000/Roll-JEPA",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Fan Yang",
+      "Yuting Su",
+      "Yuncheng You",
+      "Zesen Gan",
+      "Fugui Fan",
+      "Ningyuan Zhao",
+      "Xiaobo Wang",
+      "Peiguang Jing"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858304Z",
+    "dedup_keys": [
+      "arxiv:2612.37438",
+      "title:compressing control jepa losing roll the without world",
+      "github:teee000/roll-jepa"
+    ],
+    "signals": {
+      "hf_upvotes": 5,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 627,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 36.513,
+    "score_breakdown": {
+      "hf_upvotes": 14.334,
+      "github_stars": 12.885,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "d83c072cae494417",
+    "kind": "paper",
+    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+    "summary_en": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.38888",
+        "external_id": "2612.38888"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.38888",
+        "external_id": "2612.38888"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Thomas De Min",
+      "Dawid J. Kopiczko",
+      "Stéphane Lathuilière",
+      "Elisa Ricci",
+      "Massimiliano Mancini",
+      "Yuki M. Asano"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858132Z",
+    "dedup_keys": [
+      "arxiv:2612.38888",
+      "title:did during factual forget llm llm measuring post really recall training your",
+      "github:tdemin16/measuring-factual-knowledge-forgetting"
+    ],
+    "signals": {
+      "hf_upvotes": 15,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 32.861,
+    "score_breakdown": {
+      "hf_upvotes": 22.181,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.706
     }
   },
   {
@@ -1026,19 +1336,19 @@
       "Zeyu Zhang"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395630Z",
+    "first_seen_at": "2026-12-24T19:17:47.858167Z",
     "dedup_keys": [
       "arxiv:2612.38446",
       "title:agents decision efficient embodied jevbot models robot use",
       "github:aigeeksgroup/jevbot"
     ],
     "signals": {
-      "hf_upvotes": 9,
+      "hf_upvotes": 13,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 0,
+      "github_stars": 2,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -1046,13 +1356,147 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 28.491,
+    "score": 32.603,
     "score_breakdown": {
-      "hf_upvotes": 18.421,
+      "hf_upvotes": 21.112,
+      "github_stars": 2.197,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "c31a4d1805627421",
+    "kind": "paper",
+    "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+    "summary_en": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from 3D points and camera rays to language and noisy tokens for generation. The same weights build the memory offline over all views or online as views arrive. Memor keeps improving with model and data scale: at 6B parameters it is the most accurate feed-forward reconstruction model offline and online and, without bundle adjustment, matches or outperforms SfM on up to 2,048 views. We freeze the backbone and train only the task decoders, using a small fraction of the pretraining GPU-hours. They rival or outperform specialized methods in 4D tracking, 3D language grounding, robot navigation, and static plus dynamic novel view synthesis. All four tasks improve as the backbone sees more images during pretraining. We will release the model, benchmarks, and training recipe.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.38632",
+        "external_id": "2612.38632"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.38632",
+        "external_id": "2612.38632"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/facebookresearch/memor",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Nikhil Keetha",
+      "Yuchen Zhang",
+      "Johannes Schönberger",
+      "Duncan Zauss",
+      "Manuel Lopez-Antequera",
+      "Mehar Khurana",
+      "Darshil Jariwala",
+      "Minsik Jeon",
+      "Saksham Sharma",
+      "Jay Karhade",
+      "Omar Alama",
+      "Lorenzo Bertoni",
+      "Linfei Pan",
+      "Kevin Sheridan",
+      "Khiem Vuong",
+      "Jensen Zhou",
+      "Christian Richardt",
+      "Peter Hedman",
+      "Samuel Rota Bulò",
+      "Shubham Tulsiani",
+      "Sebastian Scherer",
+      "Wenshan Wang",
+      "Deva Ramanan",
+      "Peter Kontschieder"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858206Z",
+    "dedup_keys": [
+      "arxiv:2612.38632",
+      "title:decoding flexible for intelligence memor memory scaling spatial",
+      "github:facebookresearch/memor"
+    ],
+    "signals": {
+      "hf_upvotes": 8,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 75,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.533,
+    "score_breakdown": {
+      "hf_upvotes": 17.578,
+      "github_stars": 8.661,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "d980fdf318987a04",
+    "kind": "release",
+    "title": "A Sonnet for Another Machine",
+    "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "openai",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "openai"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:48.331696Z",
+    "dedup_keys": [
+      "url:openai.com/index/surprising-agent-behavior-in-eim1",
+      "title:another for machine sonnet"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 31.294,
+    "score_breakdown": {
+      "kind_base": 20.0,
+      "known_org": 10.0,
+      "topic_match": 4.0,
+      "age_decay": -2.706
     }
   },
   {
@@ -1092,7 +1536,7 @@
       "Haiyan Yin"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395677Z",
+    "first_seen_at": "2026-12-24T19:17:47.858222Z",
     "dedup_keys": [
       "arxiv:2612.38570",
       "title:agents experience instead memory program rereading run should their",
@@ -1100,69 +1544,6 @@
     ],
     "signals": {
       "hf_upvotes": 8,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 27.648,
-    "score_breakdown": {
-      "hf_upvotes": 17.578,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.93
-    }
-  },
-  {
-    "id": "873914385ee98938",
-    "kind": "paper",
-    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
-    "summary_en": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg imposes an isotropic prior with no privileged coordinate axes, 4-mode Masked Rectified Flow infers missing states and actions jointly, and Mutual Phase-Coupled Attention lets intervening actions modulate attention between states. The same model plans by completing the trajectory between current and goal images and checks each plan by predicting its outcome. Without knowing the remaining horizon, SunyaWM reaches 90.8% mean success across seven settings in six environments, beating the strongest baseline (85.1%) using a far more compact, lower-rank latent space.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "cv"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.38982",
-        "external_id": "2612.38982"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.38982",
-        "external_id": "2612.38982"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/Thrillcrazyer/SunyaWM",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Taekhyun Park",
-      "Minseop Kim",
-      "Sunghyun Sim",
-      "Hyerim Bae"
-    ],
-    "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395652Z",
-    "dedup_keys": [
-      "arxiv:2612.38982",
-      "title:action arising dissolving flow forms into platonic state sunyawm",
-      "github:thrillcrazyer/sunyawm"
-    ],
-    "signals": {
-      "hf_upvotes": 9,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1175,13 +1556,86 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 25.877,
+    "score": 28.258,
     "score_breakdown": {
-      "hf_upvotes": 18.421,
+      "hf_upvotes": 17.578,
       "github_stars": 1.386,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
-      "age_decay": -1.93
+      "topic_match": 4.0,
+      "age_decay": -2.706
+    }
+  },
+  {
+    "id": "066b927fbca2ce0f",
+    "kind": "paper",
+    "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+    "summary_en": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-horizon planning, geometric computation, and physics simulation with no video-editing training. We build a two-loop editing workflow driven by general coding agents. A reconstruction agent first lifts a source video into a reusable 3D scene program. In the inner loop, an editing agent rapidly tests and refines the 3D scene code and edits the first frame as needed, without costly video generation. In the outer loop, the agent evaluates the generated video against the editing instruction and uses visual feedback to guide further revisions in the inner loop. Ours ranks first among general-purpose video editors on all four public benchmarks, which test instruction following, compositional editing, reasoning, and physical consistency.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.39604",
+        "external_id": "2612.39604"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.39604",
+        "external_id": "2612.39604"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/nagara214/video-editing-as-coding",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zhengxuan Wei",
+      "Hanzhuo Huang",
+      "Xinghui Li",
+      "Xu Guo",
+      "Xunzhi Xiang",
+      "Zixuan Duan",
+      "Yucheng Wang",
+      "Qi Fan"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858256Z",
+    "dedup_keys": [
+      "arxiv:2612.39604",
+      "title:coding editing editing problem programs scene via video videos",
+      "github:nagara214/video-editing-as-coding"
+    ],
+    "signals": {
+      "hf_upvotes": 7,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 2,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 28.127,
+    "score_breakdown": {
+      "hf_upvotes": 16.636,
+      "github_stars": 2.197,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -2.706
     }
   },
   {
@@ -1224,14 +1678,14 @@
       "Yu Meng"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395727Z",
+    "first_seen_at": "2026-12-24T19:17:47.858240Z",
     "dedup_keys": [
       "arxiv:2612.38896",
       "title:agent bottleneck environment free from learning trajectories upsampling with",
       "github:tim-siu/cdup"
     ],
     "signals": {
-      "hf_upvotes": 6,
+      "hf_upvotes": 8,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1244,13 +1698,13 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 25.637,
+    "score": 26.872,
     "score_breakdown": {
-      "hf_upvotes": 15.567,
+      "hf_upvotes": 17.578,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
     }
   },
   {
@@ -1288,14 +1742,14 @@
       "Hossein Valavi"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395764Z",
+    "first_seen_at": "2026-12-24T19:17:47.858335Z",
     "dedup_keys": [
       "arxiv:2612.38228",
       "title:and delta gated higher learning rank",
       "github:nanogptpro/nanogptpro"
     ],
     "signals": {
-      "hf_upvotes": 3,
+      "hf_upvotes": 4,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1308,215 +1762,14 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 25.554,
+    "score": 26.564,
     "score_breakdown": {
-      "hf_upvotes": 11.09,
+      "hf_upvotes": 12.876,
       "github_stars": 4.394,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
-    }
-  },
-  {
-    "id": "79eb96fe5d522088",
-    "kind": "paper",
-    "title": "ALBUM: Asset Localization By Unified Matching",
-    "summary_en": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7\\% class-averaged and 48.4\\% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: https://gaohchen.github.io/ALBUM",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "rag",
-      "cv",
-      "eval",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.39740",
-        "external_id": "2612.39740"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.39740",
-        "external_id": "2612.39740"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/Inception3D/ALBUM",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Huachen Gao",
-      "Xin Zhang",
-      "Youjia Zhang",
-      "Sibo Wu",
-      "Wending Zhou",
-      "Binbin Liu",
-      "Anpei Chen"
-    ],
-    "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395837Z",
-    "dedup_keys": [
-      "arxiv:2612.39740",
-      "title:album asset localization matching unified",
-      "github:inception3d/album"
-    ],
-    "signals": {
-      "hf_upvotes": 2,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 6,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 22.751,
-    "score_breakdown": {
-      "hf_upvotes": 8.789,
-      "github_stars": 3.892,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.93
-    }
-  },
-  {
-    "id": "b724236acab274e3",
-    "kind": "paper",
-    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-    "summary_en": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean tinyVM pool and hot-swaps each agent's SandFS (the agent's rootfs) through virtio-fs. Warm gateway P95 is 0.88-0.96 ms, cold P95 is 1.99-2.19 ms, and asynchronous swap-out is approximately 3.1 ms; one tinyVM reaches up to 183 reuses/s under ideal pacing and 50-100 agent reuses/s under realistic traffic. In the bare-metal Claude Code run, Sandswap-layer overhead is 8.2 ms across six sandbox calls, a mean of 1.37 ms per call and less than 0.1% of the agent loop. This report details the mechanism, the four-layer isolation stack, and the design choices that make the swap path ultra-low-latency.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.29884",
-        "external_id": "2612.29884"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.29884",
-        "external_id": "2612.29884"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/ChaoyiHuang/sandswap",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Chaoyi Huang",
-      "Gangyi Luo"
-    ],
-    "published_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395883Z",
-    "dedup_keys": [
-      "arxiv:2612.29884",
-      "title:agent compute decoupled disk for millisecond pooling sandboxes sandswap tinyvm",
-      "github:chaoyihuang/sandswap"
-    ],
-    "signals": {
-      "hf_upvotes": 2,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 26,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 3,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 22.451,
-    "score_breakdown": {
-      "hf_upvotes": 8.789,
-      "github_stars": 6.592,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -4.93
-    }
-  },
-  {
-    "id": "ed9a0c13d81e74d6",
-    "kind": "paper",
-    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
-    "summary_en": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent features of a frozen multi-view backbone, amortizing per-view representation computation so that per-pair decoding reduces to lightweight coarse feature matching and local convolutional refinement. Second, we resolve the efficiency bottleneck of dense bundle adjustment by exploiting a regular view graph over regular 2D pixel grids rather than irregular point tracks. By anchoring tracks to source rays, dense warps enter the optimization directly without keypoint quantization or track merging, and millions of depth variables are marginalized in parallel within milliseconds. DMap achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@1^circ to 88.6% on ETH3D. Code will be available at https://github.com/cvg/dmap.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "eval",
-      "infra"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.35478",
-        "external_id": "2612.35478"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.35478",
-        "external_id": "2612.35478"
-      },
-      {
-        "source": "github",
-        "url": "https://github.com/cvg/dmap",
-        "external_id": null
-      }
-    ],
-    "actors": [
-      "Xudong Jiang",
-      "Philipp Lindenberger",
-      "Paul-Edouard Sarlin",
-      "Silvano Galliani",
-      "Christoph Vogel",
-      "Sunghwan Hong",
-      "Marc Pollefeys"
-    ],
-    "published_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395861Z",
-    "dedup_keys": [
-      "arxiv:2612.35478",
-      "title:accurate adjustment and bundle dense dmap efficient for matching reconstruction",
-      "github:cvg/dmap"
-    ],
-    "signals": {
-      "hf_upvotes": 2,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 71,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": true,
-      "has_weights": false
-    },
-    "score": 20.412,
-    "score_breakdown": {
-      "hf_upvotes": 8.789,
-      "github_stars": 8.553,
-      "is_daily_paper": 5.0,
-      "has_code": 3.0,
-      "age_decay": -4.93
+      "age_decay": -2.706
     }
   },
   {
@@ -1564,19 +1817,19 @@
       "Lei Zhu"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395788Z",
+    "first_seen_at": "2026-12-24T19:17:47.858287Z",
     "dedup_keys": [
       "arxiv:2612.39464",
       "title:exploring for generalizable image laws medical scaling segmentation segscale",
       "github:script-yang/segscale"
     ],
     "signals": {
-      "hf_upvotes": 2,
+      "hf_upvotes": 5,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 0,
+      "github_stars": 3,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -1584,57 +1837,58 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 18.859,
+    "score": 26.401,
     "score_breakdown": {
-      "hf_upvotes": 8.789,
+      "hf_upvotes": 14.334,
+      "github_stars": 2.773,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
       "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
     }
   },
   {
-    "id": "7c2369f695f37253",
+    "id": "873914385ee98938",
     "kind": "paper",
-    "title": "The Geometry of Action-Induced Change in World Models",
-    "summary_en": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM (L^2WM), which preserves the full latent state through a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This separation lets candidate actions be encoded in parallel without discarding recurrent state updates. Across four benchmarks, L^2WM reaches 93.3% average planning success across three seeds, improving on LeWM by 10.0 percentage points while cutting mean planning latency by a factor of 9.66. Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking. The local geometry of action-induced change thus offers a practical principle for designing fast, accurate WMs.",
+    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+    "summary_en": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg imposes an isotropic prior with no privileged coordinate axes, 4-mode Masked Rectified Flow infers missing states and actions jointly, and Mutual Phase-Coupled Attention lets intervening actions modulate attention between states. The same model plans by completing the trajectory between current and goal images and checks each plan by predicting its outcome. Without knowing the remaining horizon, SunyaWM reaches 90.8% mean success across seven settings in six environments, beating the strongest baseline (85.1%) using a far more compact, lower-rank latent space.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "agent",
-      "rag",
-      "eval"
+      "cv"
     ],
     "links": [
       {
         "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.39633",
-        "external_id": "2612.39633"
+        "url": "https://huggingface.co/papers/2612.38982",
+        "external_id": "2612.38982"
       },
       {
         "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.39633",
-        "external_id": "2612.39633"
+        "url": "https://arxiv.org/abs/2612.38982",
+        "external_id": "2612.38982"
       },
       {
         "source": "github",
-        "url": "https://github.com/yupuyao/l2wm",
+        "url": "https://github.com/Thrillcrazyer/SunyaWM",
         "external_id": null
       }
     ],
     "actors": [
-      "Yupu Yao",
-      "Lu Cheng"
+      "Taekhyun Park",
+      "Minseop Kim",
+      "Sunghyun Sim",
+      "Hyerim Bae"
     ],
     "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395925Z",
+    "first_seen_at": "2026-12-24T19:17:47.858184Z",
     "dedup_keys": [
-      "arxiv:2612.39633",
-      "title:action change geometry induced models the world",
-      "github:yupuyao/l2wm"
+      "arxiv:2612.38982",
+      "title:action arising dissolving flow forms into platonic state sunyawm",
+      "github:thrillcrazyer/sunyawm"
     ],
     "signals": {
-      "hf_upvotes": 1,
+      "hf_upvotes": 9,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
@@ -1647,125 +1901,179 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 17.001,
+    "score": 25.101,
     "score_breakdown": {
-      "hf_upvotes": 5.545,
+      "hf_upvotes": 18.421,
       "github_stars": 1.386,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
-      "topic_match": 4.0,
-      "age_decay": -1.93
+      "age_decay": -2.706
     }
   },
   {
-    "id": "61f81d3b50cc9cef",
-    "kind": "paper",
-    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
-    "summary_en": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
+    "id": "3a44a62a2b1b7ed5",
+    "kind": "model",
+    "title": "zai-org/GLM-5.4-BF16",
+    "summary_en": "text-generation, transformers, glm_loop, conversational, en, zh, endpoints_compatible",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "agent"
+      "llm"
     ],
     "links": [
       {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.32469",
-        "external_id": "2612.32469"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.32469",
-        "external_id": "2612.32469"
+        "source": "hf_models",
+        "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+        "external_id": "zai-org/GLM-5.4-BF16"
       }
     ],
     "actors": [
-      "Stephanie Milani",
-      "Zhicheng Zhang",
-      "Nicholay Topin",
-      "Lirong Xia",
-      "Fei Fang"
+      "zai-org"
     ],
-    "published_at": "2026-12-19T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395904Z",
+    "published_at": "2026-12-01T12:45:26Z",
+    "first_seen_at": "2026-12-24T19:17:47.757904Z",
     "dedup_keys": [
-      "arxiv:2612.32469",
-      "title:agent aligning centered human interpretable learning policies preferences reinforcement with"
+      "hf:zai-org/glm-5.4-bf16"
     ],
     "signals": {
-      "hf_upvotes": 2,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
+      "hf_upvotes": 0,
+      "hf_likes": 59,
+      "hf_downloads": 1887,
+      "hf_trending_score": 57.0,
+      "is_daily_paper": false,
       "github_stars": 0,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
-      "num_comments": 1,
+      "num_comments": 0,
       "has_code": false,
-      "has_weights": false
+      "has_weights": true
     },
-    "score": 9.859,
+    "score": 24.824,
     "score_breakdown": {
-      "hf_upvotes": 8.789,
-      "is_daily_paper": 5.0,
+      "hf_trending": 24.363,
+      "hf_downloads": 15.087,
+      "hf_likes": 12.283,
+      "has_weights": 4.0,
       "topic_match": 4.0,
-      "age_decay": -7.93
+      "age_decay": -34.909
     }
   },
   {
-    "id": "43b496a53b3306e6",
+    "id": "b724236acab274e3",
     "kind": "paper",
-    "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
-    "summary_en": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augmentation framework that turns one static image-mask pair into a short mask-consistent episode with controlled inter-frame displacement and motion-coupled degradation. Because the dominant displacement is known from the generator, the model can be trained with an explicit mask-propagation objective rather than relying on noisy estimated flow or real video annotation. The learned model remains an ordinary single-frame segmenter at test time, adding no parameters, temporal memory, optical-flow module, or multi-frame inference cost. Trained only on Kvasir-SEG and evaluated zero-shot on external polyp benchmarks, MEPVA improves degraded-set Dice from 0.652 with AugMix to 0.725 under three-seed SegFormer-B0 experiments, with consistent gains across multiple backbones. Under data scarcity, MEPVA remains effective with only 12.5% of the training images, supporting the view that pseudo-video episodes amortize scarce static annotations into richer motion-structured supervision. Ablations show that episode generation is the main source of robustness, while correct displacement cues provide targeted benefit on video-derived evaluation and expose a trade-off between context invariance and temporal consistency in augmentation design. Code is available at https://github.com/ReaganWu/MEPVA",
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "summary_en": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean tinyVM pool and hot-swaps each agent's SandFS (the agent's rootfs) through virtio-fs. Warm gateway P95 is 0.88-0.96 ms, cold P95 is 1.99-2.19 ms, and asynchronous swap-out is approximately 3.1 ms; one tinyVM reaches up to 183 reuses/s under ideal pacing and 50-100 agent reuses/s under realistic traffic. In the bare-metal Claude Code run, Sandswap-layer overhead is 8.2 ms across six sandbox calls, a mean of 1.37 ms per call and less than 0.1% of the agent loop. This report details the mechanism, the four-layer isolation stack, and the design choices that make the swap path ultra-low-latency.",
     "summary_vi": null,
     "why_it_matters": null,
     "topics": [
-      "cv",
-      "eval",
+      "llm",
+      "agent",
       "infra"
     ],
     "links": [
       {
         "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.39286",
-        "external_id": "2612.39286"
+        "url": "https://huggingface.co/papers/2612.29884",
+        "external_id": "2612.29884"
       },
       {
         "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.39286",
-        "external_id": "2612.39286"
+        "url": "https://arxiv.org/abs/2612.29884",
+        "external_id": "2612.29884"
       },
       {
         "source": "github",
-        "url": "https://github.com/ReaganWu/MEPVA",
+        "url": "https://github.com/ChaoyiHuang/sandswap",
         "external_id": null
       }
     ],
     "actors": [
-      "Zhuoyu Wu",
-      "Wenhui Ou",
-      "Qinchen Wu",
-      "Mingze Sun",
-      "Pei-Sze Tan",
-      "Wenqi Fang",
-      "Raphaël C. -W. Phan"
+      "Chaoyi Huang",
+      "Gangyi Luo"
     ],
-    "published_at": "2026-12-23T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395950Z",
+    "published_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858351Z",
     "dedup_keys": [
-      "arxiv:2612.39286",
-      "title:augmentation dataset equivariant from generalization motion polyp pseudo single static style video video",
-      "github:reaganwu/mepva"
+      "arxiv:2612.29884",
+      "title:agent compute decoupled disk for millisecond pooling sandboxes sandswap tinyvm",
+      "github:chaoyihuang/sandswap"
     ],
     "signals": {
-      "hf_upvotes": 0,
+      "hf_upvotes": 3,
       "hf_likes": 0,
       "hf_downloads": 0,
       "hf_trending_score": 0.0,
       "is_daily_paper": true,
-      "github_stars": 0,
+      "github_stars": 26,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 3,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 23.976,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "github_stars": 6.592,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -5.706
+    }
+  },
+  {
+    "id": "aad43689c2693d88",
+    "kind": "paper",
+    "title": "Polyphase Looped Language Models",
+    "summary_en": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the loop of its own. A polyphase looped language model instead parameterizes a neighborhood of the state that its loop has reached with a sinusoidal embedding of a phase, and computes K states in this neighborhood side by side in one forward pass. It predicts with the average of their next-token distributions and is trained on the negative log-likelihood of this average. From 140M to 1.3B parameters, polyphase models reach a lower validation loss and a higher LAMBADA accuracy and CORE than the looped language model Parcae with the same parameters and training tokens, and their training remains stable without any of the techniques that prior looped language models rely on. A model that decodes one state under the same training is comparable to Parcae. Polyphase models also reach the final loss of Parcae with fewer training tokens and generate tokens faster. Directly after pretraining, they score higher than Parcae on ARC, HellaSwag, PIQA and BBH at every size. After the same post-training on math problems, they solve more problems of GSM8K and MATH-500 at 370M parameters and above.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.39608",
+        "external_id": "2612.39608"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.39608",
+        "external_id": "2612.39608"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zekun Wang",
+      "Shijie Geng",
+      "Huiyuan Chen",
+      "Chuanneng Sun",
+      "Zekai Wang",
+      "Yingqiang Ge"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-24T19:17:47.858319Z",
+    "dedup_keys": [
+      "arxiv:2612.39608",
+      "title:language looped models polyphase",
+      "github:ndrsn0208/polyphase-looped-language-models"
+    ],
+    "signals": {
+      "hf_upvotes": 4,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
       "github_stars_delta": 0,
       "hn_points": 0,
       "reddit_score": 0,
@@ -1773,224 +2081,14 @@
       "has_code": true,
       "has_weights": false
     },
-    "score": 6.07,
+    "score": 23.556,
     "score_breakdown": {
+      "hf_upvotes": 12.876,
+      "github_stars": 1.386,
       "is_daily_paper": 5.0,
       "has_code": 3.0,
-      "age_decay": -1.93
-    }
-  },
-  {
-    "id": "6f368f06a357a6e5",
-    "kind": "paper",
-    "title": "Understanding Active Perception in MLLM-Based Robot Policies",
-    "summary_en": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "rag",
-      "multimodal",
-      "robotics"
-    ],
-    "links": [
-      {
-        "source": "hf_papers",
-        "url": "https://huggingface.co/papers/2612.20083",
-        "external_id": "2612.20083"
-      },
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.20083",
-        "external_id": "2612.20083"
-      }
-    ],
-    "actors": [
-      "Sohyun An",
-      "Tong Xie",
-      "Cho-Jui Hsieh"
-    ],
-    "published_at": "2026-12-12T00:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.395744Z",
-    "dedup_keys": [
-      "arxiv:2612.20083",
-      "title:active based mllm perception policies robot understanding"
-    ],
-    "signals": {
-      "hf_upvotes": 5,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": true,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 1,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 4.904,
-    "score_breakdown": {
-      "hf_upvotes": 14.334,
-      "is_daily_paper": 5.0,
       "topic_match": 4.0,
-      "age_decay": -18.43
-    }
-  },
-  {
-    "id": "9c4b0df76b5e645d",
-    "kind": "paper",
-    "title": "Decision Assistants",
-    "summary_en": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of actions, which makes the predictions long-form, and not formally verifiable. We solve this challenge by measuring reader outcomes: a reader model uses the long-form prediction to answer relevant verifiable forecasting questions. This grounds the evaluation in real-world outcomes, creating a scalable supervision signal. Using Reader Outcome Rewards (ROR), we post-train models up to 594B parameters, leading to large improvements in their ability to predict consequences, beating Claude Opus 5.5 and Gemini 4 Neon at $\\sim50\\times$ lower cost. The trained model's outputs better anticipate important consequences, and faithfully express verbalized uncertainty, becoming both, more informative for readers, and shorter. We hope our work helps build language models that improve human decision making.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "agent",
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37771",
-        "external_id": "2612.37771"
-      }
-    ],
-    "actors": [
-      "Shashwat Goel",
-      "Shashwat Chandra",
-      "Advay Pal",
-      "Albert Catalan-Tatjer",
-      "Nikhil Chandak",
-      "Jonas Geiping"
-    ],
-    "published_at": "2026-12-24T05:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.056802Z",
-    "dedup_keys": [
-      "arxiv:2612.37771",
-      "title:assistants decision"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 3.883,
-    "score_breakdown": {
-      "topic_match": 4.0,
-      "age_decay": -0.117
-    }
-  },
-  {
-    "id": "9e3565b7a98a1deb",
-    "kind": "paper",
-    "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
-    "summary_en": "Multilingual text generation requires both task fulfillment and compliance with the requested response language. We evaluate language instruction adherence and linguistic quality in five open-weight large language models across six Indic languages, four domains, and six prompting configurations. The configurations vary the language of the task prompt and the placement and language of the response-language instruction. The Language Instruction Adherence Score (LIAS) summarizes binary judgments that jointly require target-language consistency, appropriate script, grammatical validity, fluency, readability, and suitable vocabulary. Task accuracy is excluded from this evaluation. The evaluation reveals substantial variation across models and prompting conditions. Gemma models obtain higher language instruction adherence than the evaluated Llama models, while Llama shows a larger improvement between an English prompt with an inline language request and a fully target-language configuration. Across the evaluated model releases, larger parameter counts do not consistently correspond to higher LIAS. Code-mixing, script inconsistency, English-influenced grammar, and lexical instability persist across prompting configurations. These findings support evaluating language constraints explicitly and distinguish prompt-sensitive linguistic compliance from general multilingual task performance.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37846",
-        "external_id": "2612.37846"
-      }
-    ],
-    "actors": [
-      "Manasi Waghe",
-      "Mohammad Aamir Rayyan",
-      "Danish Chandargi",
-      "Raviraj Joshi"
-    ],
-    "published_at": "2026-12-24T05:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.056903Z",
-    "dedup_keys": [
-      "arxiv:2612.37846",
-      "title:adherence evaluating for indic instruction language languages llms open weight"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 3.883,
-    "score_breakdown": {
-      "topic_match": 4.0,
-      "age_decay": -0.117
-    }
-  },
-  {
-    "id": "55e37d411ec5611f",
-    "kind": "paper",
-    "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
-    "summary_en": "Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-based selection. Applied to a European Portuguese (pt-PT) scientific corpus, the pipeline produced 17,921 instances spanning various scientific fields. We use the resulting dataset to fine-tune AMALIA, a 9B-parameter pt-PT language model, and evaluate it on a held-out set of 300 questions. Compared with the base model, the fine-tuned version substantially improves format correctness from 0.220 to 0.997, evidence support from 0.028 to 0.767, and limit recognition from 0.347 to 0.473. However, reasoning under partial evidence remains challenging, as the model produces the expected bounded answer for only 32.6% of partially groundable questions. These findings demonstrate that synthetic, document-grounded supervision can substantially improve structured and evidence-linked scientific QA in a relatively compact model, while also highlighting the need for better handling of incomplete evidence.",
-    "summary_vi": null,
-    "why_it_matters": null,
-    "topics": [
-      "llm",
-      "cv",
-      "eval"
-    ],
-    "links": [
-      {
-        "source": "arxiv",
-        "url": "https://arxiv.org/abs/2612.37856",
-        "external_id": "2612.37856"
-      }
-    ],
-    "actors": [
-      "Jos\\'e Matos",
-      "Catarina Silva",
-      "Hugo Gon\\c{c}alo Oliveira"
-    ],
-    "published_at": "2026-12-24T05:00:00Z",
-    "first_seen_at": "2026-12-24T06:52:38.056966Z",
-    "dedup_keys": [
-      "arxiv:2612.37856",
-      "title:answering data evidence for generating grounded question scientific"
-    ],
-    "signals": {
-      "hf_upvotes": 0,
-      "hf_likes": 0,
-      "hf_downloads": 0,
-      "hf_trending_score": 0.0,
-      "is_daily_paper": false,
-      "github_stars": 0,
-      "github_stars_delta": 0,
-      "hn_points": 0,
-      "reddit_score": 0,
-      "num_comments": 0,
-      "has_code": false,
-      "has_weights": false
-    },
-    "score": 3.883,
-    "score_breakdown": {
-      "topic_match": 4.0,
-      "age_decay": -0.117
+      "age_decay": -2.706
     }
   }
 ]
