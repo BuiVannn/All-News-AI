@@ -1,0 +1,715 @@
+[
+  {
+    "id": "ea067a3bddd0b169",
+    "kind": "model",
+    "title": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+    "summary_en": "text-generation, gguf, llama.cpp, unsloth, finetune, muse-glimmer, abliterated, decensored",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+        "external_id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF"
+      },
+      {
+        "source": "hf_base_model:finetune",
+        "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "external_id": "unsloth/Muse-Glimmer-1.5-30B-GGUF"
+      }
+    ],
+    "actors": [
+      "Kujirachan"
+    ],
+    "published_at": "2026-12-27T11:49:10Z",
+    "first_seen_at": "2026-12-29T07:47:15.698538Z",
+    "dedup_keys": [
+      "hf:kujirachan/muse-glimmer-1.5-30b-chips-abliterated-v2-gguf"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 110,
+      "hf_downloads": 14663,
+      "hf_trending_score": 56.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 58.825,
+    "score_breakdown": {
+      "hf_trending": 24.258,
+      "hf_downloads": 19.186,
+      "hf_likes": 14.129,
+      "has_weights": 4.0,
+      "age_decay": -2.748
+    }
+  },
+  {
+    "id": "888796e84cd37f12",
+    "kind": "model",
+    "title": "tencent/Hy4.1-flash-INT4",
+    "summary_en": "image-text-to-text, transformers, hy_v4_flash, text-generation, hunyuan, hy4.1-flash, moe, multimodal",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+        "external_id": "tencent/Hy4.1-flash-INT4"
+      }
+    ],
+    "actors": [
+      "tencent"
+    ],
+    "published_at": "2026-12-22T12:28:13Z",
+    "first_seen_at": "2026-12-29T07:47:15.698597Z",
+    "dedup_keys": [
+      "hf:tencent/hy4.1-flash-int4"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 63,
+      "hf_downloads": 4322,
+      "hf_trending_score": 52.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 50.835,
+    "score_breakdown": {
+      "hf_trending": 23.822,
+      "hf_downloads": 16.743,
+      "hf_likes": 12.477,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -10.207
+    }
+  },
+  {
+    "id": "6ddc481708232372",
+    "kind": "paper",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "summary_en": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.42213",
+        "external_id": "2612.42213"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.42213",
+        "external_id": "2612.42213"
+      }
+    ],
+    "actors": [
+      "Yuning Gong",
+      "Chenjie Cao",
+      "Tengfei Wang",
+      "Yisu Zhang",
+      "Xuhui Zuo",
+      "Junta Wu",
+      "Zhenwei Wang",
+      "Yuanyuan Gao",
+      "Yangfu Li",
+      "Hao Yu",
+      "Yanci Zhang",
+      "Chunchao Guo"
+    ],
+    "published_at": "2026-12-25T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705690Z",
+    "dedup_keys": [
+      "arxiv:2612.42213",
+      "title:from generated imperfect persistent terraweld views worlds"
+    ],
+    "signals": {
+      "hf_upvotes": 13,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 23.625,
+    "score_breakdown": {
+      "hf_upvotes": 21.112,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -6.487
+    }
+  },
+  {
+    "id": "bf8168011e1d9323",
+    "kind": "paper",
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "summary_en": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "speech",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.41890",
+        "external_id": "2612.41890"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.41890",
+        "external_id": "2612.41890"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/NARUTO-2024/Chronicle",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yangzhuo Li",
+      "Yifu Chen",
+      "Shengpeng Ji",
+      "Shangyue Jia",
+      "Hongchen Pan",
+      "Changhao Pan",
+      "Jingyu Lu",
+      "Tianle Liang",
+      "Haorong Ying",
+      "Wenrui Liu",
+      "Fei Liu",
+      "Sitong Cheng",
+      "Liumeng Xue",
+      "Lin Li",
+      "Qingyang Hong"
+    ],
+    "published_at": "2026-12-25T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705831Z",
+    "dedup_keys": [
+      "arxiv:2612.41890",
+      "title:agents and brain chronicle data dual evaluation for framework post real time training unified voice",
+      "github:naruto-2024/chronicle"
+    ],
+    "signals": {
+      "hf_upvotes": 4,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 6,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 22.281,
+    "score_breakdown": {
+      "hf_upvotes": 12.876,
+      "github_stars": 3.892,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -6.487
+    }
+  },
+  {
+    "id": "6b9ee83e1e48db24",
+    "kind": "paper",
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "summary_en": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.42483",
+        "external_id": "2612.42483"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.42483",
+        "external_id": "2612.42483"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/hw082/awesome-team-agents",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Jianxing Liu",
+      "Wan Huang",
+      "Siqi Meng",
+      "Yilin Xiao",
+      "Yu Liu",
+      "Lihong Wang",
+      "Xixi Rao",
+      "Xiangkun Wang",
+      "Chaofan Pan",
+      "Xuemei Cao",
+      "Chuang Zhou",
+      "Junnan Dong",
+      "Shengyuan Chen",
+      "Qinggang Zhang",
+      "Xiao Huang",
+      "Xin Yang",
+      "Lingfei Ren"
+    ],
+    "published_at": "2026-12-26T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705857Z",
+    "dedup_keys": [
+      "arxiv:2612.42483",
+      "title:agents and collaboration coordination for governance mechanisms multi team user",
+      "github:hw082/awesome-team-agents"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 3,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 20.876,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "github_stars": 2.773,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.987
+    }
+  },
+  {
+    "id": "13f6ef90b2efe53b",
+    "kind": "paper",
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "summary_en": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model π_{0.5} and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models (π_{0.5}, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.27445",
+        "external_id": "2612.27445"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.27445",
+        "external_id": "2612.27445"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/dwipddalal/ContrastFlow",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Dwip Dalal",
+      "Chahit Jain",
+      "Aditya Potnis",
+      "Paul Pamichev",
+      "Yanlin Chen",
+      "Svetlana Lazebnik",
+      "Unnat Jain"
+    ],
+    "published_at": "2026-12-22T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705799Z",
+    "dedup_keys": [
+      "arxiv:2612.27445",
+      "title:contrastive flow generalist improving policies test time via",
+      "github:dwipddalal/contrastflow"
+    ],
+    "signals": {
+      "hf_upvotes": 5,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 20.317,
+    "score_breakdown": {
+      "hf_upvotes": 14.334,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -10.987
+    }
+  },
+  {
+    "id": "1b3523bf9b0a0028",
+    "kind": "paper",
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "summary_en": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.42338",
+        "external_id": "2612.42338"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.42338",
+        "external_id": "2612.42338"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/BWR-hhh/Coding-WAM",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Wenrui Bao",
+      "Xinxin Liu",
+      "Bin Ren",
+      "Yunhao Ge",
+      "Yuzhang Shang"
+    ],
+    "published_at": "2026-12-25T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705897Z",
+    "dedup_keys": [
+      "arxiv:2612.42338",
+      "title:action code code2world2action guided models world",
+      "github:bwr-hhh/coding-wam"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 15.688,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -6.487
+    }
+  },
+  {
+    "id": "4c3321060055476e",
+    "kind": "paper",
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "summary_en": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted touch goes beyond hand pose. It consists of (1) 99,374 pairs of moments in which a hand has nearly the same estimated pose but presses differently, and asks which one presses harder; (2) two references, a pose-only model and each model retrained without images, to measure what the images add; and (3) a motion-capture check that exposes gains that are only pose missed by the video-based estimator. The benchmark revises what two recent models appear to do. HOPE and TouchAnything rank 70% and 75% of pairs correctly, against 55% for pose alone, and both lose accuracy without images. But where motion capture exists, averaging the pressure of the most similar recorded poses, without images, beats HOPE and is on par with TouchAnything. When captured poses match, images still help both models, but only TouchAnything clearly beats this search. We argue that a vision-to-touch model should be credited only for what it predicts better than hand pose alone. We release our toolkit so that this can be checked before predicted touch is used to train robots. Page: https://reaganwu.github.io/TouchOrPose Code: https://github.com/ReaganWu/TouchOrPose Demo: https://huggingface.co/spaces/ReaganWZY/TouchOrPose-demo",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.44071",
+        "external_id": "2612.44071"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.44071",
+        "external_id": "2612.44071"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/ReaganWu/TouchOrPose",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zhuoyu Wu",
+      "Wenhui Ou",
+      "Yixing Zhang",
+      "Dongjun Wu",
+      "Xuhong Qiu",
+      "Jiachi Zhang",
+      "Pei-Sze Tan",
+      "Mingze Sun",
+      "Yu Sen To",
+      "Wenqi Fang",
+      "Dong Liu",
+      "Chuan Qin",
+      "Heshan Li"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705930Z",
+    "dedup_keys": [
+      "arxiv:2612.44071",
+      "title:auditing force hand models only pose see touch touchorpose vision whether",
+      "github:reaganwu/touchorpose"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 11.399,
+    "score_breakdown": {
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.987
+    }
+  },
+  {
+    "id": "1f5f5adf328e651d",
+    "kind": "paper",
+    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "summary_en": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen. To optimize completion speed alongside task success, both models share a reward that combines task success with a bonus for completing the task in fewer steps. Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines. On Realtime-Bench, it presents outperformed capabilities in interactive and real-time web and game tasks, compared to both general and specialized CUA models.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.41976",
+        "external_id": "2612.41976"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.41976",
+        "external_id": "2612.41976"
+      }
+    ],
+    "actors": [
+      "Rongjie Huang",
+      "Ao Qu",
+      "Kaichen Zhou",
+      "Paul Pu Liang"
+    ],
+    "published_at": "2026-12-25T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705875Z",
+    "dedup_keys": [
+      "arxiv:2612.41976",
+      "title:agents asymmetric computer play real self time use with"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 11.302,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -6.487
+    }
+  },
+  {
+    "id": "02c9598360c5b7c5",
+    "kind": "paper",
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "summary_en": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six models across the Qwen3, OLMo 3, and Ministral 3 families, ranging from a 1.7B dense model to a 30B mixture-of-experts model. The average gains over the starting models are 13.4 percentage points on competition math and 19.3 points on code generation for all six models, and 17.1 points on multi-turn tool use for the four Qwen3 models. With the same training recipe, the looped models also outperform their non-recurrent counterparts in all three domains. We find that (1) SFT teaches the model to use recurrent depth, (2) recurrence shifts OPD gains toward harder math problems, and (3) the same OPD update improves accuracy more in the later passes than in the first. Together, our experiments establish ReDAPT as an effective route for converting existing reasoning models into stronger looped models.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.44397",
+        "external_id": "2612.44397"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.44397",
+        "external_id": "2612.44397"
+      }
+    ],
+    "actors": [
+      "Yecheng Wu",
+      "Song Han",
+      "Han Cai"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705910Z",
+    "dedup_keys": [
+      "arxiv:2612.44397",
+      "title:adaptation depth for large models reasoning recurrent redapt"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 7.013,
+    "score_breakdown": {
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -1.987
+    }
+  },
+  {
+    "id": "f5a5db05a3a17c86",
+    "kind": "paper",
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "summary_en": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de' Medici without a surviving key, our method recovers readable Italian that matches historical accounts. We also release a web interface and plan to release an open-source library.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.38874",
+        "external_id": "2612.38874"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.38874",
+        "external_id": "2612.38874"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/prabal-rje/cipher-lab-solver",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Prabal Gupta"
+    ],
+    "published_at": "2026-12-23T00:00:00Z",
+    "first_seen_at": "2026-12-29T07:47:15.705964Z",
+    "dedup_keys": [
+      "arxiv:2612.38874",
+      "title:and ciphers decipherment joint segmentation substitution unsupervised",
+      "github:prabal-rje/cipher-lab-solver"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 3.899,
+    "score_breakdown": {
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -9.487
+    }
+  }
+]
