@@ -1,0 +1,1886 @@
+[
+  {
+    "id": "1bb84c4f26bd8cbc",
+    "kind": "paper",
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "summary_en": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "cv",
+      "speech",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.45409",
+        "external_id": "2612.45409"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45409",
+        "external_id": "2612.45409"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/YiMu-VidGen/YiMu",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yanghao Wang",
+      "Hongrui Wang",
+      "Dong Liang",
+      "Yiling Kuang",
+      "Bowen Dong",
+      "Rongjin Guo",
+      "Leung Ka Chun",
+      "Yunqiao Yang",
+      "Jiale Yuan",
+      "Huankang Guan",
+      "Yuyang He",
+      "Xinyu Fu",
+      "Yang Bo",
+      "Tianyu Huang",
+      "Kien T. Pham",
+      "Chenyang Lei",
+      "Suiyun Zhang",
+      "Yuhao Liu",
+      "Rui Liu",
+      "Long Chen"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235457Z",
+    "dedup_keys": [
+      "arxiv:2612.45409",
+      "title:avatar control direct real time versatile with yimu your",
+      "github:yimu-vidgen/yimu"
+    ],
+    "signals": {
+      "hf_upvotes": 50,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 22,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 46.259,
+    "score_breakdown": {
+      "hf_upvotes": 31.455,
+      "github_stars": 6.271,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.467
+    }
+  },
+  {
+    "id": "19c3620a517429db",
+    "kind": "model",
+    "title": "InfronAI/Qwen4-35B-A3B-Cyber",
+    "summary_en": "text-generation, peft, cybersecurity, defensive-security, change-authorization, directional-ablation, orthogonal-subspace",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber",
+        "external_id": "InfronAI/Qwen4-35B-A3B-Cyber"
+      },
+      {
+        "source": "hf_base_model:adapter",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "external_id": "Qwen/Qwen4-35B-A3B"
+      }
+    ],
+    "actors": [
+      "InfronAI"
+    ],
+    "published_at": "2026-12-28T05:45:59Z",
+    "first_seen_at": "2026-12-30T07:27:48.237282Z",
+    "dedup_keys": [
+      "hf:infronai/qwen4-35b-a3b-cyber"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 54,
+      "hf_downloads": 81,
+      "hf_trending_score": 50.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 45.32,
+    "score_breakdown": {
+      "hf_trending": 23.591,
+      "hf_downloads": 8.813,
+      "hf_likes": 12.022,
+      "has_weights": 4.0,
+      "age_decay": -3.106
+    }
+  },
+  {
+    "id": "401debeaf98724aa",
+    "kind": "model",
+    "title": "vllm-sr/mobius-1",
+    "summary_en": "zero-shot-classification, transformers, muse_glimmer, image-text-to-text, mobius, decision-model, multimodal",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "multimodal",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/vllm-sr/mobius-1",
+        "external_id": "vllm-sr/mobius-1"
+      }
+    ],
+    "actors": [
+      "vllm-sr"
+    ],
+    "published_at": "2026-12-22T13:57:38Z",
+    "first_seen_at": "2026-12-30T07:27:48.237295Z",
+    "dedup_keys": [
+      "hf:vllm-sr/mobius-1"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 62,
+      "hf_downloads": 668,
+      "hf_trending_score": 48.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 45.198,
+    "score_breakdown": {
+      "hf_trending": 23.351,
+      "hf_downloads": 13.012,
+      "hf_likes": 12.429,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -11.594
+    }
+  },
+  {
+    "id": "612e1183f054645b",
+    "kind": "paper",
+    "title": "When Agents Can Rewrite Model Weights",
+    "summary_en": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.44245",
+        "external_id": "2612.44245"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.44245",
+        "external_id": "2612.44245"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Xxxxxsun/weight-space-programming",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yutao Sun",
+      "Yue Xu",
+      "Mingshuai Chen",
+      "Tiancheng Zhao"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235504Z",
+    "dedup_keys": [
+      "arxiv:2612.44245",
+      "title:agents can model rewrite weights when",
+      "github:xxxxxsun/weight-space-programming"
+    ],
+    "signals": {
+      "hf_upvotes": 49,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 41.215,
+    "score_breakdown": {
+      "hf_upvotes": 31.296,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.467
+    }
+  },
+  {
+    "id": "c3d39e52e77c6e4d",
+    "kind": "paper",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "summary_en": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.47147",
+        "external_id": "2612.47147"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.47147",
+        "external_id": "2612.47147"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Sphere-AI-Lab/PixelWorld",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Siyuan Ma",
+      "Ruotian Peng",
+      "Yuntian Wang",
+      "YuAn Wang",
+      "Yu Qi",
+      "Wenqian Zhang",
+      "Feiyang Liu",
+      "Cheng Ye",
+      "Yixuan Ye",
+      "Yatian Pang",
+      "Siyuan Wang",
+      "Zhen Liu",
+      "Yandong Wen",
+      "Weiyang Liu"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235637Z",
+    "dedup_keys": [
+      "arxiv:2612.47147",
+      "title:consistent generation physically pixel pixelworld programming video with",
+      "github:sphere-ai-lab/pixelworld"
+    ],
+    "signals": {
+      "hf_upvotes": 16,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 23,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 39.055,
+    "score_breakdown": {
+      "hf_upvotes": 22.666,
+      "github_stars": 6.356,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "55444b297a023ba6",
+    "kind": "paper",
+    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+    "summary_en": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.45348",
+        "external_id": "2612.45348"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45348",
+        "external_id": "2612.45348"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/YiMu-VidGen/CodeWorld-Bench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yunqiao Yang",
+      "Yuhao Liu",
+      "Jiale Yuan",
+      "Rongjin Guo",
+      "Dong Liang",
+      "Yanghao Wang",
+      "Ka Chun Leung",
+      "Yiling Kuang",
+      "Hongrui Wang",
+      "Rui Liu",
+      "Hongsheng Li"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235596Z",
+    "dedup_keys": [
+      "arxiv:2612.45348",
+      "title:bench code codeworld construction evaluating from pipelines scene synthesis video video",
+      "github:yimu-vidgen/codeworld-bench"
+    ],
+    "signals": {
+      "hf_upvotes": 19,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 11,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 37.469,
+    "score_breakdown": {
+      "hf_upvotes": 23.966,
+      "github_stars": 4.97,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.467
+    }
+  },
+  {
+    "id": "8b6a9fbe23f5ff91",
+    "kind": "paper",
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "summary_en": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.43788",
+        "external_id": "2612.43788"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.43788",
+        "external_id": "2612.43788"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/zmli6/ruler-si",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Ziming Li",
+      "Jiatan Huang",
+      "Xiaoguang Guo",
+      "Xiao-ming Wu",
+      "Zehong Wang",
+      "Yanfang Ye",
+      "Chuxu Zhang"
+    ],
+    "published_at": "2026-12-27T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235574Z",
+    "dedup_keys": [
+      "arxiv:2612.43788",
+      "title:adaptive agent calibrated for improvement noise ruler self validation",
+      "github:zmli6/ruler-si"
+    ],
+    "signals": {
+      "hf_upvotes": 25,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 33.098,
+    "score_breakdown": {
+      "hf_upvotes": 26.065,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.967
+    }
+  },
+  {
+    "id": "adfb7bca2df5db60",
+    "kind": "paper",
+    "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+    "summary_en": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from cross-view diffusion representations, enabling crop-free 3D hand motion reconstruction. To mitigate the scarcity of multi-view HOI data, we further mix limited multi-view data with scalable monocular supervision, enabling cross-view and temporal modeling to benefit from a broader training distribution. Extensive experiments demonstrate superior performance under severe occlusions and strong generalization across diverse in-the-wild HOI scenarios.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.45443",
+        "external_id": "2612.45443"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45443",
+        "external_id": "2612.45443"
+      }
+    ],
+    "actors": [
+      "Zimu Zhang",
+      "Chenghong Li",
+      "Ziming Quan",
+      "Lingwei Dang",
+      "Wei Min",
+      "Yebin Liu"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235527Z",
+    "dedup_keys": [
+      "arxiv:2612.45443",
+      "title:diffusion hand handcrafter monocular motion multi priors reconstruction video view with"
+    ],
+    "signals": {
+      "hf_upvotes": 29,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 32.743,
+    "score_breakdown": {
+      "hf_upvotes": 27.21,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.467
+    }
+  },
+  {
+    "id": "f704f799740e09f5",
+    "kind": "paper",
+    "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+    "summary_en": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on coding over full training. It also accelerates online GRPO policy updates by 1.20times. When upper layers also exchange local states, sensitivity to distant context persists even as the influence of local connections decays with distance. On DeepSeek-V4.1-Flash, replaying one window removes 94% of the post-tool prediction divergence caused by omitting local history and speeds up 32K LoRA updates by 1.54times over full training. Our results suggest that looped Transformers can add depth at low training cost by repeating read-only layers under sparse supervision.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.46746",
+        "external_id": "2612.46746"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.46746",
+        "external_id": "2612.46746"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/ACEEE-1222/LossSlice",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zhiyi Hong",
+      "Shilin Li",
+      "Shoukun Han",
+      "Yuyang Ding",
+      "Mingqing Yuan",
+      "Juntao Li"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235670Z",
+    "dedup_keys": [
+      "arxiv:2612.46746",
+      "title:access context decoupling from lossslice shared token transformers updates",
+      "github:aceee-1222/lossslice"
+    ],
+    "signals": {
+      "hf_upvotes": 11,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 2,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 32.109,
+    "score_breakdown": {
+      "hf_upvotes": 19.879,
+      "github_stars": 2.197,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "ac1f7bdd12dbb3f6",
+    "kind": "paper",
+    "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+    "summary_en": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories. At planning time, ChangeJEPA measures the desired change between the current and goal images and ranks candidate action sequences by how closely their predicted effects match that change. With only two to six predicted scalars per horizon, ChangeJEPA achieves 97.81% mean planning success across TwoRoom, PushT, Reacher, and Cube. Training on just 10% of the data yields 95.69% mean success. Code is publicly available at https://github.com/1e12Leon/ChangeJEPA",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.32781",
+        "external_id": "2612.32781"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.32781",
+        "external_id": "2612.32781"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/1e12Leon/ChangeJEPA",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Liang Yao",
+      "Fan Liu",
+      "Hongbo Lu",
+      "Xiang Gu",
+      "Yijun Shen",
+      "Chuanyi Zhang",
+      "Pai Peng"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235702Z",
+    "dedup_keys": [
+      "arxiv:2612.32781",
+      "title:and changejepa changes learning planning space the",
+      "github:1e12leon/changejepa"
+    ],
+    "signals": {
+      "hf_upvotes": 8,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 4,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 30.83,
+    "score_breakdown": {
+      "hf_upvotes": 17.578,
+      "github_stars": 3.219,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "b0bd5535e60c5cda",
+    "kind": "paper",
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "summary_en": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact working representations and as native indices for retrieving paired verbatim text, balancing efficiency and information fidelity. Through dedicated memory tokens, MemGist autonomously determines what to retain, when to recall latent memories, and when to retrieve verbatim details, enabling adaptive memory management across diverse scenarios. Through three stages of supervised fine-tuning, MemGist progressively learns to encode and utilize latent memories, autonomously manage memory storage and recall, and retrieve verbatim details when needed. We then employ reinforcement learning to further explore and refine memory management strategies. Across diverse benchmarks, MemGist outperforms other native memory architectures. With a 128K-token history, MemGist achieves a 3.66times decoding speedup over the full KV cache baseline. Further analysis also shows that MemGist exhibits strong contextualized recall capabilities. These results demonstrate the effectiveness and efficiency of MemGist in long-term memory tasks.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.45943",
+        "external_id": "2612.45943"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45943",
+        "external_id": "2612.45943"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/KainingLiu/MemGist",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Kaining Liu",
+      "Wuqiang Zheng",
+      "Xiang Yu",
+      "Wenjie Wang",
+      "Sunhao Dai",
+      "Xinyu Lin",
+      "Siqi Wu",
+      "Yang Zhang",
+      "Fuli Feng",
+      "Xiangnan He"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235686Z",
+    "dedup_keys": [
+      "arxiv:2612.45943",
+      "title:autonomous for hybrid language large memgist memory models towards",
+      "github:kainingliu/memgist"
+    ],
+    "signals": {
+      "hf_upvotes": 8,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 3,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 30.384,
+    "score_breakdown": {
+      "hf_upvotes": 17.578,
+      "github_stars": 2.773,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "2a97fcdc7bd14ed6",
+    "kind": "paper",
+    "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+    "summary_en": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action pairs across 25 embodiments.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.43752",
+        "external_id": "2612.43752"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.43752",
+        "external_id": "2612.43752"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Suchenl/ManyWorlds",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yuzhuo Chen",
+      "Xinyu Wang",
+      "Huafeng Shi",
+      "Haoqin Hong",
+      "Jiahang Tu",
+      "Yucheng Wang",
+      "Shujuan Li",
+      "Zhiyuan Song",
+      "Teng Xi",
+      "Guoxin Zhang",
+      "Zehua Ma",
+      "Weiming Zhang"
+    ],
+    "published_at": "2026-12-27T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235620Z",
+    "dedup_keys": [
+      "arxiv:2612.43752",
+      "title:action aware data generative many one quality rendering robot scaling trajectory video with worlds",
+      "github:suchenl/manyworlds"
+    ],
+    "signals": {
+      "hf_upvotes": 18,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 27.975,
+    "score_breakdown": {
+      "hf_upvotes": 23.556,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -4.967
+    }
+  },
+  {
+    "id": "46973a00e21f3542",
+    "kind": "paper",
+    "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+    "summary_en": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.46070",
+        "external_id": "2612.46070"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.46070",
+        "external_id": "2612.46070"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Stephen-SMJ/TFM-Rank",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Maojun Sun",
+      "Yancheng Yuan",
+      "Binyan Jiang",
+      "Ruijian Han",
+      "Jian Huang"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235767Z",
+    "dedup_keys": [
+      "arxiv:2612.46070",
+      "title:context efficient foundation learning models rank rank tabular tfm with",
+      "github:stephen-smj/tfm-rank"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 26.986,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "fcdc815847c915a8",
+    "kind": "paper",
+    "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+    "summary_en": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a language-model agent records a hypothesis and predicted outcome; the revision is then measured across image sources and processed copies of the same images, with controlled revisions compared against their parents. Persistent experimental lineages link each outcome to its prediction, so later revisions build on accumulated evidence. The discovered detector reaches 94.34% mean balanced accuracy across 12 public benchmarks, exceeding the strongest published detector by 9.12 percentage points; it ranks first on nine, including all four excluded from search, where it reduces mean balanced error by 55% relative to the best published result. With the same backbone and training data, it exceeds standard adaptation by 4.14 points overall and outperforms three transplanted state-of-the-art recipes on every benchmark.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.47029",
+        "external_id": "2612.47029"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.47029",
+        "external_id": "2612.47029"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/JoeLeelyf/ForenEvolve",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yifei Li",
+      "Jihang Wu",
+      "Yanran Zhang",
+      "Yu Zheng",
+      "Lei Chen",
+      "Jie Zhou",
+      "Jiwen Lu"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235801Z",
+    "dedup_keys": [
+      "arxiv:2612.47029",
+      "title:detection driven evolution for forenevolve generated hypothesis image program",
+      "github:joeleelyf/forenevolve"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 4,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 24.342,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "github_stars": 3.219,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "45e22f98dbfe9757",
+    "kind": "paper",
+    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+    "summary_en": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%. SWE-Xplorer achieves this higher accuracy with 64.9% lower reported API cost and 32.2% lower average runtime than SWE-Search. It achieves a higher resolved rate than strong single-trajectory agents-Claude Code and OpenHands-while costing less than either. Relative to its single-trajectory backbone (mini-SWE-agent), SWE-Xplorer improves resolved rate with all three evaluated models on both SWE-bench Verified and SWE-bench Multilingual. These results show that SWE-Xplorer improves repair accuracy as more compute is allocated to additional search iterations. All our resources are open-sourced at https://mahirlabibdihan.github.io/SWE-Xplorer/.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.44936",
+        "external_id": "2612.44936"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.44936",
+        "external_id": "2612.44936"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/kagnlp/SWE-Xplorer",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Mahir Labib Dihan",
+      "Mohammed Eunus Ali",
+      "Md Rizwan Parvez"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235750Z",
+    "dedup_keys": [
+      "arxiv:2612.44936",
+      "title:agents coding iterative scaling search swe through tree xplorer",
+      "github:kagnlp/swe-xplorer"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 24.1,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.467
+    }
+  },
+  {
+    "id": "75a443aff989939b",
+    "kind": "paper",
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "summary_en": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.37570",
+        "external_id": "2612.37570"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.37570",
+        "external_id": "2612.37570"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/microsoft/FocalRL",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Shengda Fan",
+      "Zihao Tang",
+      "Shengze Huang",
+      "Murong Ma",
+      "Haizhen Huang",
+      "Weiwei Deng",
+      "Yeyun Gong",
+      "Jian Jiao",
+      "Yankai Lin"
+    ],
+    "published_at": "2026-12-22T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235654Z",
+    "dedup_keys": [
+      "arxiv:2612.37570",
+      "title:agentic assignment credit focal for horizon learning long reinforcement ultra",
+      "github:microsoft/focalrl"
+    ],
+    "signals": {
+      "hf_upvotes": 13,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 4,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 23.864,
+    "score_breakdown": {
+      "hf_upvotes": 21.112,
+      "github_stars": 3.219,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -12.467
+    }
+  },
+  {
+    "id": "09969416169d0c65",
+    "kind": "paper",
+    "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+    "summary_en": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^circ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360^circ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain 360^circ videos and trains the model to generate complete ERP videos from partial initial observations with camera control. Stage II adapts this prior with target-domain perspective multi-view videos only. PwP accepts diverse initial observations at inference, from a single perspective view to a full ERP, and generates a full 360^circ ERP video. Extensive experiments show that PwP attains the state of the art compared with prior 360^circ video generation on either target-domain or general-domain evaluation with explicit performance gain at nearly all metrics, showing our framework successfully adapts 360^circ generation to the target driving domain using only its perspective videos. Video results are on our project page: https://pwp-360.github.io/",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.46997",
+        "external_id": "2612.46997"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.46997",
+        "external_id": "2612.46997"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/PwP-360/PwP",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Louison Lu",
+      "Qi Pan",
+      "Ting-Hsuan Chen",
+      "Xinyu Huang",
+      "Wenbin He",
+      "Hengyuan Zhang",
+      "Cho-Ying Wu",
+      "Yue Wang",
+      "Liu Ren"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235734Z",
+    "dedup_keys": [
+      "arxiv:2612.46997",
+      "title:360 adaptation any camera circ controlled from only panoramas panoramas perspective pwp via video view without",
+      "github:pwp-360/pwp"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 22.986,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "3f460f260ff05869",
+    "kind": "paper",
+    "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+    "summary_en": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.40754",
+        "external_id": "2612.40754"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.40754",
+        "external_id": "2612.40754"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/SnehaDeshmukh28/probe-predict-plan",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Sneha Deshmukh"
+    ],
+    "published_at": "2026-12-24T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235784Z",
+    "dedup_keys": [
+      "arxiv:2612.40754",
+      "title:aware devices hardware personal plan predict probe scaling test time",
+      "github:snehadeshmukh28/probe-predict-plan"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 18.1,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -9.467
+    }
+  },
+  {
+    "id": "2aebcd84458d7692",
+    "kind": "paper",
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "summary_en": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs into coarse step tokens. We introduce PodeRUA, a robot-use agent (RUA) built on code at every stage. Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D offsets as arguments to harness primitives. The harness has 9 primitives in three modules (state manager, 3D vision solver, and motion controller). It deprojects 2D positions to 3D points, switches between global and wrist cameras, and keeps the code history across turns. Code also writes its training data: Code engines, one per task cluster, convert offline simulator rollouts into multi-turn Python cells without frontier-model calls. Code further accelerates inference: A smaller vocabulary, 8-bit quantization, and code-template-based speculative decoding reduce per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate. As a result, a successful episode requires less model inference time (0.6 s) than VLAs such as π_{0.5} (4.1 s). Across 82 tasks, PodeRUA-2B reaches 90.2% success on LIBERO and retains 58.7% on the perturbed LIBERO-PRO suites, where the compared end-to-end policies retain at most 50.0%. On bimanual RoboDojo, it reaches 30.1%, ahead of π_{0.5} (6.9%). On a real Franka arm, it succeeds in 84.4% of trials over three tasks.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.45377",
+        "external_id": "2612.45377"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45377",
+        "external_id": "2612.45377"
+      }
+    ],
+    "actors": [
+      "Chongyu Fan",
+      "Gaowen Liu",
+      "Ramana Rao Kompella",
+      "Sijia Liu"
+    ],
+    "published_at": "2026-12-28T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235843Z",
+    "dedup_keys": [
+      "arxiv:2612.45377",
+      "title:agents and coding into poderua pointing robot small turn use vlms"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 16.623,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.467
+    }
+  },
+  {
+    "id": "d2f43010c8890f73",
+    "kind": "paper",
+    "title": "Human-Centered Reinforcement Learning",
+    "summary_en": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward functions; if these are mis- or under-specified, agents can behave in ways that are misaligned with what people actually want. This dissertation advances a human-centered approach to RL to build and investigate AI agents that are interpretable, intuitive, and aligned. Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like. Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations. We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences. Toward behavioral alignment, we contribute a benchmark and datasets for training and evaluating agents on fuzzy, underspecified tasks.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.43363",
+        "external_id": "2612.43363"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.43363",
+        "external_id": "2612.43363"
+      }
+    ],
+    "actors": [
+      "Stephanie Milani"
+    ],
+    "published_at": "2026-12-27T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235813Z",
+    "dedup_keys": [
+      "arxiv:2612.43363",
+      "title:centered human learning reinforcement"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 15.123,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -4.967
+    }
+  },
+  {
+    "id": "186b1222456ba1b5",
+    "kind": "paper",
+    "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+    "summary_en": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we propose a Geometric Relational Action Model (GRAM), a unified model that integrates geometric perception, relational modeling, and action proposal generation. Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action proposals to guide action generation. This design effectively mitigates shortcut learning, enabling the policy to adaptively exploit both visual world modeling and geometric reasoning. We further introduce RoboCasa-Geom to systematically evaluate spatial generalization, including interpolation and extrapolation as well as combinatorial and relational generalization, with controlled variations in lateral position, depth, and height. GRAM achieves leading performance on the RoboCasa GR1 Tabletop benchmark, its out-of-distribution variants, and RoboCasa-Geom. Experiments on a real-world IRON humanoid robot further demonstrate its effectiveness in spatial reasoning.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.40603",
+        "external_id": "2612.40603"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.40603",
+        "external_id": "2612.40603"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/zhongyingji/gram",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yingji Zhong",
+      "Xiaoji Zheng",
+      "Xiaoyang Guo",
+      "Xiaoyu Yue",
+      "Jiawang Bai",
+      "Jiacheng Wei",
+      "Yixiao Ge",
+      "Dan Xu"
+    ],
+    "published_at": "2026-12-24T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235829Z",
+    "dedup_keys": [
+      "arxiv:2612.40603",
+      "title:action for geometric gram manipulation model relational robotic",
+      "github:zhongyingji/gram"
+    ],
+    "signals": {
+      "hf_upvotes": 3,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 13.623,
+    "score_breakdown": {
+      "hf_upvotes": 11.09,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -9.467
+    }
+  },
+  {
+    "id": "5487799834ef8e7e",
+    "kind": "paper",
+    "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+    "summary_en": "Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information Age (SFIA) captures exactly this dimension, defining 147 professional skills across seven responsibility levels, but no automated LLM-based extraction targeting SFIA has been reported. We formalize the task as structured prediction of (skill, level) pairs from free text and ask how accurately text maps onto SFIA's closed vocabulary, which strategies reliably predict the level, and whether agentic designs improve on simpler retrieval and prompting. We evaluate five strategies (a lexical baseline, dense retrieval with LLM reranking, a zero-shot schema-constrained LLM, single-agent agentic RAG, and a three-agent retriever-matcher-verifier crew) against expert-mapped European ICT role profiles, using an SFIA 9 corpus built by a fully automated agentic pipeline that we release. Retrieval-based matching identifies the most skills while generative strategies are markedly more precise; only strategies that assign the level as an explicit decision predict it reliably, with similarity-based selection more than twice as inaccurate; and the crew doubles latency without improving accuracy. These results provide the first reproducible baseline for level-aware skill extraction against SFIA.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2609.35806",
+        "external_id": "2609.35806"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2609.35806",
+        "external_id": "2609.35806"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/prdai/sfia-structured-skill-extraction",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Ranuga Disansa",
+      "U. S. Samarasinghe",
+      "Lasith Gunawardena"
+    ],
+    "published_at": "2026-12-24T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235861Z",
+    "dedup_keys": [
+      "arxiv:2609.35806",
+      "title:agentic and augmented baselines extraction framework from generation level lexical responsibility retrieval sfia skill structured the with",
+      "github:prdai/sfia-structured-skill-extraction"
+    ],
+    "signals": {
+      "hf_upvotes": 2,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 12.708,
+    "score_breakdown": {
+      "hf_upvotes": 8.789,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -9.467
+    }
+  },
+  {
+    "id": "b092b05d316cd511",
+    "kind": "paper",
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "summary_en": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.46308",
+        "external_id": "2612.46308"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.46308",
+        "external_id": "2612.46308"
+      }
+    ],
+    "actors": [
+      "Peiran Wu",
+      "Yunze Liu",
+      "Jing Wang",
+      "Haonan Ge",
+      "Yuchao Gu",
+      "Jin Cao",
+      "Yunong Liu",
+      "Zhuoyang Zhang",
+      "Wenkun He",
+      "Yecheng Wu",
+      "Dantong Niu",
+      "Zhen Dong",
+      "Yuke Zhu",
+      "Linxi Fan",
+      "Song Han",
+      "Han Cai"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.235878Z",
+    "dedup_keys": [
+      "arxiv:2612.46308",
+      "title:accelerating agents and compressing distillation privileged reasoning robot robota training use via"
+    ],
+    "signals": {
+      "hf_upvotes": 1,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 12.578,
+    "score_breakdown": {
+      "hf_upvotes": 5.545,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -1.967
+    }
+  },
+  {
+    "id": "f527a39545c787aa",
+    "kind": "paper",
+    "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+    "summary_en": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical adaptation framework that decomposes prompts into transferable semantic components and model-dependent structure and interface components, and optimizes only the non-transferable parts via budgeted search over system-level (L0) and template-level (L1) factors. Our optimization objective combines task utility with hard feasibility constraints (schema validity, parseability, policy compliance) and a risk penalty capturing output instability under stochastic decoding. On a large-scale structured prediction workload (128K labeled instances across text and multimodal settings), automated prompt translation matches expert human prompts while reducing manual iteration by 97%. Across varied model families, we observe consistent transfer patterns: semantic directives transfer reliably, whereas schema enforcement and provider-specific formatting require targeted adaptation; multimodal grounding improves recall but shifts the cost-performance frontier. These results frame prompts as portable programs and provide an auditable recipe for reliable pre-deployment prompt adaptation before upgrading foundation models in real-world deployments.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45639",
+        "external_id": "2612.45639"
+      }
+    ],
+    "actors": [
+      "Abhinav Shankaranarayanan Venkataraman",
+      "Athanasios N. Nikolakopoulos",
+      "Vishwanath Kumaraswamy",
+      "Tao Zhang",
+      "Sarath Chander",
+      "Rohit Saboo",
+      "Suleiman A. Khan"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219802Z",
+    "dedup_keys": [
+      "arxiv:2612.45639",
+      "title:across and for foundation framework models optimization prompt translation"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  },
+  {
+    "id": "1b39c689cc70f215",
+    "kind": "paper",
+    "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+    "summary_en": "KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task performance score, a.k.a. the task score. We present BRACE-KV, a framework that selects a cache budget for each request while controlling the probability of KV-cache underallocation. Because the task score does not always increase with a higher cache budget, BRACE-KV defines the stable budget requirement as the smallest cache budget from which all higher tested budgets remain within a predefined performance tolerance of the FullKV score (the task score obtained using the complete KV cache without compression). We prove that KV-cache underallocation is characterized by a single critical score per request, enabling calibration of the decision threshold on held-out data with a high-probability guarantee over the calibration sample that the future underallocation risk does not exceed a user-specified target. Across four 8B model-backend settings on LongBench, BRACE-KV with critical-score calibration uses the lowest mean selected budget of any calibrated policy, 38.86% of FullKV under the prescribed underallocation risk limit. A calibrated fixed policy subject to the same limit uses 2.32x as much budget. A dataset-identity routing diagnostic further indicates that the critical-score policy recovers 91.8% of the fixed-to-routing budget gap without using dataset identity at inference.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45573",
+        "external_id": "2612.45573"
+      }
+    ],
+    "actors": [
+      "Hyunjin Yi",
+      "Oteo Mamo",
+      "Olga Kogiou",
+      "Guang Wang",
+      "Weikuan Yu"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219502Z",
+    "dedup_keys": [
+      "arxiv:2612.45573",
+      "title:brace budget cache compression controlled for risk selection"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  },
+  {
+    "id": "4bb2af7d4eef271f",
+    "kind": "paper",
+    "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+    "summary_en": "When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell the candidates apart on merit and no rank label, in which a byte-identical copy of one source is rotated through all six slots. On one OpenAI model deployment (gpt-5-5, temperature 0.7, low reasoning effort), the source in the first slot was cited in 0.4881 [0.4593, 0.5139] of answers, with 1,008 answers per slot, against 0.0982 in the last slot, a gap of 39.0 percentage points [35.9, 42.1]. The curve reached its lowest value at the fourth slot, 0.0625, and recovered weakly at the sixth, so it is not monotone. A context slot is not a search rank, and the result holds for one model in one controlled setting; the OpenAI deployment has since been retired, so these runs cannot be repeated on it. Intervals are 95 percent, from a bootstrap over entities.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45621",
+        "external_id": "2612.45621"
+      }
+    ],
+    "actors": [
+      "Soroush Mehri",
+      "Mehrdad Mehrbod",
+      "Mojtaba Ebadi",
+      "Maziar Gomrokchi"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219638Z",
+    "dedup_keys": [
+      "arxiv:2612.45621",
+      "title:aeo and context controlled for geo measurements model one priors selection slot source"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  },
+  {
+    "id": "bafc508efbd692c5",
+    "kind": "paper",
+    "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+    "summary_en": "When people navigate together, they acquire knowledge from the environment and communicate through language to build a shared mental model of it. How they do so when neither knows where the other is remains understudied, particularly outdoors. To study this setting, we developed GATOR (Guide and Tourist Outdoor Race), a 2-player game set in a virtual, street-level environment of Manhattan. A guide, who can see the route, must lead a tourist, who cannot, to a destination within 8 minutes, communicating only through text chat. We collected 475 rounds of the game from 154 participants in two phases. In the first phase (400 rounds), we annotated the chat messages by type and used logistic regression and SHAP values to relate conversation features to how quickly, if at all, the players succeeded. Features from the first 90 seconds of a game already predict its outcome better than a naive baseline. Faster games are associated with more references to landmarks, longer messages, and tourists who acknowledge the guide's instructions. Combining these results with a qualitative analysis, we identify three key components of successful conversations: descriptive language, asking for clarification before taking action, and active participation, such as responding promptly. In the second phase (75 rounds), we instructed players to follow these strategies, and the success rate was 78%, compared to 66% in the first phase. Our findings can inform the design of AI agents that navigate collaboratively with people, as well as future data collection for vision and language navigation.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45603",
+        "external_id": "2612.45603"
+      }
+    ],
+    "actors": [
+      "Kourosh T. Baghaei",
+      "Dieter Pfoser",
+      "Antonis Anastasopoulos"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219574Z",
+    "dedup_keys": [
+      "arxiv:2612.45603",
+      "title:collaborative conversations gator makes navigation successful what"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  },
+  {
+    "id": "8f1ba4a293e17041",
+    "kind": "paper",
+    "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+    "summary_en": "What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution strategies of large language models (LLMs) when accuracy is near its ceiling. On 200 procedural mathematics problems, gemini-4-hydrogen produces correct answers with complete derivations on all 200 problems at each of five cumulative lesson levels. Yet a lesson averaging 321 additional prompt tokens, with no request for brevity, reduces generated tokens by 22.71%, wall-clock latency by 22.52%, and written length by 23.60%. We extend the evaluation to gpt-6-luna, gpt-6.1-terra, and qwen3.8-flash, comparing each model with its own baseline on the same problems. All 4,000 responses across four models and five levels were completed without truncation. Teaching can correct errors, improve efficiency on problems already solved correctly, and help models notice mathematical structure. On pattern waiting-time problems, all 83 baseline solutions that began with Markov equations shifted to an overlap-based martingale approach after a lesson covering problem variants. Lesson scope matters. Guidance limited to one-dimensional integrals increased generation on two-dimensional simplex problems for all four models, while overly broad guidance could cost more prompt tokens than it saved in generation. In two-fold cross-validation, tailoring lessons to the model, topic, and problem level yielded greater total token savings than any uniform lesson level for each model. Relative to no instruction, the savings were 14.92% for gemini-4-hydrogen, 21.30% for gpt-6-luna, 16.85% for gpt-6.1-terra, and 39.16% for qwen3.8-flash.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45520",
+        "external_id": "2612.45520"
+      }
+    ],
+    "actors": [
+      "Yiwei Liu"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219319Z",
+    "dedup_keys": [
+      "arxiv:2612.45520",
+      "title:answer capable education every for gifted improves llms right sparse teaching what when"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  },
+  {
+    "id": "48a970975fe40ab9",
+    "kind": "paper",
+    "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+    "summary_en": "Language models are increasingly used as judges of whether a text carries new information, or originality. We report ten preregistered experiments on such LLM-as-a-judge novelty scores, built on a bank of true, unpublished quantitative findings whose absence from the web holds by construction. When surface specificity is matched, a forced-choice judge separates generic claims from genuinely novel ones: 0.9265 [0.8897, 0.9583] on 102 pairs; 0.8785 [0.8415, 0.9138] on 143 pairs with a different judge pair, a run that missed its preregistered precision target; and 0.9271 [0.8896, 0.9604] on 60 answers from a consumer chat interface. Two failures follow. First, a precision cue moves the judge: adding an invented two-decimal value and a 95 percent confidence interval to a claim, without changing what it asserts, raises the share of the 60 chat answers that a single-claim score classifies as novel from 0.60 to 0.95 (paired change +0.3500 [0.2333, 0.4667]), and moves a pairwise score measured against generic references by +0.2063 [0.1521, 0.2667]. Second, obscurity is not novelty: a score that asks how many practitioners already know a claim ranks invented findings above real ones (AUC 0.3276 [o.2809, 0.3778], 143 items per class), although the same score separates real findings from generic text (AUC 0.8735 [O.8570, 0.8893]); the pairwise score is at chance on real vs. invented. Two models told to write authoritative expert copy answering questions they could not know were correct in 0 of 71 answers and committed to a specific value in 52, and of the propositions a model wrote from five search results, 0.5797 [0.5316, 0.6263] (240 of 414) were traced to a quoted line in those results, judged on titles and snippets only, with only 7 of 60 passages fully supported. Telling new from generic and true from invented are different tasks; these judges address only the first. Intervals are 95 percent.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45628",
+        "external_id": "2612.45628"
+      }
+    ],
+    "actors": [
+      "Soroush Mehri",
+      "Mehrdad Mehrbod",
+      "Mojtaba Ebadi",
+      "Maziar Gomrokchi"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219734Z",
+    "dedup_keys": [
+      "arxiv:2612.45628",
+      "title:and judge judges language model moves not novelty novelty obscurity preregistered presentation tests the"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  },
+  {
+    "id": "df4f973e56066de3",
+    "kind": "paper",
+    "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+    "summary_en": "Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thinking. On 100 theorems sampled twice, Qwen3-4B-Thinking-2507 produced 152 valid proofs in 200 attempts per condition. Steering toward contradiction raised valid contradiction proofs from 28.0% to 38.5% at a cost of 31% more tokens. Among 131 jointly valid pairs, 11 switched from no contradiction to using it for the main claim, and none in reverse. Replaying steered drafts without edits preserved most of the shift. Ministral 3 8B partially replicated the shift on 200 additional theorems. In a post hoc comparison of the 149 theorems with all four proofs available, contradiction use rose by 13.4 percentage points in Qwen and 14.8 in Ministral. Across all 200, valid contradiction proofs rose from 25 to 42 in Qwen but only from 24 to 26 in Ministral, whose total valid proofs fell from 95 to 67. On 25 new C++ graph problems, we used the same scoring rule to suppress BFS, with or without promoting DFS. Each edit switched five passing solutions from BFS to DFS.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.45557",
+        "external_id": "2612.45557"
+      }
+    ],
+    "actors": [
+      "Hongnian Huang",
+      "Tung-Ling Li",
+      "Hongliang Liu"
+    ],
+    "published_at": "2026-12-30T05:00:00Z",
+    "first_seen_at": "2026-12-30T07:27:48.219423Z",
+    "dedup_keys": [
+      "arxiv:2612.45557",
+      "title:can change choice language model single steering strategy token with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.846,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.154
+    }
+  }
+]
