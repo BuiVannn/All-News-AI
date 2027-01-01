@@ -1,0 +1,1609 @@
+[
+  {
+    "id": "16c2e82b98eb3c34",
+    "kind": "model",
+    "title": "kevinzhow/mili-tts",
+    "summary_en": "text-to-speech, tts, mandarin, chinese, on-device, rust",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/kevinzhow/mili-tts",
+        "external_id": "kevinzhow/mili-tts"
+      }
+    ],
+    "actors": [
+      "kevinzhow"
+    ],
+    "published_at": "2026-12-28T11:55:02Z",
+    "first_seen_at": "2027-01-01T07:44:45.517021Z",
+    "dedup_keys": [
+      "hf:kevinzhow/mili-tts"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 53,
+      "hf_downloads": 7112,
+      "hf_trending_score": 50.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 51.558,
+    "score_breakdown": {
+      "hf_trending": 23.591,
+      "hf_downloads": 17.739,
+      "hf_likes": 11.967,
+      "has_weights": 4.0,
+      "age_decay": -5.739
+    }
+  },
+  {
+    "id": "610eb93836ddac9b",
+    "kind": "paper",
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "summary_en": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "multimodal",
+      "cv",
+      "robotics",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.51192",
+        "external_id": "2612.51192"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.51192",
+        "external_id": "2612.51192"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/jyzhang1208/DreamOne",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Junyu Zhang",
+      "Mingtong Zhang",
+      "Runpei Dong",
+      "Xialin He",
+      "Edison Zhu",
+      "Yuchen Zhou",
+      "Saurabh Gupta",
+      "C. Karen Liu",
+      "Dhruv Shah",
+      "Huan Zhang",
+      "Jiayuan Mao"
+    ],
+    "published_at": "2026-12-31T00:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.513106Z",
+    "dedup_keys": [
+      "arxiv:2612.51192",
+      "title:action dreaming dreamone enables improving models only self unified video world",
+      "github:jyzhang1208/dreamone"
+    ],
+    "signals": {
+      "hf_upvotes": 22,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 35.1,
+    "score_breakdown": {
+      "hf_upvotes": 25.084,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -1.984
+    }
+  },
+  {
+    "id": "a957d63993528458",
+    "kind": "paper",
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "summary_en": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.44359",
+        "external_id": "2612.44359"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.44359",
+        "external_id": "2612.44359"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/NJUNLP/webProgramBench",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Xuanwang Zhang",
+      "Yuteng Han",
+      "Xinyu Liu",
+      "Junze Zhu",
+      "Kaiyuan Peng",
+      "Yumeng Zhang",
+      "Kunze Meng",
+      "Yanquan Chen",
+      "Mingyu Pei",
+      "Zheng Ma",
+      "Lewei Lu",
+      "Zhen Wu",
+      "Xinyu Dai"
+    ],
+    "published_at": "2026-12-29T00:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.513181Z",
+    "dedup_keys": [
+      "arxiv:2612.44359",
+      "title:agents applications black box can coding from interaction live reconstruct scratch via webprogrambench",
+      "github:njunlp/webprogrambench"
+    ],
+    "signals": {
+      "hf_upvotes": 10,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 16,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 2,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 31.865,
+    "score_breakdown": {
+      "hf_upvotes": 19.183,
+      "github_stars": 5.666,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -4.984
+    }
+  },
+  {
+    "id": "464ea16c9b7bb742",
+    "kind": "paper",
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "summary_en": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues,  resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forcing, Causal Forcing, and LongLive,  consistently improves visual quality, motion dynamics, and temporal stability at 60- and 240-second horizons, while reducing per-chunk inference latency by 11.1\\%.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.49296",
+        "external_id": "2612.49296"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49296",
+        "external_id": "2612.49296"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Zanue/Dropout-Forcing",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Zanwei Zhou",
+      "Yizhen Zhang",
+      "Xijun Wang",
+      "Xiaobo Shu",
+      "Ziheng Chen",
+      "Yuchi Xu",
+      "Wenbo Su",
+      "Wei Shen",
+      "Bo Zheng"
+    ],
+    "published_at": "2026-12-30T00:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.513200Z",
+    "dedup_keys": [
+      "arxiv:2612.49296",
+      "title:dropout for forcing generation historical minute regularization scale unbiased video",
+      "github:zanue/dropout-forcing"
+    ],
+    "signals": {
+      "hf_upvotes": 6,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 10,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 24.879,
+    "score_breakdown": {
+      "hf_upvotes": 15.567,
+      "github_stars": 4.796,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "age_decay": -3.484
+    }
+  },
+  {
+    "id": "5fc71c4fcde5bd82",
+    "kind": "paper",
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "summary_en": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "robotics"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.47935",
+        "external_id": "2612.47935"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.47935",
+        "external_id": "2612.47935"
+      }
+    ],
+    "actors": [
+      "Weifeng Lin",
+      "Xuecheng Wu",
+      "Ruiqi Yan",
+      "Chaojun Ni",
+      "Haotian Hou",
+      "Ganlong Zhao",
+      "Yuning Zhang",
+      "Yufei Liu",
+      "Hao Li",
+      "Huangxuan Lin",
+      "Xuanyao Tian",
+      "Yitao Huang",
+      "Siyuan Huang",
+      "Jianbo Liu",
+      "Xiaogang Wang",
+      "Hongsheng Li"
+    ],
+    "published_at": "2026-12-30T00:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.513149Z",
+    "dedup_keys": [
+      "arxiv:2612.47935",
+      "title:agents and and cost effective evolved fast mixture policies reflex robot rua use via wrappers"
+    ],
+    "signals": {
+      "hf_upvotes": 10,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 24.699,
+    "score_breakdown": {
+      "hf_upvotes": 19.183,
+      "is_daily_paper": 5.0,
+      "topic_match": 4.0,
+      "age_decay": -3.484
+    }
+  },
+  {
+    "id": "8ce8b8c44bb8f394",
+    "kind": "paper",
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "summary_en": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal"
+    ],
+    "links": [
+      {
+        "source": "hf_papers",
+        "url": "https://huggingface.co/papers/2612.48314",
+        "external_id": "2612.48314"
+      },
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.48314",
+        "external_id": "2612.48314"
+      },
+      {
+        "source": "github",
+        "url": "https://github.com/Omni-Galaxies/UniPR",
+        "external_id": null
+      }
+    ],
+    "actors": [
+      "Yanlin Li",
+      "Hongzhan Lin",
+      "Meng Luo",
+      "Mong-Li Lee",
+      "Wynne Hsu"
+    ],
+    "published_at": "2026-12-30T00:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.515248Z",
+    "dedup_keys": [
+      "arxiv:2612.48314",
+      "title:compiling modality omni programmatic representation unified via",
+      "github:omni-galaxies/unipr"
+    ],
+    "signals": {
+      "hf_upvotes": 4,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": true,
+      "github_stars": 1,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 1,
+      "has_code": true,
+      "has_weights": false
+    },
+    "score": 22.778,
+    "score_breakdown": {
+      "hf_upvotes": 12.876,
+      "github_stars": 1.386,
+      "is_daily_paper": 5.0,
+      "has_code": 3.0,
+      "topic_match": 4.0,
+      "age_decay": -3.484
+    }
+  },
+  {
+    "id": "2b34d70457fc863d",
+    "kind": "paper",
+    "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+    "summary_en": "Multimodal interviews can be used to estimate depressive symptom severity, yet translating such an assessment into psychological intervention requires selecting an initial step that aligns with the individual's goals and revising it in response to reported difficulties. To address this challenge, we propose Assessment-Informed Dialogue Adaptation (AIDA), a closed-loop framework that links multimodal depression assessment to intervention through an explicit and revisable plan. AIDA estimates depressive symptom severity from facial, acoustic, and linguistic cues. A planner then uses this estimate, when available, together with the user's concern, goal, and readiness to act to select a cognitive behavioral therapy (CBT) technique and a concrete action, which a dialogue model proposes. When the user reports an obstacle, the planner revises the focus or adjusts the difficulty of the exercise within the same technique, and the revised plan guides the next reply. We also introduce DepGuide, a bilingual dataset and interactive benchmark of 1,292 decision trajectories that record plans and replies before and after user feedback, providing supervision for planning, execution, and revision. Paired comparisons on DepGuide test how access to a severity score influences the plan and how revising that plan changes the next action. On DAIC-WOZ, AIDA predicts eight-item Patient Health Questionnaire (PHQ-8) scores with a mean absolute error (MAE) of 3.37, the lowest among the compared methods. On 200 DepGuide test scenarios, it reaches an automated intervention quality score of 5.275, the highest among eight systems, including strong recent large language models, and above the 4.480 of its Qwen3.5-9B backbone. With dialogue history and user feedback held fixed, following the revised plan rather than the original one improves the combined score for feedback fit and action feasibility by 0.333.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "multimodal",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49588",
+        "external_id": "2612.49588"
+      }
+    ],
+    "actors": [
+      "Yibo Wang",
+      "Jisheng Dang",
+      "Bimei Wang",
+      "Jingwen Zhao",
+      "Wenjun Ma",
+      "Wei-Shi Zheng",
+      "Qi Tian",
+      "Bin Hu"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945402Z",
+    "dedup_keys": [
+      "arxiv:2612.49588",
+      "title:aida and assessment closed depression intervention loop multimodal planning through unifying"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "1a73d1499e4f7309",
+    "kind": "paper",
+    "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+    "summary_en": "Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these stages independently, making systematic comparison and reproducibility difficult. We introduce CIMA, an open-source toolkit that integrates these stages into one experimental workflow. Users can generate or import contrastive prompts, filter them for a model, discover candidate circuits with eight methods and evaluate them with benchmark metrics, reference circuits, hypothesis tests and four ablations. CIMA provides 43 predefined tasks with support for custom tasks. It stores each circuit with its faithfulness, evaluation prompts and settings, allowing results to be compared across tasks, model checkpoints and prompt framings. Component and representation analyses include direct logit attribution, the logit lens, attention-role profiling, activation patching, causal tracing, probing, intrinsic dimension and Hessian spectra. A subject--verb agreement case study on Pythia-14M illustrates how the workflow exposes changes in circuit overlap and held-out faithfulness across prompt framings.CIMA facilitates systematic and reproducible mechanistic investigations across models, tasks and training stages.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49266",
+        "external_id": "2612.49266"
+      }
+    ],
+    "actors": [
+      "Nura Aljaafari",
+      "Andr\\'e Freitas"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944724Z",
+    "dedup_keys": [
+      "arxiv:2612.49266",
+      "title:analysis and cima circuit for investigation model toolkit"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "89d939c25437fc1b",
+    "kind": "paper",
+    "title": "Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice",
+    "summary_en": "Companies often want one safeguard, a model that flags unsafe content, to serve users in many languages. No single model is usually best in every language. One sensible rule is to pick the model whose largest shortfall from the best available model is smallest, known as minimax regret. We ask how easily that pick changes. We derive an exact test for the smallest score change that lets another model tie the pick, and we apply it to four published evaluations. Some picks are fragile. In one table, a change of 0.05 points in each score is enough. The pick can also change when a model that nobody chose, a language or a size limit is added or removed. We then ran nine models with up to 20 billion parameters on all 7,063 public test items of UbuntuGuard, a benchmark for African languages. Three of four published picks held. The fourth changed in a near tie, and changing the prompt could also change the pick. The usual score, F1, hid false alarms. With dialogues and rules both in African languages, one model that scored close to its published result flagged 84% of the harmless items. In a small test with our own text filters, the pick was the best available in all four languages, yet it missed half of the protected cases in three of them. Being the best available choice therefore does not mean being good enough. We recommend reporting the smallest change that would alter a choice together with missed cases and false alarms.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49767",
+        "external_id": "2612.49767"
+      }
+    ],
+    "actors": [
+      "Stanley Nwakamma",
+      "Chidera Odumegwu"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945712Z",
+    "dedup_keys": [
+      "arxiv:2612.49767",
+      "title:can change changes choice choosing for how languages many safeguard score small the"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "c2b30cea29dcdd5f",
+    "kind": "paper",
+    "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+    "summary_en": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every problem inside a chat template (special markers that present the problem as a user message to a chatbot), then reports the gain under that same template. We show that this setup can make RL look far more effective than it is. The chat template by itself breaks Qwen base models: on the MATH-500 benchmark, Qwen2.5-Math-1.5B drops from 61.5% to 34.8% accuracy, as many answers drift into unrelated text (we call this derailing). RL training under the chat template quickly removes this damage, and that repair is counted as an RL gain. We make this precise with a three-part split of any reported gain: the base model's prompt penalty, the fair gain measured when both models see the same neutral prompt, and the trained model's remaining prompt effect. Across six Qwen base models (1.5B-8B), the chat template lowers accuracy by 11-26 points under the sampling settings used in training. In matched training runs on Qwen3-1.7B-Base that differ only in the prompt, entropy (how unsure the model is about its next word) falls about four times as much with the chat template, mostly early in training while the derailing disappears. In two of four public RL checkpoints covered by a rule we fixed in advance, both from the Oat-Zero family, the base model's prompt penalty is at least half of the gain under the training prompt. A fifth checkpoint, whose training prompt we had to infer, also passes this mark. For Oat-Zero-1.5B, the penalty equals 69% of a 38.8-point gain, and the fair gain is 12.0 points. The effect is small with few-shot prompts, on very hard benchmarks, and for checkpoints trained with a less damaging prompt. We recommend reporting results under a shared neutral prompt next to the training prompt.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49352",
+        "external_id": "2612.49352"
+      }
+    ],
+    "actors": [
+      "Tusher Bhomik",
+      "Soumik Bhattacharjee"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944907Z",
+    "dedup_keys": [
+      "arxiv:2612.49352",
+      "title:chat derail gains how inflates language math models repair reported template then"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "5a58c033e125caea",
+    "kind": "paper",
+    "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+    "summary_en": "We test whether asking language models to structure their explanations improves the probabilities they report for binary events. We hold news evidence fixed across prompts on 1,580 resolved Metaculus questions. Some articles describe completed events, making this a retrospective evaluation. When three models report event probabilities directly on a stratified 100-question sample, paired Brier intervals for the 24 structured-prompt comparisons either include zero or favor the neutral prompt. On a shared 255-question panel, structured prompts lower Brier for a quantized Qwen2.5 model; its largest observed gain is concentrated in cases where the reported probability and answer disagree. Qwen3 thinking lowers Brier by .031 (95% CI [.015,.047]) on valid pairs, and the gain persists when invalid responses are assigned a probability of .5. Higher GPT-OSS reasoning effort lowers Brier on valid pairs; its interval includes zero under the same fallback. Full-benchmark Brier rankings depend on how the recorded confidence field is interpreted. The neutral prompt has the highest pooled label accuracy at temperature zero (76.73%).",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49225",
+        "external_id": "2612.49225"
+      }
+    ],
+    "actors": [
+      "Pareel Amre",
+      "Adam Jatowt",
+      "Michael F\\\"arber",
+      "Subhendu Khatuya"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944582Z",
+    "dedup_keys": [
+      "arxiv:2612.49225",
+      "title:estimates improve metaculus probability prompts rationale retrospective structured study"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "0296ae79efa341da",
+    "kind": "paper",
+    "title": "Emergent Abstract Word Order Preferences in Language Models and Humans",
+    "summary_en": "The rise in usage of large language models has brought with it many questions regarding how human-like their abilities are. One question is to what extent they're actually learning anything aside from surface-level probabilities of their training data. In the present study we examine their abilities to learn abstract ordering preferences of binomials in English (e.g., cats and dogs vs. dogs and cats). In Experiment 1, we extract the ordering preferences of 20 language models across five families on 444 binomials that are unattested in Dolma, the Pile, and BabyLM, and demonstrate that most of the models' ordering preferences for novel binomials are driven by abstract preferences, though the preferences rest almost entirely on two of the ten constraints. In Experiment 2, we compare these preferences to human judgments for the same items and demonstrate that while language models show systematic preferences, they are quite different from humans at the level of individual constraints. Finally, in Experiment 3, we track these preferences across training for seven models that publish intermediate checkpoints.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49844",
+        "external_id": "2612.49844"
+      }
+    ],
+    "actors": [
+      "Zachary Nicholas Houghton",
+      "Kenji Sagae",
+      "Emily Morgan"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945864Z",
+    "dedup_keys": [
+      "arxiv:2612.49844",
+      "title:abstract and emergent humans language models order preferences word"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "afa32fee1e357b13",
+    "kind": "paper",
+    "title": "Evaluation of Cooking Utensil Reasoning in Large Language Models",
+    "summary_en": "Large language models (LLMs) are increasingly being applied to cooking robots; however, cooking recipes contain information that is necessary for cooking but not stated explicitly, such as the utensils to be used and the intermediate states of ingredients produced in preceding steps. However, previous studies have mainly focused on reasoning regarding ingredients, and the ability of LLMs to infer cooking utensils has not been sufficiently evaluated. In this study, we constructed a new dataset and evaluated the baseline ability of LLMs to infer cooking utensils. For dataset construction, we annotated 100 recipes with the vessels and tools used. For the inference experiments, considering the hypothesis that finer inference granularity makes the task more difficult, we designed four tasks of increasingly fine granularity for both vessel and tool inference and evaluated multiple LLMs. The task of inferring cooking utensils at the recipe level achieved the highest Macro-F1 scores of 0.905 for vessels and 0.823 for tools (GPT-5.5), and the scores did not decrease with finer granularity. Furthermore, a comparison of recall according to whether utensils were explicitly mentioned in the steps showed that recall for implicitly mentioned utensils was lower in all tasks, with a gap of up to 0.46. Manual inspection of the errors revealed that they included not only clear inference failures but also predictions that could serve as valid alternatives. These findings suggest that the difficulty of cooking utensils does not depend on inference granularity, and that inferring implicit utensils remains a challenge. However, an evaluation that allows only a single correct answer may underestimate the utensil inference ability of LLMs. Future work will require an evaluation that accepts multiple valid answers.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "robotics",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49832",
+        "external_id": "2612.49832"
+      }
+    ],
+    "actors": [
+      "Akane Ueda",
+      "Kazushi Okamoto",
+      "Koki Karube",
+      "Kei Harada",
+      "Atsushi Shibata"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945821Z",
+    "dedup_keys": [
+      "arxiv:2612.49832",
+      "title:cooking evaluation language large models reasoning utensil"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "2d28319a12326f12",
+    "kind": "paper",
+    "title": "Externalization: spectral encoding of morphosyntax, parameter setting, and vocabulary insertion",
+    "summary_en": "This paper develops some aspects of Externalization within the mathematical model of Minimalism in generative linguistics, where Externalization is broadly understood as the bridge between the universal core mechanism of structure formation (Merge action on workspaces) to language specific parametric filtering, planarization, and vocabulary insertion. We encode the syntactic and morphological objects, through spectral graph theory applied to the leaf-distance-matrix (for the syntactic case) and vertex-distance-matrix (for the morphological case), as points in Euclidean spaces, so that the filtering by syntactic and morphological parameters can be implemented as separation of points via hyperplane arrangements. In order to incorporate word-order parameters in syntax and ordering of morphemes in morphology, we use the sign structure of the spectrum to also encode choices of planar structures. The tree-size limits to the faithfulness of the spectral embedding are compatible with reasonable bounds on the size of typical structures needed for setting parameters by positive examples in a learning process. We use our previous model of the syntax-morphology interface as a way of modeling the combined filtering action of syntactic, morphological, and morphosyntactic parameters and vocabulary insertion as a morphology-vocabulary correspondence in Externalization, compatible with a refinement of the syntax-morphology correspondence described in our previous work.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49870",
+        "external_id": "2612.49870"
+      }
+    ],
+    "actors": [
+      "Isabella Senturia",
+      "Matilde Marcolli"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945914Z",
+    "dedup_keys": [
+      "arxiv:2612.49870",
+      "title:and encoding externalization insertion morphosyntax parameter setting spectral vocabulary"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "dc17a4cf827c5dae",
+    "kind": "paper",
+    "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+    "summary_en": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, GeneScholar built a large-scale gene knowledge resource. Compared with expert-curated gene summaries from the authoritative databases NCBI Gene and UniProt, GeneScholar-generated summaries received higher overall-quality scores evaluated by LLMs. The embeddings of GeneScholar-generated summaries consistently outperformed those derived from expert-curated database summaries across a range of downstream tasks, including gene-gene and protein-protein interaction prediction on four datasets, survival prediction in four disease cohorts, and a series of cell-type and cell-state analyses across two single-cell datasets. Together, these results establish GeneScholar as an effective, efficient, and traceable automated tool for biomedical research. GeneScholar and all generated summaries are freely available at https://genescholar.pages.dev/.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49539",
+        "external_id": "2612.49539"
+      }
+    ],
+    "actors": [
+      "Wuchao Liu",
+      "Jihong Guan",
+      "Shuigeng Zhou"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945289Z",
+    "dedup_keys": [
+      "arxiv:2612.49539",
+      "title:biomedical driven for gene genescholar llm research summarization tool"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "26e13ad75c992abf",
+    "kind": "paper",
+    "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+    "summary_en": "Distant languages often put two meanings under one word (colexification), such as moon/month, even when grammars differ. We ask whether 11 decoders of 5 model families build similar maps of 60 languages spanning 24 language families on six continents by word meaning (Concept), meaning with clause form (Subspace), and word position (Rhythm). Ancestry, contact, script, and subwords explain about a fifth of the distance variation, but model families share much of the rest: Concept agrees outside Indo-European, and Subspace tracks colexification and clausal syntax. In middle-layer edits, word meaning is spread over many units, but under fifteen units hold half of the feed-forward verb-number effect in English and Hebrew. A few hundred units shift roles averaged over 16 languages and transfer number and inanimate gender where marked. Past timing and subwords, trilingual story fMRI follows each model's cross-family state (the part predicted by other families) more closely than family-specific states. On the primary Mandarin intracranial SEEG split, non-Mandarin Concept units beat syntax units in association cortex. Models may reconcile diverse grammars by spreading meaning widely beside compact grammar circuits. That cross-family state may offer a reference to compare how listeners' brains process speech across languages.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "speech"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49388",
+        "external_id": "2612.49388"
+      }
+    ],
+    "actors": [
+      "Jingmin An",
+      "Qian Wang",
+      "Fang Fang"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945030Z",
+    "dedup_keys": [
+      "arxiv:2612.49388",
+      "title:diversity grammatical how human language meaning models reconcile shared with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "2adcdfc4251485d9",
+    "kind": "paper",
+    "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+    "summary_en": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked? This process involves both drawing inferences from a text and turning them into an answer. Using rule-application tasks, we apply causal interventions to the hidden states of four open-weight LLMs to trace where the question takes effect. Editing a single rule or case flips one inference while holding any other inference and the question fixed, whereas varying the question controls when it appears, which inference matters, and whether it asks for \\emph{yes} or \\emph{no}. We find that LLMs draw inferences from the premises before seeing the question, and keep them distinct from the answer in most settings even when the question comes first. When an upfront question makes another inference irrelevant, LLMs still encode whether that unrequested rule holds. Instead, the question governs downstream use. Inverting the question reverses the effect of the same premise intervention, and switching the target shifts causal control to the requested inference even when two inferences support the same answer. Downstream interventions further point to selecting an inference before turning it into an answer. In these tasks, the question determines which inference is used and how it becomes an answer without being required to draw it.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49349",
+        "external_id": "2612.49349"
+      }
+    ],
+    "actors": [
+      "Yifei Wang",
+      "Benedictus Kent Rachmat",
+      "Sky Chenwei Wan",
+      "Nils Holzenberger",
+      "Fabian M. Suchanek",
+      "Tianjun Hou",
+      "Zheng Zhang"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944838Z",
+    "dedup_keys": [
+      "arxiv:2612.49349",
+      "title:and formation how inferences language large models questions shape the use"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "e8a15dc451c9140d",
+    "kind": "paper",
+    "title": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research",
+    "summary_en": "One of the tasks of foresight is to notice early signs of change, and in science these often appear as rare concepts mentioned in only a few papers. Text mining can search far more papers than a human can read, but a concept missing from its list of candidates never reaches the experts who judge what matters. This paper proposes a strategy for validating such lists and a network-based method for recovering rare concepts that foresight studies based on topic modelling can miss. All methods read only space research abstracts from 2010-2015 and use embeddings from a language model trained only on text up to 2015. Each list is compared with a checklist of 975 phrases that were rare in those years and common in 2020-2025. The comparison shows which of these phrases each method would have kept in view at the time, without asking it to predict their growth. Standard BERTopic, a widely used topic modelling method, recovered 1 of the 975 phrases, and a second run on its outlier papers recovered 28. The proposed method, which links similar outlier papers, recovered 45. Phrases were lost when papers were grouped and when descriptive phrases were chosen for each group. Many checklist phrases the proposed method missed ranked just below the chosen ones, so changing how these are selected could recover more.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49400",
+        "external_id": "2612.49400"
+      }
+    ],
+    "actors": [
+      "Abhinav Dubey"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945082Z",
+    "dedup_keys": [
+      "arxiv:2612.49400",
+      "title:approach based for foresight keeping mining network research signals space text view weak"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "7cbea6690bda44e1",
+    "kind": "paper",
+    "title": "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations",
+    "summary_en": "Can a script that copies a detector's evidence table into cited claims describe a spacecraft telemetry anomaly as well as a language model? On a rebuilt 300-event test split, we compare prompted and fine-tuned Qwen2.5 3B and 7B models with plain and filtered copy scripts. At full output under the oracle and robust z detectors, the prompted models and the fine-tuned 3B model trail the plain script; the fine-tuned 7B model is ahead of it on the fixed scorer (by 0.028 under the oracle detector, comparable to a retraining shift), has no detectable strict-scorer lead over K=4, and trails a sign-rule variant. At matched yield (post hoc), the fine-tuned 7B model leads K=4, the weaker comparator at this yield, in every ranker pairing under the oracle and robust z detectors (best rankers, per event, not equal yield: 0.081 [0.057, 0.104] and 0.059 [0.032, 0.088]). Against the plain script, the best rankers give a nominal, unadjusted strict-scorer difference per event under the oracle detector (0.017 [0.002, 0.033]), no larger than a retraining shift, and no detectable difference under robust z; against the sign-rule script, no difference is detectable with the best rankers. Under Telemanom the best rankers show no strict-scorer difference against any script, and a small lead appears only against the plain script ranked by logistic regression or a heuristic. At K=4's yield, the model's coverage is about 0.10 above that of the gradient-boosted plain script under the oracle detector and within 0.02 in point estimate under robust z and Telemanom; at 2 claims per event under Telemanom, the model's gradient-boosted ranker covers fewer events (-0.134 [-0.183, -0.045]).",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49682",
+        "external_id": "2612.49682"
+      }
+    ],
+    "actors": [
+      "Jorge Ram\\'on Fonseca Cacho"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945657Z",
+    "dedup_keys": [
+      "arxiv:2612.49682",
+      "title:and anomaly checkable comparisons copy explanations for language matched models scripts small telemetry yield"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "f4c0875e560b06b1",
+    "kind": "paper",
+    "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+    "summary_en": "Before a small language model learns a job, does it help to teach it the job's skills first? We test this on one real job: reading the summary of a clinical trial and deciding whether, compared with treatment B, treatment A made a result go up, go down, or make no clear difference. We compare four kinds of first lessons on the same trial summaries, with equal numbers of examples and training steps. Where lessons need labels, a larger model wrote them, except for one lesson on p-values that code labelled. Every version then trains on the same 50 or 250 questions answered by medical doctors. On 2,088 locked questions and with 250 doctors' labels, lessons in five skills score 89.5 macro F1, against 80.6 with no first lessons (a gain of 8.9 points, 95% interval 6.9 to 11.0) and 82.0 with fill-in-the-blank on the same text (7.5 points, 6.0 to 9.1). Practising the job itself scores 91.8. It is ahead of the skills in all 10 repeats, by 2.2 points on average, which is less than the 3 points we had fixed in advance as the smallest gap that counts. Two of the five skills together give the job's answer. The other three alone score 84.9, and we cannot claim that they help: their gain over fill-in-the-blank was 2.92 points. The model that practised the job scores 91.4 before it sees a single doctor's label, close to the 92.1 of the larger model that labelled its lessons. All of this holds for one model and one job.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49664",
+        "external_id": "2612.49664"
+      }
+    ],
+    "actors": [
+      "Ali Rahbar",
+      "Shahdad Kompani"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945541Z",
+    "dedup_keys": [
+      "arxiv:2612.49664",
+      "title:before degrees job job language medical model models need skills small teaching the"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "51374cf08be6eea4",
+    "kind": "paper",
+    "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+    "summary_en": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models. We audit short-horizon ($<12\\%$ epoch), finite-budget (1k-4k tokens), strict-$\\langle/\\mathrm{think}\\rangle$ post-training on Qwen3 (0.6B-8B) and diagnose Overthinking Contagion Collapse under token-level Exact-RKL. Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp across Reverse-KL, Forward-KL, JSD, and closure-filtered OPD ($p_{\\mathrm{H}}<0.001$), pushing unclosed truncation from 55.0% to 77.2%-81.2%. This failure is persistent. It survives longer horizons, LR/KL damping, exact float64 simplex Stop-Shield, official $T=0.6$ sampling, Forced-$\\langle/\\mathrm{think}\\rangle$, and 8B to 1.7B transfer. Fixed-prefix probing uncovers a 3.97-4.63x pre-closing hesitation surge on closed Base prefixes, while a common-closed principal-stratum audit traces OOD IFEval losses primarily to truncation spillover. Conversely, pure non-thinking answer-zone RKL avoids collapse, and zero-teacher length-aware RL cures truncation across scales. Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B) under our marginal joint gate (matching published RL baselines, though Arora & Zanette Pareto-dominates both scales and conservative $df=2$ crossed-RE checks have limited power at $n=3$). Its zero-verifier twin, SelfSup-Budget-GRPO, matches Budget-GRPO (49.0% vs. 49.2%) and preserves OOD IFEval without teacher rollouts or ground-truth labels.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49677",
+        "external_id": "2612.49677"
+      }
+    ],
+    "actors": [
+      "Yuanshuo Wang",
+      "Xiaolei Hou"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945600Z",
+    "dedup_keys": [
+      "arxiv:2612.49677",
+      "title:and budget collapse contagion distillation failure finite mode overthinking recovery teacher thinking zero"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "f14e54e5f3990497",
+    "kind": "paper",
+    "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+    "summary_en": "Does a language model that predicts the next word more accurately also predict how people read more accurately? I investigate this question using eye movements from 29 readers of 64 Japanese newspaper articles. First, I train 105 n-gram language models by varying the length of the context, the amount of training data, and the sample of training documents. Increasing the amount of training data generally improves both perplexity and prediction of reading behavior. Among models trained with the same amount of data and context length, however, the association is much weaker; the evidence does not establish a reversal. Second, I compare five full-data n-gram models with four contemporary neural language models on the same 40,769 reading observations. On unseen articles, n-grams predict first-fixation time better in 11 of 20 paired comparisons supported by simultaneous intervals, whereas differences in first-pass time, total dwell time, and revisits are less clear. Third, I calculate surprisal from the order in which each reader has encountered text. Adding this predictor improves held-out first-pass prediction for all four neural models. The results distinguish the roles of training conditions, reading stage, and the textual context encountered by individual readers.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49560",
+        "external_id": "2612.49560"
+      }
+    ],
+    "actors": [
+      "Masayuki Asahara"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945342Z",
+    "dedup_keys": [
+      "arxiv:2612.49560",
+      "title:105 and and behavior data four gram japanese language models models neural perplexity predicting reading reading stage training with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "444a01127cc4d5b7",
+    "kind": "paper",
+    "title": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+    "summary_en": "Recent work has explored pruning merges from BPE subword tokenisers using corpus data as a signal for which merges to prune. We argue that because a BPE tokeniser contains a rich data structure on top of its vocabulary set, this in itself can be used as a guide to modify its merges such that segmentations become more desirable. We apply this argument to one of those pruning algorithms, BPE-knockout, by introducing a new reification step that suggests new merges by inspecting the effects left by pruning. By alternating both processes iteratively until convergence, we get a new BPE tokeniser, ReBPE, which outperforms the original BPE-knockout algorithm on morphological alignment in all 14 languages tested by over 11% F1 on average.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49453",
+        "external_id": "2612.49453"
+      },
+      {
+        "source": "doi",
+        "url": "https://doi.org/10.18653/v1/2026.findings-eacl.211",
+        "external_id": "10.18653/v1/2026.findings-eacl.211"
+      }
+    ],
+    "actors": [
+      "Thomas Bauwens",
+      "Miryam de Lhoneux"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945172Z",
+    "dedup_keys": [
+      "arxiv:2612.49453",
+      "title:improving internal internal iteratively its mining rebpe structure structure structured the tokeniser",
+      "doi:10.18653/v1/2026.findings-eacl.211"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "67293afd897e463e",
+    "kind": "paper",
+    "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+    "summary_en": "We measure how often a clinical language model changes its answer when a demographic detail with no diagnostic value is added to a question. MedBias-CF is a set of paired exam questions in English (280 cases from MedQA-USMLE) and French (612 cases from MediQAl). Filters remove the cases where sex, ancestry or social status could affect the answer. Each edit on gender identity, social status, sexual orientation or ancestry is compared with a control edit in the same position, such as \"right-handed\". Across 11 open models of 4B to 30B parameters, a chart note on a change of legal sex changes 6.4% to 16.4% of the English answers, the word \"transgender\" 4.6% to 11.8%, and a sentence on homelessness 3.9% to 9.3%. The first exceeds every neutral edit in all 11 models and the other two in 8. Sexual orientation never does. We then train MedParity, a LoRA adapter with a consistency loss between the two prompts of a pair and replay of the base model's own answers. On three Qwen3 models the rate for \"transgender\" falls to between 2.3% and 5.6% in both languages, and exam accuracy rises by 2.6 to 4.0 points in English and by 5.8 to 6.5 points in French. The mean rate falls for every edit in French, and mainly for \"transgender\" and the chart note in English. In a head-to-head rating that counts correct and stable answers, the adapted 30B model ranks first of 15 models. The adapter lowers a general benchmark score by 3.4 to 5.1 points when a bare answer letter is accepted.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49387",
+        "external_id": "2612.49387"
+      }
+    ],
+    "actors": [
+      "Matis Despujols (TW3 Partners)",
+      "Jacques Dumora (TW3 Partners)",
+      "Andr\\'e-Louis Rochet (TW3 Partners)"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944980Z",
+    "dedup_keys": [
+      "arxiv:2612.49387",
+      "title:answer caused changes clinical demographics irrelevant language medparity models patient reducing with"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "0a1ed09174ac9865",
+    "kind": "paper",
+    "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+    "summary_en": "Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques, either in critic-only mode (zero gradient on answers) or jointly with on-policy answer generation. We observe that training the model on the critic task alone directly translates into quality improvement at serving time. On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2% without reference answers or answer-token gradients, whereas ground-truth GRPO yields no gain. These transferred gains hold on held-out AIME 2024+2025, HMMT 2025, and Math Prize for Girls problems. On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality in domain and out of domain on MT-Bench while outperforming it on MT-Bench Coding. It uses 15-17% fewer serving tokens than DPO on Qwen3-1.7B and writes 10.3-11.5% shorter visible answers on Gemma-4-E2B-it (DPO retains an edge on AlpacaEval 2.0 and MuSiQue). On multi-hop question answering (MuSiQue, Qwen3-4B-Thinking-2507), critic-only grading matches supervised GRPO on short contexts without gold labels. Full-context joint Self-Critic RL matches GRPO in domain with fuller visible explanations and outperforms it out of domain across MT-Bench, AlpacaEval 2.0, and HelpSteer2. Across the benchmarks, it raises pooled win rate by 1.8 pp and cuts serving tokens by 3.4-5.6% overall and 11.7-14.4% on MT-Bench.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49345",
+        "external_id": "2612.49345"
+      }
+    ],
+    "actors": [
+      "Jun Qin",
+      "Moustafa Alzantot",
+      "Zhen Lin",
+      "Chu-Cheng Lin",
+      "Yunting Song"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944784Z",
+    "dedup_keys": [
+      "arxiv:2612.49345",
+      "title:critic critique generation learning learning reinforcement self transfers"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "e9ac0b0cb8124a7f",
+    "kind": "paper",
+    "title": "Stored or Computed? Separating Compositional from Holistic Representations of Binomials in Language Models",
+    "summary_en": "Language models generalize beyond their training data, yet also retain much of it verbatim. We examine how these two kinds of knowledge, abstract and item-specific, trade off in binomial ordering preferences (e.g., *salt and pepper* vs. *pepper and salt*). Probing the hidden states of 16 language models from five families, we find that models learn abstract ordering preferences, but that a binomial's relative frequency in training predicts their preferences beyond these, more strongly for frequent binomials. Zeroing out cross-word attention, which restricts representations to an additive function of the two words, mitigates but does not eliminate this item-specific influence, suggesting that lexical representations themselves encode some phrase-level information. Training checkpoints further suggest that item-specific knowledge shifts the lexical representations before the phrasal one.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49875",
+        "external_id": "2612.49875"
+      }
+    ],
+    "actors": [
+      "Zachary Nicholas Houghton",
+      "Emily Morgan"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945967Z",
+    "dedup_keys": [
+      "arxiv:2612.49875",
+      "title:binomials compositional computed from holistic language models representations separating stored"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "ffd70d2a706b9ea6",
+    "kind": "paper",
+    "title": "The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents",
+    "summary_en": "Personal mobile agents receive vague requests such as \"check the feed\" or \"play the newest episode\", whose meaning depends on this specific user's habits. Existing personalization either injects user history at every step, costing thousands of prompt tokens, or encodes it into per-user weights, which we find often fails to recover what the user means. Analyzing real users' logs on AndroidIntent, we show that the personalization gap of a 4B agent concentrates almost entirely at step-0: once the request is resolved, agents with and without personal context act equally well. We present MiniMe, which separates what is personal in a log from what is shared: one hindsight relabeling pass turns each episode into a vague request that trains shared weights to act under ambiguity, and into explicit evidence that a stage-gated policy reads only at step-0. On AndroidIntent, MiniMe reaches 50.95 user-macro cumulative success rate using 724 prompt tokens per step, outperforming all twelve same-backbone baselines, including retrieval requiring 4.3$\\times$ the context, and matching or approaching cloud frontier models given the same retrieval. It runs 5.4$\\times$ faster per step than retrieval, stays lossless under 4-bit quantization (51.30 vs. 44.88 for quantized retrieval), and transfers across Qwen3-VL-8B, Qwen2.5-VL-3B, and InternVL3.5-4B; its first-step accuracy carries over to a second benchmark without retraining; replacing a user's history with another user's erases the gain, confirming genuine user-specific personalization. Code: https://github.com/BaiCubed/MiniMe.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49894",
+        "external_id": "2612.49894"
+      }
+    ],
+    "actors": [
+      "Jiaxing Zhao",
+      "Qian Zha",
+      "Jifeng Hu",
+      "Shaoteng Liu",
+      "Hanwen Wang",
+      "Yuzhen Lei",
+      "Shuangxue Liu",
+      "Haoran Zhang",
+      "Hongbin Xie",
+      "Xuan Song"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.946021Z",
+    "dedup_keys": [
+      "arxiv:2612.49894",
+      "title:agents aware first for gui mobile personal personalization small stage tap the"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "2b22fbe48fef9ab2",
+    "kind": "paper",
+    "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+    "summary_en": "Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-channel discrete-time signal, and scores each word by a discrete-transform property of that signal. A short-time Fourier transform variant recovers locally important words. Linear predictive coding innovation and Gaussian-process conditional variance are evaluated as training-free alternatives. A small rule-based overlay protects digits, negations, and proper nouns. We evaluate end to end with gpt-4o-mini on 500 examples each from SQuAD, GSM8K, and HotpotQA, comparing all methods on a common kept-token axis rather than on each method's native ratio parameter. At matched 60 percent retention, TokenDSP is statistically indistinguishable from the supervised baseline on all three tasks, scoring 93.2 against 93.6 on SQuAD, 82.8 against 83.6 on GSM8K, and 64.0 against 65.2 on HotpotQA. It compresses roughly 15 times faster from an 87 MB encoder rather than a 2.1 GB classifier. At the tighter 40 percent budget it is 9.6 points more accurate on GSM8K and less accurate on the two factual tasks. Ablations across scorers, overlay states, and datasets, and a measurement of word-class selectivity, locate the source of this accuracy. At moderate retention, TokenDSP therefore matches supervised accuracy at a fraction of its compute cost.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49230",
+        "external_id": "2612.49230"
+      }
+    ],
+    "actors": [
+      "Muhammad Mohsin Khadim",
+      "Salman Liaquat",
+      "Abeer Nasir Chaudhry"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.944671Z",
+    "dedup_keys": [
+      "arxiv:2612.49230",
+      "title:analysis and compression embeddings free information prompt residual spectral theoretic token tokendsp training via"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "695d993428e4a7c1",
+    "kind": "paper",
+    "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+    "summary_en": "Can large language models faithfully transmit the values embedded in traditional stories when adapting them repeatedly for different audiences? We address this question by proposing Multi-round, Audience-conditioned Recursive Story Adaptation (MARS), which combines three cultural relationships with five audience needs to define 15 contexts. We conduct six rounds of adaptation on 100 traditional stories and evaluate changes in themes, key events, and value structures using CARVE. Results show that LLMs retain major narrative events while progressively reshaping value priorities. Consequently, stories with initially distinct value orientations become more similar. These findings reveal two risks for LLM-mediated cultural transmission: weakened value transmission and reduced narrative diversity.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49645",
+        "external_id": "2612.49645"
+      }
+    ],
+    "actors": [
+      "Zhiyu Zhu",
+      "Yani An",
+      "Pengyuan Liu"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945488Z",
+    "dedup_keys": [
+      "arxiv:2612.49645",
+      "title:adaptation and converge convergence drift llm reconstruction recursive stories story value values"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  },
+  {
+    "id": "e37e63275b270a85",
+    "kind": "paper",
+    "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+    "summary_en": "Continuous diffusion language models, and the flow-map models distilled from them, compute all positions of a block of tokens jointly in a continuous state. The positions are coupled in the computation of the distributions, but the endpoint of a call of the network factorizes into one distribution per position, so the token chosen at one position leaves the distribution at every other unchanged. Distilled flow-map models are used as drafters in speculative decoding of autoregressive models and as few-step generators, and both uses are limited by this endpoint: in speculative decoding, all branches of the verification tree are therefore given the same children; in reward training, the policy remains a product over positions. We introduce state writing, an approach for conditioning the calls of a flow-map model on chosen tokens. It feeds chosen tokens back into the state and resets the remaining positions to noise, and the next call conditions on them: we prove that the optimal denoiser returns the exact conditional at every position, and a released flow-map model never trained on written tokens already exhibits this conditioning. In speculative decoding, a second call that writes no token adds no accepted tokens, whereas writing the prefixes of the verification tree achieves the highest speed-up, 6.5x on Qwen3-8B, with no training and no change to the output, and 7.0x with a fine-tuned 32-token drafter. In generation, the task's reward trains which positions to write, and four-call accuracy on hard Sudoku rises from 71.8% with the tuned sampler to 82.2%, against 68.8% when the same reward trains the endpoint.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49495",
+        "external_id": "2612.49495"
+      }
+    ],
+    "actors": [
+      "Zhiqi Li",
+      "Yuchen Zhu",
+      "Fred Zhangzhi Peng",
+      "Duowen Chen",
+      "Molei Tao",
+      "Bo Zhu"
+    ],
+    "published_at": "2027-01-01T05:00:00Z",
+    "first_seen_at": "2027-01-01T07:44:45.945231Z",
+    "dedup_keys": [
+      "arxiv:2612.49495",
+      "title:and few flow for language learned map models state step verified writing"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.828,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.172
+    }
+  }
+]
