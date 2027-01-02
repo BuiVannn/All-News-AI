@@ -1,0 +1,1499 @@
+[
+  {
+    "id": "1cab58716fbd006b",
+    "kind": "model",
+    "title": "arcee-ai/Neo-Flash-Base",
+    "summary_en": "text-generation, transformers, loopedafmoe2, custom_code",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+        "external_id": "arcee-ai/Neo-Flash-Base"
+      }
+    ],
+    "actors": [
+      "arcee-ai"
+    ],
+    "published_at": "2027-01-01T02:23:43Z",
+    "first_seen_at": "2027-01-02T07:19:39.817016Z",
+    "dedup_keys": [
+      "hf:arcee-ai/neo-flash-base"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 65,
+      "hf_downloads": 0,
+      "hf_trending_score": 65.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 43.899,
+    "score_breakdown": {
+      "hf_trending": 25.138,
+      "hf_likes": 12.569,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -1.808
+    }
+  },
+  {
+    "id": "6f24f85eeec7a0bc",
+    "kind": "model",
+    "title": "arcee-ai/Neo-Lite-Base",
+    "summary_en": "text-generation, transformers, afmoe, endpoints_compatible",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "hf_models",
+        "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+        "external_id": "arcee-ai/Neo-Lite-Base"
+      }
+    ],
+    "actors": [
+      "arcee-ai"
+    ],
+    "published_at": "2027-01-01T02:23:44Z",
+    "first_seen_at": "2027-01-02T07:19:39.817068Z",
+    "dedup_keys": [
+      "hf:arcee-ai/neo-lite-base"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 63,
+      "hf_downloads": 0,
+      "hf_trending_score": 62.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": true
+    },
+    "score": 43.528,
+    "score_breakdown": {
+      "hf_trending": 24.859,
+      "hf_likes": 12.477,
+      "has_weights": 4.0,
+      "topic_match": 4.0,
+      "age_decay": -1.808
+    }
+  },
+  {
+    "id": "bb21938ba713cb4e",
+    "kind": "paper",
+    "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+    "summary_en": "Weight-tied looped Transformers can solve a constraint problem at an intermediate step and later overwrite that solution. We study this trade-off on Sudoku, spanning-tree mazes, and unique-solution 3-SAT by separating fixed-round accuracy, post-solve retention, and verifier-halted solve rates. At width 96 under shared defaults, a single-stream model with a post-normalized candidate and a grouped linear gate (B-lin) exceeded an anchored decay baseline (A) by 7.8-39.8 percentage points at round 64 across eight evaluation suites and ten paired seeds, while removing the gate (B-0) lost round-64 accuracy only on mazes and 3-SAT and restricting late updates on frozen checkpoints recovered much of A's lost accuracy. However, selecting each architecture's configuration on validation accuracy at round 64 narrowed this gap: paired intervals included zero on all Sudoku and maze suites, whereas B-lin led on both 3-SAT suites across ten seeds (7 of 10 seeds positive; paired t-intervals spanning zero at round 64 before widening at round 256), with an unresolved out-of-distribution interval in the seven seeds excluded from ranking. Longer rollouts and wider backbones exposed further boundaries: by round 256 both selected maze models had lost accuracy (with a smaller mean decline for B-lin), and at width 256 the default ranking reversed on both 3-SAT suites across four of five seeds under a shared pilot learning rate (crossed bootstrap excluding zero; five-seed t-intervals spanning zero), while the width-96 gating gain over B-0 diminished. With exact verifiers across 16 restart attempts, pointwise paired intervals favored input symmetries over targeted latent perturbations in 55 of 56 comparisons, showing that fixed-depth readout, retention, and budgeted search impose distinct trade-offs.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49438",
+        "external_id": "2612.49438"
+      }
+    ],
+    "actors": [
+      "Luyuan Li"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034622Z",
+    "dedup_keys": [
+      "arxiv:2612.49438",
+      "title:and beyond depth drift gating helps looped small solutions training transformers when when"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "d23aad0b2ea7c8bb",
+    "kind": "paper",
+    "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+    "summary_en": "Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A central challenge is to identify which judgments will benefit from review, as an uncertain judgment may remain incorrect while an initially correct judgment may be overturned. We propose MONITOR, a lightweight metareasoning framework that allocates review according to its expected improvement in correctness. Trained on paired initial and reviewed outcomes, MONITOR predicts expected gains in correctness, accounting for both error correction and harmful revision. It scores judgments before invoking the reviewer and selects those with the highest predicted gains within a fixed review budget. Comprehensive experiments spanning LLM judgment and text classification demonstrate higher accuracy than routing and cascade baselines at matched review budgets. Across multiple benchmarks, MONITOR matches or exceeds full-review accuracy with substantially fewer strong-model calls.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49322",
+        "external_id": "2612.49322"
+      }
+    ],
+    "actors": [
+      "Yuchen Zhang",
+      "Yixiang Hong"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033884Z",
+    "dedup_keys": [
+      "arxiv:2612.49322",
+      "title:continuous deliberation event for judgment metareasoning oversight revision selective triggered"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "a3991bba28c8e6c5",
+    "kind": "paper",
+    "title": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+    "summary_en": "Speculative decoding faces a fundamental tension between drafting parallelism and inter-token causality. Autoregressive drafters preserve strong causality by conditioning each token on preceding ones at the cost of sequential latency, whereas block-parallel drafters achieve single-pass speed by predicting positions independently, causing acceptance to drop rapidly along the block. Bridging both remains challenging because strong causal conditioning requires sequential token decisions, forcing prior designs to sacrifice parallel speed or settle for weak dependencies. We present DLeap, which achieves both single-pass parallelism and strong causality by reformulating block-parallel drafting as candidate recall followed by parallel conditional context retrieval. Because one parallel backbone pass already captures most target tokens in a compact candidate pool per position, DLeap's Conditional Refinement Layer (CRL) queries the cached context in parallel across top candidate predecessors at all positions to re-rank each pool. A Role-Aligned Loss trains the drafter jointly from scratch, prioritizing candidate recall in the backbone and conditional accuracy in CRL. To avoid wasting target compute under high concurrency, DLeap pairs CRL's conditional probabilities with a lightweight Null Candidate probe for calibrated dynamic verification that truncates low-acceptance draft suffixes. Across dense and MoE targets up to 196B parameters, DLeap outperforms prior parallel and built-in drafters, reaching average speedups of up to 5.04x on Qwen3-8B and 2.67x on Qwen3.8-27B, peaking at 7.44x and 2.93x, while lifting high-concurrency mean speedup by up to 27%. Project resources and checkpoints are available at https://github.com/LAMDA-effML/DLeap.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49871",
+        "external_id": "2612.49871"
+      }
+    ],
+    "actors": [
+      "Hao-Cong Wu",
+      "Yu-Yang Qian",
+      "Song Yuan",
+      "Kunling He",
+      "Lanxiang Hu",
+      "Changyi Wan",
+      "Wuxun Xie",
+      "Daxin Jiang",
+      "Hao Zhang",
+      "Yibo Zhu",
+      "Peng Zhao"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036607Z",
+    "dedup_keys": [
+      "arxiv:2612.49871",
+      "title:conditional context decoding dleap parallel retrieval scaling speculative via"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "5973cfff747bfa17",
+    "kind": "paper",
+    "title": "Estimating and Certifying an LLM Judge's Order-Averaged Winner",
+    "summary_en": "A language model may change its verdict when we reorder the responses it judges. How should we sample orders to find the response with the highest mean score? On MT-Bench, balancing positions improved recovery of this winner by 15.5-40.7 percentage points over eight distinct random orders. Yet on five-choice CommonsenseQA, 40 balanced calls recovered Mistral-7B's winner in 98.59% of trials without once certifying it at 5% risk. Independent calls recovered it less often but certified it in 65.04% of trials. We separate the choice of orders from the way a sequential test receives their scores. Across three judges and two tests, replacing ten updates with one bounded average cost 26.03-41.45 extra evaluations. Balancing the orders changed the cost by less than half an evaluation. On matched MT-Bench pairs, balancing improved agreement with the exhaustive judge by 11.9-27.8 percentage points over independent sampling, but agreement with voters by only 0.1-5.8 percentage points. It also reinforced the judge's preferences where voters disagreed.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49882",
+        "external_id": "2612.49882"
+      }
+    ],
+    "actors": [
+      "Ibne Farabi Shihab",
+      "Sanjeda Akter",
+      "Mubina Asrafi"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036671Z",
+    "dedup_keys": [
+      "arxiv:2612.49882",
+      "title:and averaged certifying estimating judge llm order winner"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "e19a196402e81f2a",
+    "kind": "paper",
+    "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+    "summary_en": "Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equipment schedule, here for valves. For each equipment type and size, an agent must find the approved manufacturers in a specification, cite the pages that name them, and flag departures from the contractor's standard. We turn the application into a sandboxed practice environment, generate projects whose answers are written first, and build a reward with partial credit, an exact-match term, a citation rule and hard constraints, audited against scripted shortcuts. About an hour of LoRA training takes Inkling-2-Mini from 70.0% to 96.5% exact-cell accuracy on held-out generated projects, against 92.1% for Claude Sonnet 5.5, at about 1/18 of its inference cost. On 20 cells from four public manuals, the trained model reaches 79.4%, against 35.0% for the untrained model and 33.8% for Claude Sonnet 5.5. Without training, the same grader also improves the harness: its citation rule, applied as a filter, lifts Sonnet to 72.5% on real manuals and 96.1% on generated projects, and the untrained model to 78.8%, 0.6 points below the trained model (post hoc; 95% CI [-7.5, 8.6]), so the real-manual gain from training was mainly citation compliance. A filter recovers only cells whose content is already right: on generated projects, training keeps a 20.9-point lead over the filtered untrained model. A good grader is thus the objective for the whole system: the harness from day one, the weights where training matches the work. We outline how platforms could build, audit and improve such rewards. Training is per tenant: no customer's data trains a model that serves another customer. The real test is small; larger tests and ablations will follow.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "agent",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49334",
+        "external_id": "2612.49334"
+      }
+    ],
+    "actors": [
+      "Arbel Haiman",
+      "Ido Glanz",
+      "Matan Weksler"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033987Z",
+    "dedup_keys": [
+      "arxiv:2612.49334",
+      "title:app applications design every for gym llm real reward world"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "d3511993aadb5bdd",
+    "kind": "paper",
+    "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+    "summary_en": "Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous work on NTL detection by incorporating explainable machine learning (ML) techniques and evaluating emerging model architectures. Using a real-world dataset from the Hellenic Electricity Distribution Network Operator (HEDNO), we perform an in-depth analysis of consumption data collected from traditional meters. Beyond conventional models, we evaluate the potential of modern transformer-based architectures in capturing complex sequential trends in consumption. A key novelty of this work lies in its focus on explainability: we integrate Shapley values and Permutation Importance to interpret model predictions, offering actionable insights to utility providers and domain experts. Our experimental results demonstrate that ensemble models, particularly CatBoost, achieve strong performance in detecting NTLs, with confirmed NTL cases accounting for over 60% of the highest-risk customers when the number of customers inspected equals 10% of the number of confirmed NTL cases. Furthermore, we show that comparable predictive performance can be maintained using a reduced set of carefully selected features, enhancing both efficiency and explainability.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49254",
+        "external_id": "2612.49254"
+      },
+      {
+        "source": "doi",
+        "url": "https://doi.org/10.1016/j.segan.2026.102479",
+        "external_id": "10.1016/j.segan.2026.102479"
+      }
+    ],
+    "actors": [
+      "Nikolaos Pavlidis",
+      "Christos L. Athanasiadis",
+      "Vasileios Perifanis",
+      "Pavlos S. Efraimidis",
+      "Theofilos A. Papadopoulos"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033625Z",
+    "dedup_keys": [
+      "arxiv:2612.49254",
+      "title:detection explainable for learning loss machine non power systems technical",
+      "doi:10.1016/j.segan.2026.102479"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "bc8677c3a20a9812",
+    "kind": "paper",
+    "title": "Failed Jailbreaks Can Still Break Your LLM",
+    "summary_en": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49454",
+        "external_id": "2612.49454"
+      }
+    ],
+    "actors": [
+      "Chengzhi Martin Hu",
+      "Yan Scholten",
+      "Stephan G\\\"unnemann",
+      "Leo Schwinn"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034868Z",
+    "dedup_keys": [
+      "arxiv:2612.49454",
+      "title:break can failed jailbreaks llm still your"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "145ad37222a1b425",
+    "kind": "paper",
+    "title": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+    "summary_en": "Selective state-space models such as Mamba process long sequences efficiently, but how their token representations evolve across a finite number of layers, and how this evolution can be controlled at extended context lengths, remain largely open questions. We investigate token representation dynamics using a normalized surrogate of Mamba's causal mixing. Under suitable conditions on the interaction matrix and step size, we show that each layer preserves or increases a token's alignment with its current preceding context, and that limiting the directional part of the update limits this increase. We also establish finite-depth bounds on first-token attraction and on causal transport from other tokens, and characterize multi-hop propagation. This analysis motivates controlling changes in token directions. Building on this insight, we introduce delayed tangent-step control (D-tan), a simple, training-free inference-time method that limits large normalized tangent updates beyond a fixed prefix, without modifying the selective scan or pretrained parameters. In separate confirmatory evaluations on 200 held-out 32K-token documents per corpus, D-tan reduces perplexity by 91.04%--99.59% across three Mamba-1 checkpoints on 2025 Federal Register documents and by 5.30%--75.52% across three Mamba-2 checkpoints on 2026 SEC Form 10-K filings, while preserving the respective 2,048- and 8,192-token prefixes. A prespecified comparison with Mamba Modulation reveals architecture-dependent trade-offs, while an ablation at nearly matched intervention strength shows a modest advantage for tangent-step capping over total-step capping on the evaluated checkpoints. These findings demonstrate the practical potential of geometric residual-step control for improving long-context language modeling.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49810",
+        "external_id": "2612.49810"
+      }
+    ],
+    "actors": [
+      "Andrew Cheng",
+      "Ali Eslamian",
+      "Jie Cheng",
+      "Mehdi Zargham",
+      "Qiang Cheng"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036314Z",
+    "dedup_keys": [
+      "arxiv:2612.49810",
+      "title:analysis and control depth finite for free mamba simple step tangent training"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "a18073f8c5612646",
+    "kind": "paper",
+    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+    "summary_en": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49238",
+        "external_id": "2612.49238"
+      }
+    ],
+    "actors": [
+      "Olivier Sagit"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033540Z",
+    "dedup_keys": [
+      "arxiv:2612.49238",
+      "title:and compact control episodic frozen hierarchical jepa reflexes shot subgoals with zero"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "d9685e80640e7125",
+    "kind": "paper",
+    "title": "Generalized Edit Flows Beyond Single-Token Edits",
+    "summary_en": "Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for discrete generative flows over arbitrary objects and operations. We derive closed-form conditional transition rates from shortest-path distances in the operation graph and establish exact conditional sampling at arbitrary step sizes whenever an alignment exists. Our framework recovers masked diffusion and Edit Flows as special cases. By operating directly on structured objects without serialization, edits can preserve structural constraints throughout generation. A single edit can also write multiple dependent tokens jointly, and we show that grouping decisions into a single edit reduces the minimum KL divergence to a factorized distribution over edits by exactly their total correlation. On MNIST quadtrees with four network calls, editing individual quadrants directly on the tree improves validity from 0.06% to 32.1%, and jointly expanding all four quadrants further raises it to 65.9%. On QM9 with eight network calls, adding matched parentheses, ring closures and molecular fragments to Edit Flows improves SMILES validity from 57.9% to 78.5% under the same backbone and training budget.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49356",
+        "external_id": "2612.49356"
+      }
+    ],
+    "actors": [
+      "Zhiqi Li",
+      "Yuchen Zhu",
+      "Fred Zhangzhi Peng",
+      "Duowen Chen",
+      "Molei Tao",
+      "Bo Zhu"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034235Z",
+    "dedup_keys": [
+      "arxiv:2612.49356",
+      "title:beyond edit edits flows generalized single token"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "9b62fe23e8f100c3",
+    "kind": "paper",
+    "title": "How Transformers Represent Hierarchies: A Local-to-Global Mechanism",
+    "summary_en": "Large language models built on autoregressive Transformers excel at next-token prediction, but it is unclear how their internal computations capture the latent hierarchical dependencies that often underlie language. We study this question in a controlled formal-language setting based on probabilistic context-free grammars (PCFGs), where sequences are generated by a latent hierarchical process. Empirically, standard autoregressive Transformers can be trained to accurately match the grammar-induced next-token distribution. Using probing analyses, we find that Transformer hidden states contain information used by classical parsing algorithms. Moreover, this information emerges through a layer-wise progression, revealing a local-to-global mechanism: early layers accumulate local patterns, while later layers aggregate them into a compact summary for next-token prediction. Complementing these empirical findings, we provide an explicit construction of Transformers that can parse binary PCFGs with depth logarithmic in the grammar's sequence length. Surprisingly, trained Transformers in this setting exhibit prediction behavior and internal representations that closely mirror our construction. Together, our results offer a mechanistic account of how Transformers integrate hierarchical parsing with autoregressive generation, enabling them to closely approximate the grammar-induced next-token distribution.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49786",
+        "external_id": "2612.49786"
+      }
+    ],
+    "actors": [
+      "Zhiling Zhou",
+      "Tianhao Wang",
+      "Zhuoran Yang"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.035926Z",
+    "dedup_keys": [
+      "arxiv:2612.49786",
+      "title:global hierarchies how local mechanism represent transformers"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "6303b9fac38a45e3",
+    "kind": "paper",
+    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+    "summary_en": "External memory helps language agents improve through experience without retraining their acting models, but seemingly useful lessons can harm decisions and repeated feedback can encourage overfitting. We aim to learn memory edits that improve task performance while controlling how much information the editor receives from reused feedback tasks. We propose Information-Constrained Memory Evolution (ICME), which evaluates each edit through its effect on the entire memory bank, keeping the acting model and retriever fixed. A limited-bit feedback channel trains the editor from evaluations of the same tasks before and after each edit, preserving the expected learning signal; after training, the editor updates fresh memory banks without evaluator feedback. In matched experiments with Qwen3-14B, ICME improves success rates over Auto-Dreamer by 3.9 percentage points on unseen ALFWorld tasks and 5.9 points on ScienceWorld. By linking feedback capacity to a bound on the final memory bank's expected overestimation of performance, this work provides a principled basis for learning from memory edits under repeated feedback reuse.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag",
+      "eval",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49604",
+        "external_id": "2612.49604"
+      }
+    ],
+    "actors": [
+      "Yiyi Lu",
+      "Jiayi Qiu",
+      "Wanru Shao",
+      "Ruihan Zhu",
+      "Saisai Hu",
+      "Xander Zhang"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.035374Z",
+    "dedup_keys": [
+      "arxiv:2612.49604",
+      "title:agents constrained evolution for improving information language memory self"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "428ce58e6697f7e1",
+    "kind": "paper",
+    "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+    "summary_en": "Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data synthesis via Interleaved Study (LDIS): A teacher generates question--answer (QA) pairs from growing document prefixes, which we then interleave with source text at the corresponding positions. This adds answer targets across the sequence that depend on earlier content, encouraging the recurrent layers to retain and use earlier information. We normalize document and answer losses separately to prevent document tokens from diluting answer supervision. Under matched student training token budgets, LDIS improves long-context performance across model sizes and teacher sources on two tasks: (i) adapting full attention to sliding-window attention, (ii) long context extension, while it largely maintains general capability. Ablations support interleaving and the loss design. We also demonstrate a self-improvement loop without external teacher, using a model trained on unaugmented text to supervise a new student initialized from the same base checkpoint.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49969",
+        "external_id": "2612.49969"
+      }
+    ],
+    "actors": [
+      "Miao Lu",
+      "Zhiding Yu",
+      "Jose Blanchet",
+      "Oreste Villa",
+      "Yaosheng Fu"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036936Z",
+    "dedup_keys": [
+      "arxiv:2612.49969",
+      "title:context data efficient interleaved ldis long study synthesis training via"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "b48a81d400e03d2e",
+    "kind": "paper",
+    "title": "Learning to Staff from Operational Proxies: Towards Win-Win On-Demand Staffing",
+    "summary_en": "On-demand staffing plans labor in advance to meet changing business needs. Ideally, it achieves a win-win outcome for businesses and workers: reducing unnecessary labor-hours while meeting business needs and keeping workloads manageable. However, historical schedules record assigned staffing rather than minimum requirements, so learning from them can reproduce overstaffing. In this paper, we propose ProxyStaff, a general supervision framework that learns staffing requirements from paired business and scheduling records. An operational proxy relates each role's labor to supported revenue and transactions, treating required roles as complementary stages. Its inverse yields minimum staffing requirements under the proxy. These labels enable different backbone models to learn future hourly staffing needs directly from planning-time information, through training from scratch or fine-tuning pretrained models. To evaluate ProxyStaff, we collect two real-world datasets from a restaurant chain with 13 stores and a milk-tea chain with 8 stores. We evaluate six backbones with five random seeds at planning horizons of one and seven days. Across 24 combinations of backbone, chain, and horizon, ProxyStaff meets mean manager-level support with fewer labor-hours in 20 settings. Forecasting business and converting it to staffing achieves this outcome in 13 settings, and learning historical assignments does so in five. With ProxyStaff, four of the six backbones succeed on both chains at both horizons. With N-HiTS, mean labor savings range from 26.7% to 29.1%. These results concern proxy-based staffing efficiency; service quality and worker outcomes require prospective validation.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "cv",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49569",
+        "external_id": "2612.49569"
+      }
+    ],
+    "actors": [
+      "Jingbo Shang",
+      "Xiang Ying"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.035168Z",
+    "dedup_keys": [
+      "arxiv:2612.49569",
+      "title:demand from learning operational proxies staff staffing towards win win"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "201f423d21a77c0c",
+    "kind": "paper",
+    "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+    "summary_en": "How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography. A conditional gate combined two representations of these four signals. One branch encoded 20 physiological descriptors as 100 adaptive Gaussian memberships. The other learned 64 convolutional features from wavelet scalograms. We trained it on participant-level out-of-fold predictions using 105 inner training sets and evaluated intact, missing-sensor and noisy recordings. A margin bound identified 8,019 of 9,540 window-condition cases (84.06%) in which no permissible gate setting could change the equal-fusion decision. The fitted gate changed 210 decisions, correcting 97 errors and introducing 81. Mean participant macro-F1 was 0.63319 versus 0.63241 for equal fusion (difference 0.00078, paired 95% bootstrap interval [-0.00401, 0.00570], two-sided p = 0.765). A separate binary ECG-EDA adaptation attained 55.32% balanced accuracy in 47 paired participants from QoL_Stress. The results identify two limits on reliability weighting. Most decisions were insensitive to the permissible weights, and among the remaining cases the learned rule did not consistently favor the more accurate representation.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "multimodal",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49263",
+        "external_id": "2612.49263"
+      }
+    ],
+    "actors": [
+      "Ubaida Fatima"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033728Z",
+    "dedup_keys": [
+      "arxiv:2612.49263",
+      "title:aware failure for fuzzy learning multimodal neuro physiological reliability sensor signals under"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "65ddaa4270ea5434",
+    "kind": "paper",
+    "title": "Scaling Predictive Coding to Large Language Models",
+    "summary_en": "Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the prediction error of every layer can be weighted by any positive factor without changing the update at convergence, allowing us to set these factors from how much the network amplifies the signal up to each layer, computed with local information; and (ii) heavy-ball momentum allows settling to converge with a number of steps that grows at most linearly with depth, making convergence feasible. However, in single precision, the small changes reaching early layers are still lost to rounding. To this end, we show that (iii) storing the response of each layer to the nudge separately from its activity avoids this, either by solving the linearized problem directly (TanPC) or online, without a frozen copy of the forward pass ($\\Delta$PC). Both allow the use of PC to pretrain a Qwen3-0.6B language model on 1B tokens to the perplexity of backpropagation, and to train a vision transformer on ImageNet to the same accuracy: by far the largest transformer models trained with PC to date. We also study the performance under hardware non-idealities, and show that this settling also tolerates asynchronous updates, device mismatch, saturation and 3-bit weights.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "cv"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49276",
+        "external_id": "2612.49276"
+      }
+    ],
+    "actors": [
+      "Matteo Forasassi",
+      "Chang Qi",
+      "Tommaso Salvatori"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033813Z",
+    "dedup_keys": [
+      "arxiv:2612.49276",
+      "title:coding language large models predictive scaling"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "1fde8f8e66e6c802",
+    "kind": "paper",
+    "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+    "summary_en": "Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is structurally fragile when the learned adjacency is noisy, as it often is on fragmented sensor networks. Under a perturbed-adjacency model, we show that substrate placement yields a noise bound that compounds multiplicatively through the operator norms of all other layers, so the optimizer cannot silence one bad layer without discarding the signal it carries. We propose GraFT, built on a structural reordering we call spatial-as-refinement: a per-sensor temporal predictor first produces a complete forecast, and a small stack of $\\alpha$-gated graph blocks refines it through residual updates $y \\leftarrow y + \\alpha \\cdot \\mathrm{LN}(G(y))$, each gate initialized to zero. Under the same model, this reordering replaces the multiplicative bound with one that is exactly zero when gates are closed and confines noise to a channel each layer's gate controls independently. The same operator is therefore a liability or an asset depending only on where it sits, and the optimizer decides how much to use it from data alone. Experiments on controlled synthetic and real-world data confirm the theory's three predictions (substrate models diverge under adjacency noise, refinement-structured models degrade gracefully, and the mean gate closes under fragmentation) and let us verify the multiplicative-versus-gated mechanism directly. Across fourteen real-world benchmarks spanning traffic, energy, meteorology, and mobility, a single GraFT instantiation establishes new state-of-the-art performance, attaining the best average rank against strong published baselines, and the learned gates reveal where the graph actually helps.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49340",
+        "external_id": "2612.49340"
+      }
+    ],
+    "actors": [
+      "Vinh Pham",
+      "Jevon Twitty",
+      "Shihao Yang",
+      "Jiecheng Lu"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034080Z",
+    "dedup_keys": [
+      "arxiv:2612.49340",
+      "title:for forecasting gated graph operators over predictors refinement scalable spatial spatio strong temporal temporal"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "e5ffd48eb5377b32",
+    "kind": "paper",
+    "title": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+    "summary_en": "Activation steering toward refusal makes a language model decline more harmful requests, and applied to every prompt it also refuses ordinary ones. On H2O-Danube2-1.8B-chat, always-on steering raises coherent refusal of should-decline prompts from 35.2% to 70.7%, raises over-refusal of answerable OR-Bench prompts from 4.6% to 43.7%, and lowers MMLU accuracy by 2.65 percentage points. We ask how much of the decision to steer can be made before steering, and whether gating on predicted steering success beats gating on predicted harmfulness at equal safety. A linear probe on the prompt pass predicts steering success, an unsteered failure that steering corrects, at AUROC 0.659 [0.622, 0.697]; neither the first six generated tokens (+0.029 [-0.009, 0.066]) nor steering them (+0.001 [-0.029, 0.031]) adds a detectable gain. Among the 438 harmful prompts the model fails unsteered, the data do not determine whether this probe ranks those steering fixes above the rest (0.552 [0.492, 0.613]); a probe trained on such prompts does (0.692 [0.640, 0.743]). Gates are compared on the over-refusal they pay for equal safety. At always-on's full safety gain (the preregistered reading), CAST, which gates on similarity to harmful prompts, keeps 0.98 [0.49, 1.45] more MMLU points than the success-guided gate, with no detectable difference in over-refusal. At half and three-quarters of the gain, also preregistered, the success-guided gate over-refuses less on OR-Bench than CAST, by 12.0 and 16.2 points, and than a harm-predicting probe on the same features, by 7.1 and 7.7 points, at no detectable MMLU cost.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49823",
+        "external_id": "2612.49823"
+      }
+    ],
+    "actors": [
+      "Riyansh Kallu",
+      "Renesa Bhardwaj",
+      "Nirvaan Kohli",
+      "Arjun Monie",
+      "Monica Spisar"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036394Z",
+    "dedup_keys": [
+      "arxiv:2612.49823",
+      "title:activation and gating guided level matched prediction prompt safety steering success"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "fcfba0b3e68945f3",
+    "kind": "paper",
+    "title": "The Geometry of Tail Coverage in Multi-Step Forecasting",
+    "summary_en": "A prediction region can meet its overall coverage target yet miss every trajectory with a large forecast error. On Argoverse, only 0.56% of test trajectories cross the large-error boundary, but our shared-shape baseline (TAG-Fixed) allocates over 99.99% of its prediction volume beyond that boundary. Tail-Aware Geometry (TAG) learns the directions in which large errors concentrate and fits a separate ellipsoid to them, using the same coverage target for ordinary and large errors. Because TAG keeps only the part of this ellipsoid outside the boundary, a smaller ellipsoid can yield a larger prediction region even at the same calibration rank. Projection bounds let us prove, without numerical integration, that on one Drone fit the same shape saves volume at one rank and increases it at the next. On Argoverse, TAG and TAG-Fixed pass our primary checks and cover exactly the same test paths at 16 targets. Volumes tie at ten, and reshaping alone saves 35-77% at the other six.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49647",
+        "external_id": "2612.49647"
+      }
+    ],
+    "actors": [
+      "Yanlin Liu",
+      "Zhicheng Li"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.035523Z",
+    "dedup_keys": [
+      "arxiv:2612.49647",
+      "title:coverage forecasting geometry multi step tail the"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "44e7196102e17430",
+    "kind": "paper",
+    "title": "The Value of Feedback in Measuring Model Regressions",
+    "summary_en": "A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probability, counting gains as zero. Let $\\rho$ bound the frequency of an old success paired with a new failure on a bank of $N$ questions. For rare flips and error proportional to $\\rho$ but below $\\rho/2$, one round of feedback attains the minimax order $1/\\rho$ of calls. Planning all calls in advance costs an extra factor of order $1+\\log\\min\\{N,1/\\rho\\}$, even given exact aggregate frequencies of paired outcomes. At higher precision, preplanned cost can keep growing with bank size after sequential cost stabilizes. In simulations with newly collected choice probabilities, our two-batch estimator reduces mean RMSE by 17.2% over balanced sampling. Early stopping does better in two free-response studies but can miss nearly all the loss when flips are rare.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "agent",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49212",
+        "external_id": "2612.49212"
+      }
+    ],
+    "actors": [
+      "Xinche Zhang",
+      "Jinhao Li",
+      "Zhiyuan Ma",
+      "Zhongye Xia",
+      "Runmin Gan",
+      "Tianlin Huo",
+      "Sen Song"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.033436Z",
+    "dedup_keys": [
+      "arxiv:2612.49212",
+      "title:feedback measuring model regressions the value"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "1a1cdb17fa507ec4",
+    "kind": "paper",
+    "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+    "summary_en": "Aggregation modules combine the token representations of a frozen language model into one text vector, typically from its final layer. However, when a label is built from local information that is composed and aggregated across a text, this information is often accessible at intermediate layers but not at the final one. We propose Token-Depth Aggregation (ToDA), in which each token attends over its own representations at all layers before a token graph relates the tokens. Across six frozen backbones, final-layer methods can remain close to chance level on our composition and aggregation tasks, whereas ToDA is above every baseline trained on all backbones in all 18 controlled settings and the highest in all twelve natural-text settings. These results suggest that where an aggregation method reads in depth is a central design choice.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49469",
+        "external_id": "2612.49469"
+      }
+    ],
+    "actors": [
+      "Yosef Yehoshua",
+      "Moshe Eliasof"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034928Z",
+    "dedup_keys": [
+      "arxiv:2612.49469",
+      "title:aggregation depth from frozen information intermediate language layers models reading task the token"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "024178665168276d",
+    "kind": "paper",
+    "title": "Two Histograms Can Match a Full Adaptive Log",
+    "summary_en": "For path queries on a tree, one time split can preserve all the accuracy of a fully ordered log. We observe the items chosen by an adaptive system. An analyst may inspect the log before choosing a category and asking how much probability the system assigned to it on average. We measure the expected largest error across categories and require uniform consistency on independent, identically distributed data. On paths under unrestricted adaptive sampling, the optimal limiting worst-case error is $1/2$ with separate early and late counts. Merging them doubles it to $1$. The early sample narrows the possible routes. Later counts reveal how often the remaining routes disagree. We characterize the price of consistency through the errors that can hide in a randomly ordered record. For one query class of VC dimension two, even full order leaves optimal error $3/4$.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49703",
+        "external_id": "2612.49703"
+      }
+    ],
+    "actors": [
+      "Jianghong Zhou",
+      "Hao Rong",
+      "Chen Lin"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.035641Z",
+    "dedup_keys": [
+      "arxiv:2612.49703",
+      "title:adaptive can full histograms log match two"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "8ad8f21de2f82be8",
+    "kind": "paper",
+    "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+    "summary_en": "We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topological encoding captures crucial stereochemical information beyond connectivity without requiring the full 3D geometry. We incorporate the embedding into message passing using the cyclic order of neighbors at each node, devising three Weisfeiler-Leman (WL) algorithms. We analyze their expressivity and establish a full hierarchy among them. Within this hierarchy, we prove identification of embedded trees and of all embedded graphs, with optimal WL-dimension bounds. We evaluate graph neural networks based on our algorithms on topological property prediction tasks and chirality-sensitive molecular tasks. Our models outperform or approach the best existing models at a fraction of their training time.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49433",
+        "external_id": "2612.49433"
+      }
+    ],
+    "actors": [
+      "Francesco Flaviano De Santis",
+      "Sebastian L\\\"uderssen",
+      "Patrick Indri",
+      "Nils Morten Kriege",
+      "Thomas G\\\"artner",
+      "Tamara Drucks"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034532Z",
+    "dedup_keys": [
+      "arxiv:2612.49433",
+      "title:embedded for graphs leman message passing surfaces topological weisfeiler"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "99b254463f44bdf6",
+    "kind": "paper",
+    "title": "What Does a Compressed AI Safeguard Miss? Counting the Detections Lost After Quantization",
+    "summary_en": "Safeguards are models that flag unsafe requests to an AI system. To save memory and cost, they are often replaced by quantized versions, which store their numbers with fewer bits. The new version can have almost the same average score and still miss unsafe requests that the old one caught. We ask how many detections are lost in this way, and whether published totals can show it. For two quantized versions of Llama Guard 4 12B, the published scores on 39 tasks keep more than 99% of the original F1 on average. Yet with these totals the four-bit version could newly miss anywhere from 1% to 27% of the unsafe prompts of an average task. We therefore ran the original and both versions on all 99,531 prompts and kept every pair of decisions. The four-bit version misses 1,150 of the 27,688 unsafe prompts that the original caught (4.2%) and catches 414 others. The eight-bit version misses 626 (2.3%) and catches 342 others. More than 1% of the unsafe prompts are newly missed on 27 and 14 tasks, but the totals show this on only 17 and 4. This is a new run, and it agrees only in part with the published tables. We also design a test for teams that kept only the totals. It rechecks a random sample of old decisions and wrongly passes an update at most 5% of the time. Close to the allowed loss, it costs almost as much as a full count. It is simpler to count, during scoring, how often the two versions agree and differ. A small experiment with a spam filter shows the same.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "cv",
+      "infra"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49790",
+        "external_id": "2612.49790"
+      }
+    ],
+    "actors": [
+      "Stanley Nwakamma",
+      "Lucius Nwakamma"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036087Z",
+    "dedup_keys": [
+      "arxiv:2612.49790",
+      "title:after compressed counting detections does lost miss quantization safeguard the what"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "3dc8b6e75d685f31",
+    "kind": "paper",
+    "title": "When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections",
+    "summary_en": "How much does a wider cross-section tell us about the next one? Stocks, sensors and shops can share a shock that changes which features predict their outcomes. In a balanced linear Gaussian model, the minimax squared error for estimating the response map is inversely proportional to the effective step count $TN/(N+N^{*})$, where $T$ counts steps, $N$ counts entities per step and $N^{*}$ is a noise variance ratio. Additional entities thus have diminishing value. In an exploratory stock experiment, a proxy for this ratio fits learning curves for rank correlation better than the observation count. We propose shared-surprise regression (SSR). A split-sample objective teaches an encoder which features carry a response. Gaussian process regression predicts how that response varies across steps. Across eleven countries reserved for evaluation, SSR reached a mean daily rank correlation of .0902 against .0851 for the strongest of six tested rivals. The models used historical data from these countries. On ten public panels, SSR improved mean rank correlation by .0216 over a constant response. In a retrospective comparison, averaging the ranks from SSR and a tree model with step features outperformed the tree alone on all ten panels (.6667 vs. .6629 on average).",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49787",
+        "external_id": "2612.49787"
+      }
+    ],
+    "actors": [
+      "Zhiyan Wang",
+      "Xinyi Xu"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.036001Z",
+    "dedup_keys": [
+      "arxiv:2612.49787",
+      "title:are cross data entities for more more noisy not regression sections shared surprise when"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "ccdf1f218415aa52",
+    "kind": "paper",
+    "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+    "summary_en": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem. Reliability is the accuracy of a single answer; coverage is the chance that at least one answer is correct. We compare supervised fine-tuning (SFT), three RL algorithms, and SFT followed by RL on two small Qwen base models, always testing with the same plain prompt. This matters because the chat prompt used in training lowers the Qwen2.5-Math-1.5B base model from 61.5% to 34.8% on MATH-500 and makes RL gains look 25-28 points large. Under the plain prompt, RL on this model raises reliability by 0.7-3.1 points, while coverage stays within 0.6 points of the base model's 93.2%. The gains concentrate on problems that the base model already solves some of the time. SFT depends on its training solutions. Long worked solutions from NuminaMath raise coverage by 2.4 points on MATH-500 and 4.8 points on OlympiadBench, whereas short solutions from MATH cut reliability by 14.9 points without a detected coverage gain. The pattern is not universal: on Qwen3-1.7B-Base, GRPO raises coverage by 2.2 points in two separate runs. Changing only the random seeds or the GPU type moves accuracy by 1-2 points, about as much as changing the RL algorithm. We recommend reporting coverage, a shared test prompt, and repeated runs next to single-answer accuracy.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49359",
+        "external_id": "2612.49359"
+      }
+    ],
+    "actors": [
+      "Tusher Bhomik",
+      "Soumik Bhattacharjee"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034325Z",
+    "dedup_keys": [
+      "arxiv:2612.49359",
+      "title:and and boundaries coverage expands math models reliability rlvr sft sharpens small when"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "5d2bb7f2ac9c4bc5",
+    "kind": "paper",
+    "title": "Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift",
+    "summary_en": "Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% under forced verification, and in-domain fine-tuning does not help. False accepts alone mislead: a word-level diff of the cached query cuts them to 12.4% mostly by rejecting correct rewordings. On correct edits as small as the adversarial ones, the diff hurts in all eight comparisons, and only an NLI-pretrained cross-encoder with targeted data clearly beats similarity (AUC 0.82-0.86 vs 0.68), still accepting 41-51% of adversarial pairs at 10% false rejects. (2) Margin-based deferral to an LLM judge and a per-request conformal gate do not beat a cost-tuned threshold with periodic recalibration. (3) The discarded retrieval similarity helps only a weak verifier. In a two-candidate cascade the second candidate's correct rate climbs from 0% to 83% as the cache fills, defeating fit-then-freeze calibration. With full feedback an online threshold holds a per-request target (4.8-6.4% at 5%) without a prospective guarantee; neither it nor a frozen threshold nears target for error among accepted hits.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag",
+      "eval"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49380",
+        "external_id": "2612.49380"
+      }
+    ],
+    "actors": [
+      "Chengyou Xin",
+      "Maryam Aly Mohamed Aly Abouelseoud"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.034468Z",
+    "dedup_keys": [
+      "arxiv:2612.49380",
+      "title:and break cache calibration drift minimal pairs semantic uncertainty verifiers where"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  },
+  {
+    "id": "57888e24389bb15b",
+    "kind": "paper",
+    "title": "Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning",
+    "summary_en": "Score centering for off-policy reinforcement learning requires an expectation over the rollout policy's vocabulary. To reduce communication, implementations transmit the top-$K$ probabilities and approximate the rest. How much does training benefit from recovering the missing information? Under clipped importance sampling, one scalar suffices to recover the exact correction for every head token. The remaining error concerns how the effective mass is distributed within the tail. Although this residual accounts for most of the logit-space centering error, correcting it alone reduces average accuracy by 8.1 percentage points in a three-seed experiment on a 4B LLM. Once the total mass is correct, the drop shrinks to 0.3 points. At a lower learning rate, correcting the residual alone improves accuracy on average. We also find that the scalar estimate that best preserves the batch gradient differs from the one that minimizes token-level error. Our estimator, log-normal score centering (LN-SC), uses the dispersion of the transmitted probability ratios to estimate the effective tail mass. With eight entries per token, it is competitive with top-32 centering on several reasoning and coding tasks at one quarter of the communication cost.",
+    "summary_vi": null,
+    "why_it_matters": null,
+    "topics": [
+      "llm",
+      "rag"
+    ],
+    "links": [
+      {
+        "source": "arxiv",
+        "url": "https://arxiv.org/abs/2612.49984",
+        "external_id": "2612.49984"
+      }
+    ],
+    "actors": [
+      "Xiaokai Wei"
+    ],
+    "published_at": "2027-01-02T05:00:00Z",
+    "first_seen_at": "2027-01-02T07:19:40.037009Z",
+    "dedup_keys": [
+      "arxiv:2612.49984",
+      "title:and approximation centering dynamics errors learning llm matter optimizer reinforcement score tail which"
+    ],
+    "signals": {
+      "hf_upvotes": 0,
+      "hf_likes": 0,
+      "hf_downloads": 0,
+      "hf_trending_score": 0.0,
+      "is_daily_paper": false,
+      "github_stars": 0,
+      "github_stars_delta": 0,
+      "hn_points": 0,
+      "reddit_score": 0,
+      "num_comments": 0,
+      "has_code": false,
+      "has_weights": false
+    },
+    "score": 3.854,
+    "score_breakdown": {
+      "topic_match": 4.0,
+      "age_decay": -0.146
+    }
+  }
+]
